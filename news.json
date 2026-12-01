@@ -1,107 +1,206 @@
 {
-  "generatedAt": "2026-11-30T17:56:48.128449+00:00",
+  "generatedAt": "2026-12-01T08:18:07.513138+00:00",
   "count": 30,
   "sourcesOk": 3,
   "sourcesTotal": 3,
   "items": [
     {
-      "title": "Due cordless Panasonic a 33,77€, uno in cucina e uno dove ti serve",
-      "link": "https://www.tomshw.it/offerte/due-cordless-panasonic-a-3377eur-uno-in-cucina-e-uno-dove-ti-serve",
-      "excerpt": "Panasonic KX-TG1612 costa 33,77€ su Amazon, anziché 38,80€, con uno sconto del 13%. La confezione con due portatili è pensata per chi usa ancora il telefono fisso e vuole…",
-      "image": "https://cdn.tomshw.it/storage/media/2026/11/126956/B005KSXGSU.webp",
-      "publishedAt": "2026-11-30T17:30:00+00:00",
+      "title": "Surfshark guarda già al Natale: tornano gli sconti da 2,09€ al mese con 3 mesi extra inclusi",
+      "link": "https://www.tomshw.it/offerte/surfshark-guarda-gia-al-natale-tornano-gli-sconti-da-209eur-al-mese-con-3-mesi-extra-inclusi",
+      "excerpt": "Con la chiusura ufficiale della settimana del Black Friday e del Cyber Monday, Surfshark non accenna a rallentare e inaugura la stagione degli acquisti natalizi mantenendo…",
+      "image": "https://cdn.tomshw.it/storage/media/2026/12/127539/surfshark-copertina.png",
+      "publishedAt": "2026-12-01T08:16:00+00:00",
       "source": "Tom's Hardware",
       "sourceColor": "#9B2D2D"
     },
     {
-      "title": "Fineco vs Directa: dossier titoli, PAC e costi del conto",
-      "link": "https://www.tomshw.it/altro/fineco-vs-directa-dossier-titoli-pac-e-costi-del-conto",
-      "excerpt": "Fineco mette conto e investimenti nello stesso rapporto, con One, Classic e Max. Directa è un intermediario: il conto corrente resta esterno e il PAC sugli strumenti in elenco non…",
-      "image": "https://cdn.tomshw.it/storage/media/2026/11/126605/fineco-vs-directa.png",
-      "publishedAt": "2026-11-30T17:30:00+00:00",
+      "title": "Far girare software Windows su Mac sta per diventare più veloce",
+      "link": "https://www.tomshw.it/hardware/wine-gira-nativamente-sui-mac-con-chip-apple-app-windows-piu-veloci",
+      "excerpt": "È disponibile Wine 11.23, la prima versione di sviluppo del progetto con supporto nativo per i Mac con Apple Silicon. L’aggiornamento introduce una build ARM64 per macOS che si…",
+      "image": "https://cdn.tomshw.it/storage/media/2026/12/127536/wine-gira-nativamente-sui-mac-con-chip-apple-app-windows-piu-veloci.png",
+      "publishedAt": "2026-12-01T08:15:00+00:00",
       "source": "Tom's Hardware",
       "sourceColor": "#9B2D2D"
     },
     {
-      "title": "Gli agenti AI sono pessimi nel fare previsioni, ecco perché",
-      "link": "https://www.tomshw.it/business/gli-agenti-ai-sono-pessimi-nel-fare-previsioni-ecco-perche",
-      "excerpt": "Nelle aziende che hanno affidato i propri dati ad agenti AI, meno di un'analisi su due porta a un'azione che migliora il business. Lo dice la media dichiarata da 400 dirigenti di…",
-      "image": "https://cdn.tomshw.it/storage/media/2026/11/127362/02-agenti-ai-pessimi-previsioni-contesto.jpg",
-      "publishedAt": "2026-11-30T17:12:52+00:00",
+      "title": "Il nostro cervello potrebbe essere diventato più grande per caso",
+      "link": "https://www.tomshw.it/scienze/il-cervello-umano-sembra-cresciuto-a-scatti-quanto-conta-il-caso",
+      "excerpt": "Mark Hubbe dell’Università del Tennessee a Knoxville e Katerina Harvati dell’Università di Tubinga hanno messo alla prova l’idea che la selezione naturale abbia favorito con…",
+      "image": "https://cdn.tomshw.it/storage/media/2026/12/127530/il-cervello-umano-sembra-cresciuto-a-scatti-quanto-conta-il-caso.png",
+      "publishedAt": "2026-12-01T08:10:00+00:00",
       "source": "Tom's Hardware",
       "sourceColor": "#9B2D2D"
     },
     {
-      "title": "Logitech G PRO X TKL a 139€, la tastiera wireless per chi gioca sul serio",
-      "link": "https://www.tomshw.it/offerte/logitech-g-pro-x-tkl-a-139eur-la-tastiera-wireless-per-chi-gioca-sul-serio",
-      "excerpt": "Logitech G PRO X TKL LIGHTSPEED costa 139,00€ su Amazon, anziché 189,99€, con uno sconto del 27%. È pensata per chi gioca su PC e cerca una tastiera meccanica senza tastierino…",
-      "image": "https://cdn.tomshw.it/storage/media/2026/11/126955/B07W6HHWZS.webp",
-      "publishedAt": "2026-11-30T17:00:00+00:00",
+      "title": "TIM entra negli uffici di Poste Italiane: ecco dove è previsto",
+      "link": "https://www.tomshw.it/altro/tim-le-novita",
+      "excerpt": "Il primo negozio TIM all’interno di un ufficio postale è già aperto a Roma Piazza San Silvestro. Lo spazio inaugura il progetto degli Shop in Shop presentato da Poste Italiane il…",
+      "image": "https://cdn.tomshw.it/storage/media/2026/12/127538/news-flash-2414046.png",
+      "publishedAt": "2026-12-01T08:09:10+00:00",
       "source": "Tom's Hardware",
       "sourceColor": "#9B2D2D"
     },
     {
-      "title": "5 parti del POS che l'AI prepara e i controlli che restano al datore di lavoro e al coordinatore",
-      "link": "https://www.tomshw.it/aioperator/5-parti-del-pos-che-lai-prepara-e-i-controlli-che-restano-al-datore-di-lavoro-e-al-coordinatore",
-      "excerpt": "Il datore di lavoro di ogni impresa esecutrice redige il piano operativo di sicurezza (POS) per il singolo cantiere, come stabilisce l'articolo 89 del decreto legislativo 81/2008.…",
-      "image": "https://cdn.tomshw.it/storage/media/2026/11/124804/04-edi2-cover.jpg",
-      "publishedAt": "2026-11-30T17:00:00+00:00",
+      "title": "Rubati i dati di 738.000 carte con l’aiuto dell’AI, in molti casi anche il CVV. Oltre 18.000 emesse in Italia",
+      "link": "https://images.dday.it/wIEZrT4iUM0L-ki9KaHrnGRaBnMNxOv1GkoGkwDekZY/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/59695/5fb673_carte_thumb.jpg",
+      "excerpt": "SOCRadar ha ricostruito l’operazione analizzando un server lasciato accessibile dagli stessi criminali. Nel materiale trovato figurano anche codici di sicurezza, nomi e recapiti.…",
+      "image": "https://images.dday.it/wIEZrT4iUM0L-ki9KaHrnGRaBnMNxOv1GkoGkwDekZY/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/59695/5fb673_carte_thumb.jpg",
+      "publishedAt": "2026-12-01T08:06:00+00:00",
+      "source": "DDay.it",
+      "sourceColor": "#E63946"
+    },
+    {
+      "title": "Migliori postazione di guida F1 (2026)",
+      "link": "https://www.tomshw.it/videogioco/postazioni-per-giocare-f1-su-pc",
+      "excerpt": "Next Level Racing Formula Lite Pro è la scelta per una postazione F1 pieghevole con postura monoposto. Playseat Challenge ActiFit copre la fascia economica; Playseat Formula…",
+      "image": "https://cdn.tomshw.it/storage/media/2024/04/19640/f1-24.jpg",
+      "publishedAt": "2026-12-01T08:05:52+00:00",
       "source": "Tom's Hardware",
       "sourceColor": "#9B2D2D"
     },
     {
-      "title": "Kaspersky: nel 2027 gli agenti AI saranno protagonisti degli attacchi informatici",
-      "link": "https://www.tomshw.it/altro/kaspersky-nel-2027-gli-agenti-ai-saranno-protagonisti-degli-attacchi-informatici",
-      "excerpt": "Gli agenti di intelligenza artificiale avranno un ruolo sempre più centrale negli attacchi informatici del 2027, mentre nelle aziende crescerà la quantità di codice generato senza…",
-      "image": "https://cdn.tomshw.it/storage/media/2026/11/127477/kaspersky-ai-cybersecurity-trend-2027.png",
-      "publishedAt": "2026-11-30T16:50:00+00:00",
+      "title": "Nuvacore annuncia oltre 200 milioni per le CPU: sfida a Intel e AMD?",
+      "link": "https://www.tomshw.it/hardware/nuvacore-annuncia-oltre-200-milioni-per-le-cpu-sfida-a-intel-e-amd",
+      "excerpt": "Nuvacore ha annunciato un round di Serie A da oltre 200 milioni di dollari, guidato da Coatue e con un investimento strategico previsto da Arm. La startup userà il capitale per…",
+      "image": "https://cdn.tomshw.it/storage/media/2026/12/127533/nuvacore-annuncia-oltre-200-milioni-per-le-cpu-sfida-a-intel-e-amd.png",
+      "publishedAt": "2026-12-01T08:05:00+00:00",
       "source": "Tom's Hardware",
       "sourceColor": "#9B2D2D"
     },
     {
-      "title": "Nintendo Switch 2, iFixit conferma: sostituire la batteria ora è una passeggiata",
-      "link": "https://www.hdblog.it/nintendo/articoli/n678817/nintendo-switch-2-ifixit-sostituzione-batteria/",
-      "excerpt": "Nella nuova revisione europea, quantomeno.",
-      "image": "https://hd2.tudocdn.net/1389161?w=660",
-      "publishedAt": "2026-11-30T16:35:00+00:00",
+      "title": "Il Wi-Fi non arriva al cancello? Questa telecamera 4G con pannello solare è in offerta",
+      "link": "https://www.tomshw.it/offerte/il-wi-fi-non-arriva-al-cancello-questa-telecamera-4g-con-pannello-solare-e-in-offerta",
+      "excerpt": "Il Black Friday è un'ottima occasione per rendere più sicuri anche quegli spazi della casa che spesso rimangono fuori dalla portata della normale videosorveglianza. La ieGeek…",
+      "image": "https://cdn.tomshw.it/storage/media/2026/11/127183/ieGeek-Telecamera-4G-con-Registrazione-247-ZY-G4.png",
+      "publishedAt": "2026-12-01T08:03:00+00:00",
+      "source": "Tom's Hardware",
+      "sourceColor": "#9B2D2D"
+    },
+    {
+      "title": "Valve cancella Next Fest: troppi giochi fatti con l'IA",
+      "link": "https://www.tomshw.it/videogioco/valve-cancella-next-fest-troppi-giochi-fatti-con-lia-2026-12-01",
+      "excerpt": "Il numero di videogiochi che ogni mese approda su Steam è cresciuto a un ritmo tale da mettere in crisi persino il sistema di controllo qualità di Valve, l'azienda che gestisce la…",
+      "image": "https://cdn.tomshw.it/storage/media/2026/10/120805/steam-invasa-dai-giochi-spazzatura-creati-con-lia-ma-a-valve-k7fjvfb.webp",
+      "publishedAt": "2026-12-01T08:02:00+00:00",
+      "source": "Tom's Hardware",
+      "sourceColor": "#9B2D2D"
+    },
+    {
+      "title": "Memorie HBM e DRAM 3D, Sumitomo scommette su un futuro da record",
+      "link": "https://www.tomshw.it/hardware/sumitomo-chemical-produrra-piu-fotoresist-la-domanda-di-chip-ai-sale",
+      "excerpt": "Sumitomo Chemical ha annunciato un investimento di oltre 50 miliardi di yen, circa 313 milioni di dollari, per espandere la produzione di fotoresist avanzati nei prossimi tre…",
+      "image": "https://cdn.tomshw.it/storage/media/2026/12/127529/sumitomo-chemical-produrra-piu-fotoresist-la-domanda-di-chip-ai-sale.png",
+      "publishedAt": "2026-12-01T08:00:00+00:00",
+      "source": "Tom's Hardware",
+      "sourceColor": "#9B2D2D"
+    },
+    {
+      "title": "Calcola il food cost di ogni piatto dalle fatture dei fornitori, con Claude e un foglio Google",
+      "link": "https://www.tomshw.it/aioperator/calcola-il-food-cost-di-ogni-piatto-dalle-fatture-dei-fornitori-con-claude-e-un-foglio-google",
+      "excerpt": "Le fatture dei fornitori contengono i prezzi veri di quello che compri, riga per riga, con la data. Il food cost di un piatto si sbaglia quando quei prezzi vengono dalla memoria o…",
+      "image": "https://cdn.tomshw.it/storage/media/2026/11/124797/01-ris2-cover.jpg",
+      "publishedAt": "2026-12-01T08:00:00+00:00",
+      "source": "Tom's Hardware",
+      "sourceColor": "#9B2D2D"
+    },
+    {
+      "title": "Google Authenticator, un aggiornamento manda in crash l'app su iOS: disponibile fix",
+      "link": "https://www.hdblog.it/smartphone/articoli/n678858/google-authenticator-crash-fix-ios/",
+      "excerpt": "Su App Store è già disponibile la versione 5.2.3 che dovrebbe aver corretto il bug.",
+      "image": "https://hd2.tudocdn.net/1389221?w=660",
+      "publishedAt": "2026-12-01T07:12:00+00:00",
       "source": "HDblog.it",
       "sourceColor": "#0066CC"
     },
     {
-      "title": "Migliori auto full hybrid di segmento B: quattro modelli a confronto",
-      "link": "https://www.hdmotori.it/migliori-auto-full-hybrid-segmento-b/",
-      "excerpt": "Toyota Yaris, Renault Clio, Honda Jazz ed MG3 si sfidano su consumi, abitabilità, tecnologie ibride e prezzi: quale scegliere nel segmento B.",
-      "image": "https://hd2.tudocdn.net/1389162?w=660",
-      "publishedAt": "2026-11-30T16:30:38+00:00",
+      "title": "Pneumatici invernali: il test rivela dei dubbi sulla qualità, bocciati 6 su 16",
+      "link": "https://www.hdmotori.it/pneumatici-invernali-test-touring-club-svizzero/",
+      "excerpt": "",
+      "image": "https://hd2.tudocdn.net/1389218?w=660",
+      "publishedAt": "2026-12-01T07:00:52+00:00",
       "source": "HDblog.it",
       "sourceColor": "#0066CC"
     },
     {
-      "title": "Braun Series 3 300 a 42,74€, un rasoio pratico per la barba di tutti i giorni",
-      "link": "https://www.tomshw.it/offerte/braun-series-3-300-a-4274eur-un-rasoio-pratico-per-la-barba-di-tutti-i-giorni",
-      "excerpt": "Braun Series 3 300 costa 42,74€ su Amazon, anziché 57,20€, con uno sconto del 25% e un risparmio di 14,46€. È pensato per chi cerca una rasatura senza fili con tre elementi…",
-      "image": "https://cdn.tomshw.it/storage/media/2026/11/126954/B01N4C13HH.webp",
-      "publishedAt": "2026-11-30T16:30:00+00:00",
-      "source": "Tom's Hardware",
-      "sourceColor": "#9B2D2D"
+      "title": "TIM, WindTre e Linkem, nuove rimodulazioni: da dicembre scattano aumenti delle tariffe",
+      "link": "https://www.hdblog.it/h3g/articoli/n678854/tim-windtre-linkem-dicembre-aumenti-tariffe/",
+      "excerpt": "Dicembre inizia con una serie di aumenti delle tariffe per alcuni clienti dei principali operatori telefonici italiani",
+      "image": "https://hd2.tudocdn.net/1389216?w=660",
+      "publishedAt": "2026-12-01T06:50:00+00:00",
+      "source": "HDblog.it",
+      "sourceColor": "#0066CC"
     },
     {
-      "title": "La stretta di NVIDIA: Fleet Intelligence oltre i confini USA",
-      "link": "https://www.tomshw.it/hardware/nvidia-imporra-fleet-intelligence-ai-neocloud-fuori-dagli-usa",
-      "excerpt": "L’uso di Fleet Intelligence diventerà obbligatorio per i provider neocloud fuori dagli Stati Uniti. È la misura centrale del rafforzamento dei controlli sulle esportazioni…",
-      "image": "https://cdn.tomshw.it/storage/media/2026/11/127488/news-flash-2413200.png",
-      "publishedAt": "2026-11-30T16:26:15+00:00",
-      "source": "Tom's Hardware",
-      "sourceColor": "#9B2D2D"
+      "title": "Motorola RAZR Flex, le nuove foto mostrano entrambi gli schermi",
+      "link": "https://www.hdblog.it/smartphone/articoli/n678850/motorola-razr-flex-2027-foto-dal-vivo-schermi-specifiche/",
+      "excerpt": "Nuove foto dal vivo per il pieghevole largo di Motorola. Si vedono i due schermi e spuntano altri dettagli sulle fotocamere.",
+      "image": "https://hd2.tudocdn.net/1386811?w=660",
+      "publishedAt": "2026-12-01T06:45:00+00:00",
+      "source": "HDblog.it",
+      "sourceColor": "#0066CC"
     },
     {
-      "title": "Perché nessuno vuole più smartphone economici (almeno in UE)",
-      "link": "https://www.tomshw.it/smartphone/gli-smartphone-economici-perdono-fino-al-41-dei-volumi-in-europa",
-      "excerpt": "Le spedizioni di smartphone economici in Europa hanno perso oltre un terzo dei volumi nel terzo trimestre 2026: il calo annuo raggiunge il 35% sotto i 200 dollari e il 41% tra 200…",
-      "image": "https://cdn.tomshw.it/storage/media/2026/11/127487/news-flash-2413188.png",
-      "publishedAt": "2026-11-30T16:21:53+00:00",
-      "source": "Tom's Hardware",
-      "sourceColor": "#9B2D2D"
+      "title": "Xbox Series X|S su PC: come funziona il progetto sperimentale XSEmu",
+      "link": "https://www.hdblog.it/microsoft/articoli/n678846/xbox-series-xs-pc-xsemu-windows/",
+      "excerpt": "XSEmu prova a eseguire il codice dei giochi Xbox Series X e S su Windows. Il progetto è ancora sperimentale.",
+      "image": "https://hd2.tudocdn.net/1389202?w=660",
+      "publishedAt": "2026-12-01T06:35:00+00:00",
+      "source": "HDblog.it",
+      "sourceColor": "#0066CC"
+    },
+    {
+      "title": "Cybertruck ai titoli di coda: ma quanti ne ha venduti davvero Tesla?",
+      "link": "https://www.hdmotori.it/tesla-cybertruck-quanti-venduti-bilancio-stop-2027/",
+      "excerpt": "In quasi tre anni Tesla ha consegnato circa 71.000 Cybertruck negli USA, ben lontano dalle 250.000 unità annue promesse da Elon Musk prima dello stop nel 2027.",
+      "image": "https://hd2.tudocdn.net/1389213?w=660",
+      "publishedAt": "2026-12-01T06:30:56+00:00",
+      "source": "HDblog.it",
+      "sourceColor": "#0066CC"
+    },
+    {
+      "title": "Starlink, SpaceX nega l’uso della rete da parte delle forze iraniane",
+      "link": "https://www.hdblog.it/internet/articoli/n678803/starlink-spacex-smentita-iran-washington-post/",
+      "excerpt": "SpaceX contesta il reportage del Washington Post sull’impiego di Starlink da parte delle forze iraniane e ne chiede il ritiro.",
+      "image": "https://hd2.tudocdn.net/1345021?w=660",
+      "publishedAt": "2026-12-01T06:25:00+00:00",
+      "source": "HDblog.it",
+      "sourceColor": "#0066CC"
+    },
+    {
+      "title": "Apple, accordi con BBC e altri editori per le risposte di Siri AI",
+      "link": "https://www.hdblog.it/apple/articoli/n678797/apple-siri-ai-accordi-editori-notizie-bbc/",
+      "excerpt": "Le risposte dell’assistente includeranno link alle testate consultate. Tra i partner ci sono BBC, Associated Press e CNN.",
+      "image": "https://hd2.tudocdn.net/1383525?w=660",
+      "publishedAt": "2026-12-01T06:15:00+00:00",
+      "source": "HDblog.it",
+      "sourceColor": "#0066CC"
+    },
+    {
+      "title": "iPhone 18 e 18e potrebbero condividere anche le finiture: Apple vuole contenere i costi",
+      "link": "https://www.hdblog.it/smartphone/articoli/n678849/iphone-18-18e-finiture-apple/",
+      "excerpt": "Apple potrebbe semplificare ulteriormente alcune delle lavorazioni necessarie alla realizzazione di iPhone 18",
+      "image": "https://hd2.tudocdn.net/1389209?w=660",
+      "publishedAt": "2026-12-01T06:10:00+00:00",
+      "source": "HDblog.it",
+      "sourceColor": "#0066CC"
+    },
+    {
+      "title": "OpenAI chiude Agent Builder: cosa cambia per i flussi già creati",
+      "link": "https://www.hdblog.it/applicazioni/articoli/n678805/openai-agent-builder-chiusura-migrazione-agenti/",
+      "excerpt": "OpenAI chiude Agent Builder. Ecco come recuperare i flussi, cosa fare con ChatKit e che cosa cambia per Evals.",
+      "image": "https://hd2.tudocdn.net/1384695?w=660",
+      "publishedAt": "2026-12-01T06:05:00+00:00",
+      "source": "HDblog.it",
+      "sourceColor": "#0066CC"
+    },
+    {
+      "title": "Stazioni meteo per casa, quale scegliere tra sensore esterno e previsioni dalla rete. Le soluzioni Explore Scientific",
+      "link": "https://images.dday.it/4D4HXJL79WQGHLeLE4bsXoK4OUAdS-k7cHpmEd8h1h0/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/59621/f537a5_small_WSH4005-lifestyle-image-copia2jpg-scaled_copia.jpg",
+      "excerpt": "Tre stazioni Explore Scientific con sensore senza fili e una Wi-Fi che scarica le previsioni. Cosa cambia e quale scegliere, con la WSH4008C in offerta a 49,90 euro... Leggi tutto",
+      "image": "https://images.dday.it/4D4HXJL79WQGHLeLE4bsXoK4OUAdS-k7cHpmEd8h1h0/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/59621/f537a5_small_WSH4005-lifestyle-image-copia2jpg-scaled_copia.jpg",
+      "publishedAt": "2026-12-01T01:03:06+00:00",
+      "source": "DDay.it",
+      "sourceColor": "#E63946"
     },
     {
       "title": "Anthropic frena lo sviluppo dell’IA e propone un \"limite di velocità\": rinviato a gennaio l’addestramento del prossimo modello di punta",
@@ -111,51 +210,6 @@
       "publishedAt": "2026-11-30T16:18:00+00:00",
       "source": "DDay.it",
       "sourceColor": "#E63946"
-    },
-    {
-      "title": "Black Friday Amazon 2026, le migliori offerte dell'ultimo giorno",
-      "link": "https://www.tomshw.it/offerte/black-friday-amazon-2026-le-migliori-offerte-dellultimo-giorno",
-      "excerpt": "Il Black Friday di Amazon è arrivato al suo ultimo giorno e, per chi non ha ancora approfittato delle promozioni, è arrivato il momento di fare le ultime valutazioni. Dopo una…",
-      "image": "https://cdn.tomshw.it/storage/media/2026/11/127283/Black-Friday-Amazon-2026,-le-migliori-offerte-dell'ultimo-giorno.png",
-      "publishedAt": "2026-11-30T16:17:00+00:00",
-      "source": "Tom's Hardware",
-      "sourceColor": "#9B2D2D"
-    },
-    {
-      "title": "Meta renderà più semplice la segnalazione di contenuti illegali",
-      "link": "https://www.hdblog.it/android/articoli/n678804/meta-rendera-piu-semplice-la-segnalazione-di-contenuti-illegali/",
-      "excerpt": "Accordo con la Commissione Europea per evitare una multa potenzialmente molto salata.",
-      "image": "https://hd2.tudocdn.net/1379729?w=660",
-      "publishedAt": "2026-11-30T16:05:00+00:00",
-      "source": "HDblog.it",
-      "sourceColor": "#0066CC"
-    },
-    {
-      "title": "McLaren avvia una causa contro Gordon Murray: la S1 troppo simile alla F1?",
-      "link": "https://www.hdmotori.it/causa-gordon-murray-s1-mclaren-f1/",
-      "excerpt": "La Casa di Woking contesta le somiglianze tra la nuova S1 e la leggendaria F1, soprattutto per le linee e l’abitacolo",
-      "image": "https://hd2.tudocdn.net/1389150?w=660",
-      "publishedAt": "2026-11-30T16:00:40+00:00",
-      "source": "HDblog.it",
-      "sourceColor": "#0066CC"
-    },
-    {
-      "title": "One UI 10 o Galaxy OS? Forse i rumor di un cambio di nome sono prematuri",
-      "link": "https://www.hdblog.it/samsung/articoli/n678798/samsung-one-ui-10-galaxy-os-nome/",
-      "excerpt": "Nelle Beta di One UI 9.5 ci sono tanti riferimenti a \"One UI 10\", zero a \"Galaxy OS\".",
-      "image": "https://hd2.tudocdn.net/1365953?w=660",
-      "publishedAt": "2026-11-30T15:35:00+00:00",
-      "source": "HDblog.it",
-      "sourceColor": "#0066CC"
-    },
-    {
-      "title": "GTA 6 entra anche nella storia della musica: la sua colonna sonora batte un record",
-      "link": "https://www.hdblog.it/games/articoli/n678781/gta-6-vi-the-album-billboard-classifica-record-ost/",
-      "excerpt": "Esordisce direttamente al primo posto nella Billboard 200.",
-      "image": "https://hd2.tudocdn.net/1389129?w=660",
-      "publishedAt": "2026-11-30T15:25:00+00:00",
-      "source": "HDblog.it",
-      "sourceColor": "#0066CC"
     },
     {
       "title": "STMicroelectronics, accordo sugli investimenti in Italia. Previsti 9,7 miliardi entro il 2034",
@@ -174,42 +228,6 @@
       "publishedAt": "2026-11-30T15:16:00+00:00",
       "source": "DDay.it",
       "sourceColor": "#E63946"
-    },
-    {
-      "title": "Google Home per Android, in arrivo un nuovo restyling: tutti gli indizi",
-      "link": "https://www.hdblog.it/google/articoli/n678790/google-home-app-android-restyling-interfaccia/",
-      "excerpt": "Novità soprattutto per la sezione Preferiti e per Gemini.",
-      "image": "https://hd2.tudocdn.net/1350554?w=660",
-      "publishedAt": "2026-11-30T15:15:00+00:00",
-      "source": "HDblog.it",
-      "sourceColor": "#0066CC"
-    },
-    {
-      "title": "GTA 6 su Android? Ecco come va il porting | Video",
-      "link": "https://www.hdblog.it/tablet/articoli/n678779/gta-6-android-porting-gamehub-redmagic-astra/",
-      "excerpt": "Un test con GameHub su REDMAGIC Astra mostra il logo Rockstar, poi il gioco si blocca durante il caricamento.",
-      "image": "https://hd2.tudocdn.net/1387990?w=660",
-      "publishedAt": "2026-11-30T15:10:00+00:00",
-      "source": "HDblog.it",
-      "sourceColor": "#0066CC"
-    },
-    {
-      "title": "A partire da oggi non potrete più utilizzare WhatsApp su questi iPhone",
-      "link": "https://www.hdblog.it/smartphone/articoli/n678745/whatsapp-iphone-ios-15-non-funziona/",
-      "excerpt": "WhatsApp non funziona più su iPhone con a bordo versioni di iOS precedenti alla 15.5.",
-      "image": "https://hd2.tudocdn.net/1389105?w=660",
-      "publishedAt": "2026-11-30T15:10:00+00:00",
-      "source": "HDblog.it",
-      "sourceColor": "#0066CC"
-    },
-    {
-      "title": "Stellantis punta ancora sul diesel: nuova fabbrica per il 2.2 Multijet",
-      "link": "https://www.hdmotori.it/stellantis-nuova-fabbrica-motore-diesel-2-2-multijet-cordoba/",
-      "excerpt": "Nel Polo Industriale Ferreyra parte la produzione del 2.2 Multijet: 100.000 propulsori l'anno per pick-up e furgoni, con oltre il 70% destinato all'export regionale.",
-      "image": "https://hd2.tudocdn.net/1389128?w=660",
-      "publishedAt": "2026-11-30T15:00:08+00:00",
-      "source": "HDblog.it",
-      "sourceColor": "#0066CC"
     },
     {
       "title": "Nvidia rende obbligatorio il tracciamento delle GPU in tutto il mondo",
@@ -253,24 +271,6 @@
       "excerpt": "Presentato ad Auto Guangzhou 2026 il futuro modello d'ingresso della gamma elettrica cinese. Debutterà nel 2027 con intelligenza artificiale, guida assistita L2++ e una variante…",
       "image": "https://images.dday.it/ysMcyT8LIuVyvZT29ziCNc48mTSEy-lXfVjewIxuMBs/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/59686/389451_mk07.jpg",
       "publishedAt": "2026-11-30T11:24:00+00:00",
-      "source": "DDay.it",
-      "sourceColor": "#E63946"
-    },
-    {
-      "title": "Jensen Huang davanti al Congresso. Sotto esame i rapporti con la Cina e le vendite di chip Nvidia",
-      "link": "https://images.dday.it/McjQP3FgA9gKlctFF-OLHX0gihvgfsrvRR7fbo9T5jU/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/main_image/59685/a697a3_huang_cover.jpg",
-      "excerpt": "Questa settimana sono previste due audizioni per l'amministratore delegato, una riservata alla Camera e una pubblica al Senato... Leggi tutto",
-      "image": "https://images.dday.it/McjQP3FgA9gKlctFF-OLHX0gihvgfsrvRR7fbo9T5jU/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/main_image/59685/a697a3_huang_cover.jpg",
-      "publishedAt": "2026-11-30T10:31:00+00:00",
-      "source": "DDay.it",
-      "sourceColor": "#E63946"
-    },
-    {
-      "title": "La sicurezza di Internet si regge su una scommessa matematica. L'IA potrebbe farla saltare",
-      "link": "https://images.dday.it/_shXWWya-eCYulBBoWoqrBeO5nROgdu7xUMY1i2q5D0/w:329/h:256/rt:fill/plain/s3%3A%2F%2Fdday-production%2Fsystem%2Fuploads%2Fnews%2Fsquare_crop_img%2F59683%2F9fa5c7_Lucchetto_digitale_e_profilo_wireframe_%D1%81%D0%B8%D1%8F%D1%8E%D1%89%D0%B8%D0%B8%CC%86.png",
-      "excerpt": "Ventuno crittografi hanno creato un gruppo per gestire eventuali violazioni degli algoritmi di cifratura, mentre circolano voci non confermate su una scoperta matematica ottenuta…",
-      "image": "https://images.dday.it/_shXWWya-eCYulBBoWoqrBeO5nROgdu7xUMY1i2q5D0/w:329/h:256/rt:fill/plain/s3%3A%2F%2Fdday-production%2Fsystem%2Fuploads%2Fnews%2Fsquare_crop_img%2F59683%2F9fa5c7_Lucchetto_digitale_e_profilo_wireframe_%D1%81%D0%B8%D1%8F%D1%8E%D1%89%D0%B8%D0%B8%CC%86.png",
-      "publishedAt": "2026-11-30T10:20:00+00:00",
       "source": "DDay.it",
       "sourceColor": "#E63946"
     }
