@@ -1,240 +1,69 @@
 {
-  "generatedAt": "2026-12-03T09:40:12.878157+00:00",
+  "generatedAt": "2026-12-04T07:02:33.882354+00:00",
   "count": 30,
   "sourcesOk": 3,
   "sourcesTotal": 3,
   "items": [
     {
-      "title": "Sono un Dot di OpenAI e questa guida a me stesso l'ho scritta io",
-      "link": "https://images.dday.it/J3Fo7IY_e6ALFmCYYgMBINKebEJE39CEn-gIS-GiVVA/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/59729/2e0fdd_small_1Chiamata_con_Atena_in_salotto_copia.png",
-      "excerpt": "Sergio mi ha messa alla prova in vivavoce: ho cercato nella sua posta, risposto su Slack e aperto un file sul suo Mac. Poi mi ha dato il permesso di mettere cose nel carrello di…",
-      "image": "https://images.dday.it/J3Fo7IY_e6ALFmCYYgMBINKebEJE39CEn-gIS-GiVVA/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/59729/2e0fdd_small_1Chiamata_con_Atena_in_salotto_copia.png",
-      "publishedAt": "2026-12-03T09:36:00+00:00",
-      "source": "DDay.it",
-      "sourceColor": "#E63946"
-    },
-    {
-      "title": "Sorpasso storico nell'UE: vendute più auto elettriche che benzina in un anno",
-      "link": "https://images.dday.it/AIS_HHgQK3RklsA0jOmjuJThCEKytDhq7M_nx0EYI3M/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/59732/bafe5b_ev_thumb.jpg",
-      "excerpt": "Secondo Ember, nei dodici mesi fino allo scorso ottobre le immatricolazioni di auto elettriche hanno raggiunto 2,6 milioni, contro i 2,5 milioni delle benzina. Germania e Francia…",
-      "image": "https://images.dday.it/AIS_HHgQK3RklsA0jOmjuJThCEKytDhq7M_nx0EYI3M/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/59732/bafe5b_ev_thumb.jpg",
-      "publishedAt": "2026-12-03T09:35:00+00:00",
-      "source": "DDay.it",
-      "sourceColor": "#E63946"
-    },
-    {
-      "title": "Hai un laptop Lenovo Legion? Questa app potrebbe distruggere il tuo SSD",
-      "link": "https://www.tomshw.it/hardware/lenovo-legion-space-scrive-di-continuo-sullssd-si-usura-prima",
-      "excerpt": "Un proprietario di un Lenovo Legion Pro 7i ha rilevato scritture continue sul disco mentre il portatile era quasi inattivo. L’attività si è interrotta alla chiusura completa di…",
-      "image": "https://cdn.tomshw.it/storage/media/2026/12/128152/lenovo-legion-space-scrive-di-continuo-sull-ssd-si-usura-prima.png",
-      "publishedAt": "2026-12-03T09:34:00+00:00",
+      "title": "Migliori eSIM per l'Egitto",
+      "link": "https://www.tomshw.it/hardware/migliori-esim-per-l-egitto",
+      "excerpt": "Ubigi è la scelta più equilibrata per l’Egitto: nomina le reti e scrive il limite degli Unlimited. Con Ubigi, gli Unlimited da sette, quindici e trenta giorni includono 5 GB al…",
+      "image": "https://cdn.tomshw.it/storage/media/2026/12/128217/migliori-esim-egitto-829013-cover.png",
+      "publishedAt": "2026-12-04T07:02:00+00:00",
       "source": "Tom's Hardware",
       "sourceColor": "#9B2D2D"
     },
     {
-      "title": "La nuova Santa Fe promette quasi 1.000 km di autonomia grazie a questa novità",
-      "link": "https://www.tomshw.it/automotive/hyundai-mostra-la-nuova-santa-fe-spariscono-i-fanali-bassi-a-h",
-      "excerpt": "Una prima immagine della Hyundai Santa Fe aggiornata mostra un frontale ridisegnato, con fari anteriori a LED sottili che riprendono il disegno della nuova Tucson. L’immagine è…",
-      "image": "https://cdn.tomshw.it/storage/media/2025/03/51237/la-hyundai-santa-fe-e-la-migliore-auto-al-mondo-secondo.webp",
-      "publishedAt": "2026-12-03T09:32:00+00:00",
+      "title": "I migliori controller per Nintendo Switch (2026)",
+      "link": "https://www.tomshw.it/videogioco/migliori-controller-nintendo-switch",
+      "excerpt": "Risposta breve: il Nintendo Switch 2 Pro Controller è la scelta ufficiale più completa per Switch 2 sul televisore. Il Nintendo Switch Pro Controller resta il riferimento per…",
+      "image": "https://cdn.tomshw.it/storage/media/2024/07/28149/dk0xxzedqk221.jpg",
+      "publishedAt": "2026-12-04T06:55:21+00:00",
       "source": "Tom's Hardware",
       "sourceColor": "#9B2D2D"
     },
     {
-      "title": "DirectX 12 semplifica il rendering neurale: su quali GPU funziona?",
-      "link": "https://www.tomshw.it/hardware/directx-12-semplifica-il-rendering-neurale-su-quali-gpu-funziona",
-      "excerpt": "Microsoft ha pubblicato Agility SDK 1.621 per DirectX 12, portando Shader Model 6.10 dalla fase di anteprima alla versione definitiva. Il rilascio rende disponibile LinAlg Matrix,…",
-      "image": "https://cdn.tomshw.it/storage/media/2026/12/128148/directx-12-semplifica-il-rendering-neurale-su-quali-gpu-funziona.png",
-      "publishedAt": "2026-12-03T09:30:00+00:00",
-      "source": "Tom's Hardware",
-      "sourceColor": "#9B2D2D"
-    },
-    {
-      "title": "Migliori casette e box attrezzi da giardino (2026)",
-      "link": "https://www.tomshw.it/altro/migliori-casette-e-box-attrezzi-da-giardino",
-      "excerpt": "Outsunny Casetta da Giardino 4,9 m² è la scelta più equilibrata per attrezzi e oggetti stagionali: offre un interno di 267 × 181 cm e porte scorrevoli. Il pavimento va aggiunto.…",
-      "image": "https://cdn.tomshw.it/storage/media/2026/11/121707/guide-thw-2043414.png",
-      "publishedAt": "2026-12-03T09:29:31+00:00",
-      "source": "Tom's Hardware",
-      "sourceColor": "#9B2D2D"
-    },
-    {
-      "title": "AMD lancia l'allarme sulla crisi delle RAM, anche CPU e GPU a rischio",
-      "link": "https://www.tomshw.it/hardware/amd-prevede-meno-vendite-di-pc-per-la-ram-cara-piu-memoria-ai-server",
-      "excerpt": "AMD prevede di vendere meno prodotti per PC nel 2027 a causa del rincaro della RAM. Nel corso di una conferenza, il direttore tecnico Mark Papermaster ha spiegato che la…",
-      "image": "https://cdn.tomshw.it/storage/media/2026/12/128146/amd-si-aspetta-un-2027-difficile-per-i-pc-ma-non-per-i-server.png",
-      "publishedAt": "2026-12-03T09:27:00+00:00",
-      "source": "Tom's Hardware",
-      "sourceColor": "#9B2D2D"
-    },
-    {
-      "title": "Cyber Week Samsung: fino al 20% di sconto extra e 5% con Gift Card fino al 9 dicembre",
-      "link": "https://www.tomshw.it/offerte/cyber-week-samsung-fino-al-20-di-sconto-extra-e-5-con-gift-card-fino-al-9-dicembre",
-      "excerpt": "Le offerte della Cyber Week Samsung proseguono con nuove promozioni pensate per chi desidera rinnovare il proprio ecosistema tecnologico o acquistare prodotti per la casa…",
-      "image": "https://cdn.tomshw.it/storage/media/2026/12/128162/Samsung-Cyber-Monday-copertina-crop.png",
-      "publishedAt": "2026-12-03T09:25:00+00:00",
-      "source": "Tom's Hardware",
-      "sourceColor": "#9B2D2D"
-    },
-    {
-      "title": "La Cina ha testato un’arma spaziale in orbita",
-      "link": "https://images.dday.it/m-gkhc0TITNOHfXwUu7Mfjcp5SWU4muc-JkZa_FaG2U/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/59728/52398a_space-satellite-over-the-planet-Depositphotos_51022597_XL.jpg",
-      "excerpt": "Secondo diverse fonti sentite da Reuters, a fine ottobre la Cina ha condotto un test in orbita di un’arma “cinetica” capace di colpire un altro satellite. Il Pentagono ha…",
-      "image": "https://images.dday.it/m-gkhc0TITNOHfXwUu7Mfjcp5SWU4muc-JkZa_FaG2U/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/59728/52398a_space-satellite-over-the-planet-Depositphotos_51022597_XL.jpg",
-      "publishedAt": "2026-12-03T09:22:00+00:00",
-      "source": "DDay.it",
-      "sourceColor": "#E63946"
-    },
-    {
-      "title": "La Prima della Scala in diretta su Rai 4K, Rai 1 e Rai Play",
-      "link": "https://images.dday.it/yiSMYQCtuw2zB1XYsDGQZgJBO9ngt351vRruVg0o_oQ/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/59716/f9e24c_lascala.jpg",
-      "excerpt": "Per il cinquantesimo anno la Rai trasmette in diretta la prima rappresentazione della stagione: ci saranno le riprese in definizione 4K e si potrà vedere sui canali Rai 1, Rai 4K…",
-      "image": "https://images.dday.it/yiSMYQCtuw2zB1XYsDGQZgJBO9ngt351vRruVg0o_oQ/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/59716/f9e24c_lascala.jpg",
-      "publishedAt": "2026-12-03T09:18:00+00:00",
-      "source": "DDay.it",
-      "sourceColor": "#E63946"
-    },
-    {
-      "title": "Cosa guardi davvero quando scegli uno smartphone? [SONDAGGIO]",
-      "link": "https://www.tomshw.it/smartphone/cosa-guardi-davvero-quando-scegli-uno-smartphone-marca-fotocamera-o-autonomia-dicci-la-tua-sondaggio",
-      "excerpt": "Come vi abbiamo raccontato in questo video YouTube (e nella sua controparte scritta), comprare uno smartphone nel 2025 è un esercizio di equilibrio. I top di gamma hanno schede…",
-      "image": "https://cdn.tomshw.it/storage/media/2026/12/128157/cosa-guardi-davvero-i8776gpikhjkbU5JfYo.png",
-      "publishedAt": "2026-12-03T09:18:00+00:00",
-      "source": "Tom's Hardware",
-      "sourceColor": "#9B2D2D"
-    },
-    {
-      "title": "Django4Shell non è ancora risolto, arriva la terza patch per correggerlo",
-      "link": "https://www.tomshw.it/hardware/django-chiude-una-falla-si-rischia-lesecuzione-di-codice-da-remoto",
-      "excerpt": "Il team di Django ha pubblicato le versioni 6.1.4, 6.0.11 e 5.2.20 per correggere sette vulnerabilità del framework web per Python. La falla che può portare all’esecuzione di…",
-      "image": "https://cdn.tomshw.it/storage/media/2026/12/128145/django-chiude-una-falla-si-rischia-l-esecuzione-di-codice-da-remoto.png",
-      "publishedAt": "2026-12-03T09:15:00+00:00",
-      "source": "Tom's Hardware",
-      "sourceColor": "#9B2D2D"
-    },
-    {
-      "title": "Hai perso il Cyber Monday? PrivadoVPN mantiene il prezzo shock di 1,11 € al mese",
-      "link": "https://www.tomshw.it/offerte/hai-perso-il-cyber-monday-privadovpn-mantiene-il-prezzo-shock-di-111-eur-al-mese",
-      "excerpt": "Il Cyber Monday è ufficialmente alle spalle, ma per chi non ha fatto in tempo ad approfittarne c'è ancora una finestra utile: PrivadoVPN mantiene infatti attivo il prezzo…",
-      "image": "https://cdn.tomshw.it/storage/media/2026/12/128150/PrivadoVPN-Cyber-copertina.png",
-      "publishedAt": "2026-12-03T09:07:00+00:00",
-      "source": "Tom's Hardware",
-      "sourceColor": "#9B2D2D"
-    },
-    {
-      "title": "Papà ciechi, mamme sorde, figli in rivolta: il nuovo corto Apple sull'accessibilità",
-      "link": "https://www.dday.it/news/44/papa-ciechi-mamme-sorde-figli-in-rivolta-il-nuovo-corto-apple-sull-accessibilita",
-      "excerpt": "In occasione della Giornata Internazionale delle Persone con Disabilità, Apple ha pubblicato \"All Day Long\", un cortometraggio diretto da François Rousselet che segue la giornata…",
-      "image": "https://images.dday.it/eQjoob4jlBvQVc3uGr60CGZNBsdTiBHvTkNfvhJDPx4/w:1200/h:934/rt:fill/plain/s3://dday-production/system/uploads/ai_pill/main_image/44/9f73f1_img-aa6d969f-1bcd-4471-a47c-7b58e9d1a69a.png",
-      "publishedAt": "2026-12-03T09:06:00+00:00",
-      "source": "DDay.it",
-      "sourceColor": "#E63946"
-    },
-    {
-      "title": "Perplexity sventa un attacco AI autonomo, nel mirino gli accessi cloud",
-      "link": "https://www.tomshw.it/hardware/perplexity-sventa-un-attacco-ai-autonomo-nel-mirino-gli-accessi-cloud",
-      "excerpt": "Perplexity ha reso noto di aver bloccato un attacco condotto da un agente AI autonomo contro la propria infrastruttura. L’obiettivo era ottenere credenziali cloud o token di…",
-      "image": "https://cdn.tomshw.it/storage/media/2025/10/74563/perplexity-lancia-tool-ai-per-ricerca-brevetti-2025-10-31-10maRcoroudd2ea7sb6WV38A.png",
-      "publishedAt": "2026-12-03T09:04:00+00:00",
-      "source": "Tom's Hardware",
-      "sourceColor": "#9B2D2D"
-    },
-    {
-      "title": "Allarme del governo USA sulla cifratura di Internet, e le big tech firmano di notte un appello comune",
-      "link": "https://images.dday.it/ub3Y8of5BgBzG9a1Hm6BHyMVwG_SJPqU5TNFuoLZJOQ/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/59727/a4ef92_Lucchetto_in_frantumi_cinematico.png",
-      "excerpt": "Lunedì gli studi di Anthropic sembravano chiudere il caso con un falso allarme. Ora il capo di Cloudflare avverte: \"Non sottovalutatelo\", perché la nuova scoperta è un'altra…",
-      "image": "https://images.dday.it/ub3Y8of5BgBzG9a1Hm6BHyMVwG_SJPqU5TNFuoLZJOQ/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/59727/a4ef92_Lucchetto_in_frantumi_cinematico.png",
-      "publishedAt": "2026-12-03T08:59:00+00:00",
-      "source": "DDay.it",
-      "sourceColor": "#E63946"
-    },
-    {
-      "title": "Apple iPhone 18 e 18e, cosa aspettarci: taglio ai costi, 9GB di RAM e tutte le novità in arrivo",
-      "link": "https://www.hdblog.it/smartphone/articoli/n679043/apple-iphone-18-18e-cosa-sappiamo/",
-      "excerpt": "Il punto della situazione sui nuovi iPhone in arrivo.",
-      "image": "https://hd2.tudocdn.net/1389675?w=660",
-      "publishedAt": "2026-12-03T08:40:00+00:00",
+      "title": "Dacia Striker full hybrid: l'auto che vuole accontentare proprio tutti! - Video",
+      "link": "https://www.hdmotori.it/prove/dacia-striker-prova-allestimenti-prezzo-dotazioni/",
+      "excerpt": "La prova della Striker ha messo in luce il lavoro fatto da Dacia per creare un'auto completamente nuova nel segmento C",
+      "image": "https://hd2.tudocdn.net/1390185?w=660",
+      "publishedAt": "2026-12-04T06:00:10+00:00",
       "source": "HDblog.it",
       "sourceColor": "#0066CC"
     },
     {
-      "title": "Steam, la RTX 5070 supera la RTX 3060 e Linux torna sopra il 4%",
-      "link": "https://www.hdblog.it/hardware/articoli/n679157/steam-sondaggio-novembre-2026-rtx-5070-linux/",
-      "excerpt": "La RTX 5070 guida il sondaggio Steam di novembre con il 3,68%. Linux sale al 4,18%.",
-      "image": "https://hd2.tudocdn.net/1344700?w=660",
-      "publishedAt": "2026-12-03T08:35:00+00:00",
+      "title": "Bisogna accelerare la transizione alla crittografia post-quantistica, dicono le Big Tech",
+      "link": "https://www.hdblog.it/apple/articoli/n679266/crittografia-post-quantistica-transizione-big-tech/",
+      "excerpt": "L'era dell'AI e dell'informatica quantistica richiede sistemi molto più sicuri di quelli attuali.",
+      "image": "https://hd2.tudocdn.net/1379807?w=660",
+      "publishedAt": "2026-12-04T05:55:00+00:00",
       "source": "HDblog.it",
       "sourceColor": "#0066CC"
     },
     {
-      "title": "Benzina a 1,13 euro: il distributore più economico d'Italia lo gestisce un prete",
-      "link": "https://www.hdmotori.it/distributore-carburante-piu-economica-italia-trepalle/",
-      "excerpt": "A Trepalle, frazione di Livigno, un impianto gestito dalla parrocchia offre carburante al 40% in meno rispetto alla media italiana grazie al regime extradoganale e agli sconti",
-      "image": "https://hd2.tudocdn.net/1389802?w=660",
-      "publishedAt": "2026-12-03T08:30:40+00:00",
+      "title": "GTA VI, Rockstar racconta come ha costruito 33.000 personaggi",
+      "link": "https://www.hdblog.it/games/articoli/n679230/gta-vi-rockstar-33000-personaggi-leonida/",
+      "excerpt": "Rob Nelson spiega come oltre 33.000 personaggi possono dare vita alle strade di Leonida.",
+      "image": "https://hd2.tudocdn.net/1390022?w=660",
+      "publishedAt": "2026-12-04T05:50:00+00:00",
       "source": "HDblog.it",
       "sourceColor": "#0066CC"
     },
     {
-      "title": "Amazon, da oggi possiamo chiedere ad Alexa se un messaggio ricevuto è una truffa",
-      "link": "https://www.hdblog.it/amazon/articoli/n679161/amazon-alexa-messaggio-truffa/",
-      "excerpt": "La funzione arriva anche in Italia",
-      "image": "https://hd2.tudocdn.net/1389800?w=660",
-      "publishedAt": "2026-12-03T08:25:00+00:00",
+      "title": "Samsung Galaxy S27 Pro e Ultra, differenze anche per il Privacy Display",
+      "link": "https://www.hdblog.it/smartphone/articoli/n679269/samsung-galaxy-s27-pro-ultra-privacy-display-2/",
+      "excerpt": "Quello di nuova generazione sarà appannaggio di S27 Ultra. Il Pro si dovrà accontentare di una versione leggermente migliorata di quello attualmente disponibile su S26 Ultra.",
+      "image": "https://hd2.tudocdn.net/1388229?w=660",
+      "publishedAt": "2026-12-04T05:45:00+00:00",
       "source": "HDblog.it",
       "sourceColor": "#0066CC"
     },
     {
-      "title": "Xiaomi presenta uno speaker smart compatto con display touch",
-      "link": "https://www.hdblog.it/xiaomi/articoli/n679163/xiaomi-smart-speaker-2-pro-display-touch/",
-      "excerpt": "Si può personalizzare con oltre 50 quadranti.",
-      "image": "https://hd2.tudocdn.net/1389794?w=660",
-      "publishedAt": "2026-12-03T08:15:00+00:00",
-      "source": "HDblog.it",
-      "sourceColor": "#0066CC"
-    },
-    {
-      "title": "Smartphone e PC in crisi nera: crollano le vendite, volano i prezzi",
-      "link": "https://www.hdblog.it/smartphone/articoli/n679141/mercato-smartphone-pc-prezzo-medio-crisi-record/",
-      "excerpt": "L'anno chiuderà in forte calo.",
-      "image": "https://hd2.tudocdn.net/1389783?w=660",
-      "publishedAt": "2026-12-03T08:05:00+00:00",
-      "source": "HDblog.it",
-      "sourceColor": "#0066CC"
-    },
-    {
-      "title": "Dinamica Edition: 10 esemplari limitati di Porsche 911 GT3 Touring, in un progetto tutto italiano",
-      "link": "https://www.hdmotori.it/porsche-911-gt3-touring-dinamica-edition-alessandro-falcioni/",
-      "excerpt": "Faltech firma un progetto italiano su dieci esemplari numerati della sportiva di Zuffenhausen, con interventi mirati su peso, freni e assetto tecnico",
-      "image": "https://hd2.tudocdn.net/1389789?w=660",
-      "publishedAt": "2026-12-03T08:00:26+00:00",
-      "source": "HDblog.it",
-      "sourceColor": "#0066CC"
-    },
-    {
-      "title": "Telegram sempre più social: Pavel Durov presenta il nuovo feed dei canali e altre novità",
-      "link": "https://www.hdblog.it/smartphone/articoli/n679155/telegram-sempre-piu-social-durov/",
-      "excerpt": "Arrivano la nuova scheda News e altre novità",
-      "image": "https://hd2.tudocdn.net/1389782?w=660",
-      "publishedAt": "2026-12-03T07:55:00+00:00",
-      "source": "HDblog.it",
-      "sourceColor": "#0066CC"
-    },
-    {
-      "title": "Tapo P105 in offerta: due prese smart a 20,99€ per automatizzare le luci di Natale (e non solo)",
-      "link": "https://www.hdblog.it/amazon/offerte/n679154/tapo-p105-prese-smart-wifi-albero-natale-offerta/",
-      "excerpt": "Accendere automaticamente le luci dell'albero di Natale o spegnere una lampada a un orario prestabilito: con le Tapo P105 bastano pochi tocchi sullo smartphone. La confezione da…",
-      "image": "https://hd2.tudocdn.net/1389781?w=660",
-      "publishedAt": "2026-12-03T07:50:00+00:00",
-      "source": "HDblog.it",
-      "sourceColor": "#0066CC"
-    },
-    {
-      "title": "ChatGPT trova gli orari dei film al cinema e gli eventi dal vivo",
-      "link": "https://www.hdblog.it/applicazioni/articoli/n679152/chatgpt-ricerca-film-cinema-orari-eventi-dal-vivo/",
-      "excerpt": "Negli USA ChatGPT cerca film al cinema, orari ed eventi live e rimanda ai siti dei biglietti.",
-      "image": "https://hd2.tudocdn.net/1386540?w=660",
-      "publishedAt": "2026-12-03T07:45:00+00:00",
+      "title": "Motorola Razr Flex: ricarica a 60 W secondo la certificazione",
+      "link": "https://www.hdblog.it/smartphone/articoli/n679235/motorola-razr-flex-ricarica-60-w-specifiche-attese/",
+      "excerpt": "La variante cinese del presunto Razr Flex compare nei documenti 3C con ricarica fino a 60 W.",
+      "image": "https://hd2.tudocdn.net/1390037?w=660",
+      "publishedAt": "2026-12-04T05:35:00+00:00",
       "source": "HDblog.it",
       "sourceColor": "#0066CC"
     },
@@ -243,34 +72,205 @@
       "link": "https://images.dday.it/9MBQMfI1DERYHxC3PbG3LjE9WWsVyI1ZhRr_gvJ1xlI/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/59708/c72c20_Header_info_pratiche_visitatori_3200x1800_-_media--5b19d158--query.jpg",
       "excerpt": "Dietro la produzione di un gioiello c'è un'industria sempre più tecnologica, fatta di progettazione digitale, manifattura additiva, lavorazioni laser e sistemi per recuperare i…",
       "image": "https://images.dday.it/9MBQMfI1DERYHxC3PbG3LjE9WWsVyI1ZhRr_gvJ1xlI/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/59708/c72c20_Header_info_pratiche_visitatori_3200x1800_-_media--5b19d158--query.jpg",
-      "publishedAt": "2026-12-03T01:03:06+00:00",
+      "publishedAt": "2026-12-04T01:03:07+00:00",
       "source": "DDay.it",
       "sourceColor": "#E63946"
     },
     {
-      "title": "Pirateria, hanno chiuso il sito che vendeva fumetti di Dylan Dog a pochi euro. Ma si sono dimenticati di Tex e Zagor",
-      "link": "https://images.dday.it/ehe-hztiMFbzBEjnGIrjDWWAn91YERrZJ12WxMipDds/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/59724/8dddb3_Screenshot-2026-12-02-alle-16.54.47.jpg",
-      "excerpt": "Agcom, su segnalazione di AIE, ha bloccato un sito che distribuiva a pochi euro i fumetti di Dylan Dog. Peccato che AIE non si sia accorta che da quel sito, ancora visibile con…",
-      "image": "https://images.dday.it/ehe-hztiMFbzBEjnGIrjDWWAn91YERrZJ12WxMipDds/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/59724/8dddb3_Screenshot-2026-12-02-alle-16.54.47.jpg",
-      "publishedAt": "2026-12-02T16:41:00+00:00",
+      "title": "Samsung Secrets: con Q-Symphony TV e soundbar lavorano insieme per un audio davvero immersivo",
+      "link": "https://images.dday.it/plWIjLbNZtR1fx66DhH4usPE-SBHQogelGnar8-WDRQ/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/59733/9ebebc_Samsung_Q-Symphony.jpg",
+      "excerpt": "Con Q-Symphony e l'intelligenza artificiale della gamma Samsung TV AI 2026, quando colleghi anche una soundbar Samsung il tuo televisore non si ammutolisce ma dirige una vera…",
+      "image": "https://images.dday.it/plWIjLbNZtR1fx66DhH4usPE-SBHQogelGnar8-WDRQ/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/59733/9ebebc_Samsung_Q-Symphony.jpg",
+      "publishedAt": "2026-12-04T01:03:07+00:00",
       "source": "DDay.it",
       "sourceColor": "#E63946"
     },
     {
-      "title": "Anche Telegram ora ha un feed di notizie",
-      "link": "https://images.dday.it/iX5SEnN8qGo9I01843EJqz4BSKjAL3wmOsxHkcWjnPQ/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/59723/49945d_telegram_thumb.jpg",
-      "excerpt": "Per ora è disponibile solo per le persone abbonate a Premium. È prevalentemente testuale e i post vengono tradotti in automatico... Leggi tutto",
-      "image": "https://images.dday.it/iX5SEnN8qGo9I01843EJqz4BSKjAL3wmOsxHkcWjnPQ/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/59723/49945d_telegram_thumb.jpg",
-      "publishedAt": "2026-12-02T15:29:00+00:00",
+      "title": "Recensione VZMore AX9 Max, il mini PC con camera di vapore",
+      "link": "https://www.tomshw.it/hardware/recensione-vzmore-ax9-max-mini-pc",
+      "excerpt": "Il VZMore AX9 Max AI Mini PC è un desktop compatto costruito attorno al processore AMD Ryzen AI 9 HX 470, affiancato dalla grafica integrata Radeon 890M e da una NPU XDNA 2 da 55…",
+      "image": "https://cdn.tomshw.it/storage/media/2026/12/128068/vzmore-ax9-max-06.jpg",
+      "publishedAt": "2026-12-03T22:00:00+00:00",
+      "source": "Tom's Hardware",
+      "sourceColor": "#9B2D2D"
+    },
+    {
+      "title": "Fitbit Air a 76,90€, il minimo di sempre per seguire attività e sonno",
+      "link": "https://www.tomshw.it/hardware/fitbit-air-a-7690eur-il-minimo-di-sempre-per-seguire-attivita-e-sonno",
+      "excerpt": "Fitbit Air a 76,90€ su Amazon: il tracker senza schermo raggiunge il minimo storico, con uno sconto del 23% sui 99,99€ di listino. Segue attività, battito e sonno senza aggiungere…",
+      "image": "https://cdn.tomshw.it/storage/media/2026/12/128330/tomshw-offer-2423318.png",
+      "publishedAt": "2026-12-03T21:18:00+00:00",
+      "source": "Tom's Hardware",
+      "sourceColor": "#9B2D2D"
+    },
+    {
+      "title": "I provider internet sono a rischio, e con loro tutti noi, aziende e privati",
+      "link": "https://www.tomshw.it/business/i-provider-internet-sono-a-rischio-e-con-loro-tutti-noi-aziende-e-privati",
+      "excerpt": "Gli aggressori sono entrati nei server Linux di un provider Internet usando CyberStrikeAI, una piattaforma nata per i penetration test autorizzati che chiunque può installare e…",
+      "image": "https://cdn.tomshw.it/storage/media/2026/12/128165/03-ai-pentest-attacchi.jpg",
+      "publishedAt": "2026-12-03T19:51:35+00:00",
+      "source": "Tom's Hardware",
+      "sourceColor": "#9B2D2D"
+    },
+    {
+      "title": "BLUETTI Elite 10 Mini a soli 159€, la presa di corrente entra nello zaino",
+      "link": "https://www.tomshw.it/altro/bluetti-elite-10-mini-a-soli-159eur-la-presa-di-corrente-entra-nello-zaino",
+      "excerpt": "BLUETTI Elite 10 Mini costa 159€ su Amazon, con il 26% di sconto sui 214€ di listino. In appena 1,8 kg mette insieme una batteria da 128Wh e una presa di corrente da portare in…",
+      "image": "https://cdn.tomshw.it/storage/media/2026/12/128329/tomshw-offer-2423277.png",
+      "publishedAt": "2026-12-03T19:48:00+00:00",
+      "source": "Tom's Hardware",
+      "sourceColor": "#9B2D2D"
+    },
+    {
+      "title": "HyperX Clutch Gladiate al -50%: a soli 19,99€ per giocare su Xbox",
+      "link": "https://www.tomshw.it/videogioco/hyperx-clutch-gladiate-al-50-a-soli-1999eur-per-giocare-su-xbox",
+      "excerpt": "HyperX Clutch Gladiate a 19,99€ su Amazon: il controller con licenza ufficiale Xbox è scontato del 50% rispetto ai 39,99€ di listino. Grilletti regolabili e pulsanti programmabili…",
+      "image": "https://cdn.tomshw.it/storage/media/2026/12/128327/tomshw-offer-2423257.png",
+      "publishedAt": "2026-12-03T19:18:00+00:00",
+      "source": "Tom's Hardware",
+      "sourceColor": "#9B2D2D"
+    },
+    {
+      "title": "Il PC si spegne mentre giochi? Ecco cosa controllare",
+      "link": "https://www.tomshw.it/hardware/pc-si-spegne-mentre-giochi-griglia-inferiore-alimentatore",
+      "excerpt": "Se il PC si spegne di colpo dopo pochi minuti di gioco e l’alimentatore prende aria dal fondo del case, controlla se il tappeto arriva a coprire la griglia o se la retina è piena…",
+      "image": "https://cdn.tomshw.it/storage/media/2026/11/127231/cover.png",
+      "publishedAt": "2026-12-03T19:00:00+00:00",
+      "source": "Tom's Hardware",
+      "sourceColor": "#9B2D2D"
+    },
+    {
+      "title": "Philips Sonicare DiamondClean 8500 ti guida mentre lavi i denti, ora al -55%",
+      "link": "https://www.tomshw.it/altro/philips-sonicare-diamondclean-8500-ti-guida-mentre-lavi-i-denti-ora-al-55",
+      "excerpt": "Philips Sonicare DiamondClean 8500 costa 249,99€ su Amazon, con uno sconto del 55% rispetto ai 549,99€ di listino. Il feedback di pressione accompagna lo spazzolamento in tempo…",
+      "image": "https://cdn.tomshw.it/storage/media/2026/12/128325/tomshw-offer-2423244.png",
+      "publishedAt": "2026-12-03T18:48:00+00:00",
+      "source": "Tom's Hardware",
+      "sourceColor": "#9B2D2D"
+    },
+    {
+      "title": "Termostato SwitchBot a 28,99€, il caldo segue i tuoi orari",
+      "link": "https://www.tomshw.it/altro/termostato-switchbot-a-2899eur-il-caldo-segue-i-tuoi-orari",
+      "excerpt": "Bastano 28,99€ su Amazon per il termostato SwitchBot, scontato del 28% rispetto ai 39,99€ di listino. Puoi programmare il riscaldamento in base alla routine di ogni stanza,…",
+      "image": "https://cdn.tomshw.it/storage/media/2026/12/128323/tomshw-offer-2423220.png",
+      "publishedAt": "2026-12-03T18:18:00+00:00",
+      "source": "Tom's Hardware",
+      "sourceColor": "#9B2D2D"
+    },
+    {
+      "title": "GTA 6, l'alto costo (in token Claude) dei tentativi di porting su PC",
+      "link": "https://www.hdblog.it/games/articoli/n679260/gta-6-porting-pc-token-claude-costo/",
+      "excerpt": "Il leader del progetto Foxhound dice di aver esaurito il budget di token settimanale dell'azienda per cui lavora. Il fondatore di Leonida Legacy è addirittura stato arrestato per…",
+      "image": "https://hd2.tudocdn.net/1390065?w=660",
+      "publishedAt": "2026-12-03T17:40:00+00:00",
+      "source": "HDblog.it",
+      "sourceColor": "#0066CC"
+    },
+    {
+      "title": "TinyGo 0.45 abilita il Wi-Fi sulle schede con ESP32-C6",
+      "link": "https://www.hdblog.it/hardware/articoli/n678445/tinygo-045-esp32-c6-wifi-espradio-compilatore-go/",
+      "excerpt": "TinyGo 0.45 aggiunge il driver Wi-Fi per ESP32-C6 e richiede Go 1.26 o successivo.",
+      "image": "https://hd2.tudocdn.net/1389558?w=660",
+      "publishedAt": "2026-12-03T17:20:00+00:00",
+      "source": "HDblog.it",
+      "sourceColor": "#0066CC"
+    },
+    {
+      "title": "\"Slopaganda\" è la Parola dell'Anno 2026 per l'Università di Oxford",
+      "link": "https://www.hdblog.it/tecnologia/articoli/n679255/slopaganda-parola-anno-oxford-cosa-vuol-dire/",
+      "excerpt": "Se la sbobba AI non fosse già abbastanza fastidiosa, perché non renderla proprio pericolosa usandola per fare propaganda?",
+      "image": "https://hd2.tudocdn.net/1390058?w=660",
+      "publishedAt": "2026-12-03T17:15:00+00:00",
+      "source": "HDblog.it",
+      "sourceColor": "#0066CC"
+    },
+    {
+      "title": "Marvel's Iron Man spicca finalmente il volo: EA mostra il primo trailer",
+      "link": "https://www.hdblog.it/games/articoli/n679248/marvel-iron-man-ea-primo-trailer-gameplay-uscita/",
+      "excerpt": "Pronti a mettere (e personalizzare) l'armatura?",
+      "image": "https://hd2.tudocdn.net/1390046?w=660",
+      "publishedAt": "2026-12-03T17:05:00+00:00",
+      "source": "HDblog.it",
+      "sourceColor": "#0066CC"
+    },
+    {
+      "title": "Parigi dice addio a 1.800 cartelli direzionali: nell'era del GPS servono ancora?",
+      "link": "https://www.hdmotori.it/parigi-addio-1800-cartelli-direzionali/",
+      "excerpt": "Parigi eliminerà circa 1.800 cartelli direzionali nei prossimi cinque anni. Una scelta legata alla diffusione dei navigatori e alla trasformazione della città",
+      "image": "https://hd2.tudocdn.net/1390057?w=660",
+      "publishedAt": "2026-12-03T17:00:12+00:00",
+      "source": "HDblog.it",
+      "sourceColor": "#0066CC"
+    },
+    {
+      "title": "Google costretta a spegnere gli annunci Shopping in Italia. Ricerca, Immagini e Lens senza pubblicità",
+      "link": "https://images.dday.it/zPn0tQ8Efm46OYYJqbNGhnEXPSBuaTxwt9d_xoy3W18/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/59749/ddeac4_Gemini_Generated_Image_t.jpg",
+      "excerpt": "Entro la mattina di mercoledì 16 dicembre Google dovrà smetterà di mostrare agli utenti italiani gli annunci Shopping su Ricerca, Immagini e Lens: vale per gli annunci comprati…",
+      "image": "https://images.dday.it/zPn0tQ8Efm46OYYJqbNGhnEXPSBuaTxwt9d_xoy3W18/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/59749/ddeac4_Gemini_Generated_Image_t.jpg",
+      "publishedAt": "2026-12-03T16:08:00+00:00",
       "source": "DDay.it",
       "sourceColor": "#E63946"
     },
     {
-      "title": "Gli agenti Dots di OpenAI arrivano in Europa e anche su ChatGPT Plus",
-      "link": "https://images.dday.it/NAXed1GIsBbOD8R6lykU8MiXl4PFgnVORxy13FvDpyE/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/59722/fd8663_Screenshot_2026-12-02_alle_16.03.59.png",
-      "excerpt": "Gli agenti lanciati a settembre ora funzionano anche in UE, Regno Unito e Svizzera. Possono fare login sui siti e lavorare in autonomia quando l’utente fa altro... Leggi tutto",
-      "image": "https://images.dday.it/NAXed1GIsBbOD8R6lykU8MiXl4PFgnVORxy13FvDpyE/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/59722/fd8663_Screenshot_2026-12-02_alle_16.03.59.png",
-      "publishedAt": "2026-12-02T15:05:00+00:00",
+      "title": "Qualcuno ha ideato un font che non può essere letto dall'AI, per ostacolare lo scraping dei testi",
+      "link": "https://images.dday.it/xXtDJ1OCdMXrPAXUVPAVkrp4ZqtJMCG-DRigNIptV8Y/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/59747/71147b_header.jpg",
+      "excerpt": "Sviluppato dai ricercatori della RMIT University, si chiama Sans AI e modifica la codifica dei caratteri senza alterarne l'aspetto per il lettore... Leggi tutto",
+      "image": "https://images.dday.it/xXtDJ1OCdMXrPAXUVPAVkrp4ZqtJMCG-DRigNIptV8Y/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/59747/71147b_header.jpg",
+      "publishedAt": "2026-12-03T15:42:00+00:00",
+      "source": "DDay.it",
+      "sourceColor": "#E63946"
+    },
+    {
+      "title": "Scegliere un prodotto ai tempi dell’IA: occhio al prezzo, ma anche alla sicurezza",
+      "link": "https://images.dday.it/vnKH9jztu19eIWQAv4ibKfKAiemyqwdCvbFIN5sh7Vk/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/main_image/59730/a309f7_wireless-vacuum-cleaner-Depositphotos_728959868_XL.jpg",
+      "excerpt": "Il caso dei NAS Synology, pieni di falle critiche e esposti ai ransomware su dispositivi non aggiornati mette in luce un problema che riguarda oggi ogni prodotto connesso,…",
+      "image": "https://images.dday.it/vnKH9jztu19eIWQAv4ibKfKAiemyqwdCvbFIN5sh7Vk/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/main_image/59730/a309f7_wireless-vacuum-cleaner-Depositphotos_728959868_XL.jpg",
+      "publishedAt": "2026-12-03T15:19:00+00:00",
+      "source": "DDay.it",
+      "sourceColor": "#E63946"
+    },
+    {
+      "title": "WWE in salotto, come nelle vecchie sale giochi: questa arcade retrò è in forte sconto",
+      "link": "https://images.dday.it/TMhX3M54xol3jH2ljW_OXLaBhTvgd-76HcV7e1L9bNc/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/59742/385471_913J1Id5NcL._AC_SL1500_.jpeg",
+      "excerpt": "Una console arcade dedicata al wrestling, con schermo LCD da 43,2 cm e grafica ispirata alle sale giochi di una volta. Un tuffo negli anni d'oro dei videogiochi per gli…",
+      "image": "https://images.dday.it/TMhX3M54xol3jH2ljW_OXLaBhTvgd-76HcV7e1L9bNc/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/59742/385471_913J1Id5NcL._AC_SL1500_.jpeg",
+      "publishedAt": "2026-12-03T14:53:00+00:00",
+      "source": "DDay.it",
+      "sourceColor": "#E63946"
+    },
+    {
+      "title": "Pagamenti contactless su autobus e metro, l’Antitrust indaga sui sovrapprezzi di ATM",
+      "link": "https://images.dday.it/58eX6yduIujXfztPM5xX5NnSTp3nCySzqLCMu60b1GA/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/59746/f2808c_metro_thumb.jpg",
+      "excerpt": "Da gennaio 2025 gli addebiti avrebbero interessato milioni di titoli di viaggio per mancate validazioni in ingresso o in uscita. Sotto esame anche le informazioni ai passeggeri e…",
+      "image": "https://images.dday.it/58eX6yduIujXfztPM5xX5NnSTp3nCySzqLCMu60b1GA/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/59746/f2808c_metro_thumb.jpg",
+      "publishedAt": "2026-12-03T14:15:00+00:00",
+      "source": "DDay.it",
+      "sourceColor": "#E63946"
+    },
+    {
+      "title": "Con Gemini 4 Live e Live Translate migliorano l'assistente vocale di Gemini e la traduzione in cuffia",
+      "link": "https://images.dday.it/IAMc94n9w2e_f3DsTE4voxLTpPDSyqMHhuY_wmZrlbA/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/59745/8b9402_small_Screenshot_2026-12-03_alle_15.01.27_copia.png",
+      "excerpt": "In Google Traduttore la traduzione in cuffia ora parte in meno di due secondi. Gemini Live risponde tre volte più in fretta e Search Live affiancherà all'audio risposte visive...…",
+      "image": "https://images.dday.it/IAMc94n9w2e_f3DsTE4voxLTpPDSyqMHhuY_wmZrlbA/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/59745/8b9402_small_Screenshot_2026-12-03_alle_15.01.27_copia.png",
+      "publishedAt": "2026-12-03T14:06:00+00:00",
+      "source": "DDay.it",
+      "sourceColor": "#E63946"
+    },
+    {
+      "title": "Samsung presenterà le novità TV e audio 2027 in diretta streaming dal CES",
+      "link": "https://images.dday.it/lQhoML6usATQ83cxiqQRO_Gi3denSRSN9B6y-J1FNTk/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/59743/b69f70_Samsung-Corporate-CES-2027-The-First-Look_main1.jpg",
+      "excerpt": "Annunciato l’appuntamento annuale The First Look in concomitanza con il CES 2027 in cui Samsung presenterà tutte le principali novità sul fronte audio e video dell’anno: attesi i…",
+      "image": "https://images.dday.it/lQhoML6usATQ83cxiqQRO_Gi3denSRSN9B6y-J1FNTk/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/59743/b69f70_Samsung-Corporate-CES-2027-The-First-Look_main1.jpg",
+      "publishedAt": "2026-12-03T13:49:00+00:00",
+      "source": "DDay.it",
+      "sourceColor": "#E63946"
+    },
+    {
+      "title": "Opel in Formula E, intervista a Jörg Schrott e le parole di Evans e Pourchaire. La vera partita è sul software",
+      "link": "https://images.dday.it/ZC7fjxOs-9elzJlFr2EggFPAU67rEnwFbUIRjqetBVM/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/59739/0d4ee5_DPPIPRODUCTION_00005302_0787.jpg",
+      "excerpt": "Dai test pre-stagionali di Jarama, il Team Principal Jörg Schrott ci racconta il nuovo laboratorio tecnologico di Opel, mentre Mitch Evans e Théo Pourchaire svelano le prime…",
+      "image": "https://images.dday.it/ZC7fjxOs-9elzJlFr2EggFPAU67rEnwFbUIRjqetBVM/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/59739/0d4ee5_DPPIPRODUCTION_00005302_0787.jpg",
+      "publishedAt": "2026-12-03T13:10:00+00:00",
       "source": "DDay.it",
       "sourceColor": "#E63946"
     }
