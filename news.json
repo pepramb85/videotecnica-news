@@ -1,17 +1,188 @@
 {
-  "generatedAt": "2026-12-04T16:33:33.870761+00:00",
+  "generatedAt": "2026-12-05T00:25:50.980138+00:00",
   "count": 30,
   "sourcesOk": 3,
   "sourcesTotal": 3,
   "items": [
     {
-      "title": "Creality Ender-3 V3 SE si livella da sola e costa solo 169€",
-      "link": "https://www.tomshw.it/hardware/creality-ender-3-v3-se-si-livella-da-sola-e-costa-solo-169eur",
-      "excerpt": "Creality Ender-3 V3 SE costa 169€ su Amazon, con il 15% di sconto sui 199€ di listino. Il livellamento automatico e l’estrusore diretto Sprite la rendono interessante per…",
-      "image": "https://cdn.tomshw.it/storage/media/2026/12/128547/tomshw-offer-2436205.png",
-      "publishedAt": "2026-12-04T16:18:00+00:00",
+      "title": "Insta360 GO Ultra si indossa e riprende in 4K, ora al minimo di 379€",
+      "link": "https://www.tomshw.it/altro/insta360-go-ultra-si-indossa-e-riprende-in-4k-ora-al-minimo-di-379eur",
+      "excerpt": "Insta360 GO Ultra Pack Creator costa 379€ su Amazon, il minimo di sempre per questo kit, con il 21% di sconto sui 479€ di listino. La mini action cam da 53 g si indossa per…",
+      "image": "https://cdn.tomshw.it/storage/media/2026/12/128617/tomshw-offer-2436410.png",
+      "publishedAt": "2026-12-04T21:18:00+00:00",
       "source": "Tom's Hardware",
       "sourceColor": "#9B2D2D"
+    },
+    {
+      "title": "Tapo C210 sorveglia casa a 360° e costa solo 25,99€",
+      "link": "https://www.tomshw.it/altro/tapo-c210-sorveglia-casa-a-360-e-costa-solo-2599eur",
+      "excerpt": "Tapo C210 costa 25,99€ su Amazon: la telecamera Wi-Fi da interno combina riprese 2K, inquadratura orientabile e audio bidirezionale. Puoi usarla per controllare cosa combina il…",
+      "image": "https://cdn.tomshw.it/storage/media/2026/12/128613/tomshw-offer-2436378.png",
+      "publishedAt": "2026-12-04T19:48:00+00:00",
+      "source": "Tom's Hardware",
+      "sourceColor": "#9B2D2D"
+    },
+    {
+      "title": "La Lombardia ritocca la legge sui data center a pochi mesi dal varo: più vincoli su suolo agricolo e naturale",
+      "link": "https://www.tomshw.it/business/la-lombardia-ritocca-la-legge-sui-data-center-a-pochi-mesi-dal-varo-piu-vincoli-su-suolo-agricolo-e-naturale",
+      "excerpt": "A pochi mesi dalla legge che l'aveva introdotta, il Consiglio regionale della Lombardia ha approvato il 30 novembre una revisione della disciplina sui data center, inserita nella…",
+      "image": "https://cdn.tomshw.it/storage/media/2026/12/128405/15-lombardia-data-center-revisione.jpg",
+      "publishedAt": "2026-12-04T19:35:05+00:00",
+      "source": "Tom's Hardware",
+      "sourceColor": "#9B2D2D"
+    },
+    {
+      "title": "Cambi gli switch senza saldare: ASUS ROG Azoth al minimo di 202,89€",
+      "link": "https://www.tomshw.it/hardware/cambi-gli-switch-senza-saldare-asus-rog-azoth-al-minimo-di-20289eur",
+      "excerpt": "ASUS ROG Azoth costa 202,89€ su Amazon, il minimo di sempre per questa tastiera meccanica wireless. Gli switch sostituibili a caldo permettono di personalizzare la digitazione…",
+      "image": "https://cdn.tomshw.it/storage/media/2026/12/128607/tomshw-offer-2436356.png",
+      "publishedAt": "2026-12-04T19:18:00+00:00",
+      "source": "Tom's Hardware",
+      "sourceColor": "#9B2D2D"
+    },
+    {
+      "title": "Wi-Fi e PC: perché la stampante va offline e come evitarlo",
+      "link": "https://www.tomshw.it/hardware/stampante-wifi-offline-dopo-standby-windows-11",
+      "excerpt": "Se Windows 11 mostra la stampante Wi-Fi offline dopo un periodo di standby, prova a raggiungerla dal PC prima di toccare il pannello, poi ripeti il controllo dopo averla…",
+      "image": "https://cdn.tomshw.it/storage/media/2026/11/127235/cover.png",
+      "publishedAt": "2026-12-04T19:00:00+00:00",
+      "source": "Tom's Hardware",
+      "sourceColor": "#9B2D2D"
+    },
+    {
+      "title": "Redmi Watch 6 Lite sotto i 60€, GPS senza telefono e fino a 18 giorni",
+      "link": "https://www.tomshw.it/smartphone/redmi-watch-6-lite-sotto-i-60eur-gps-senza-telefono-e-fino-a-18-giorni",
+      "excerpt": "Redmi Watch 6 Lite costa 59,90€ su Amazon, con uno sconto del 14% sui 69,99€ di listino. Il GPS integrato permette di registrare i percorsi all’aperto senza portare con sé il…",
+      "image": "https://cdn.tomshw.it/storage/media/2026/12/128606/tomshw-offer-2436332.png",
+      "publishedAt": "2026-12-04T18:48:00+00:00",
+      "source": "Tom's Hardware",
+      "sourceColor": "#9B2D2D"
+    },
+    {
+      "title": "Crei un server AI e dopo 2 ore scarse è già sotto attacco",
+      "link": "https://www.tomshw.it/business/crei-un-server-ai-e-dopo-2-ore-scarse-e-gia-sotto-attacco",
+      "excerpt": "Un server AI messo online senza protezioni è già sotto attacco dopo 2 ore scarse, e a volte molto prima. Sui sensori esca costruiti per assomigliare a questi sistemi, il tempo…",
+      "image": "https://cdn.tomshw.it/storage/media/2026/12/128452/15-aws-madpot-server-ai-sotto-attacco.jpg",
+      "publishedAt": "2026-12-04T18:31:53+00:00",
+      "source": "Tom's Hardware",
+      "sourceColor": "#9B2D2D"
+    },
+    {
+      "title": "Trapano Einhell a 118,29€, batteria e 22 accessori per fare da sé",
+      "link": "https://www.tomshw.it/altro/trapano-einhell-a-11829eur-batteria-e-22-accessori-per-fare-da-se",
+      "excerpt": "Il trapano Einhell a 118,29€ su Amazon arriva con batteria, caricabatterie, valigetta e un set da 22 accessori, riunendo in un acquisto l'attrezzatura per avvitare e forare. È una…",
+      "image": "https://cdn.tomshw.it/storage/media/2026/12/128594/tomshw-offer-2436327.png",
+      "publishedAt": "2026-12-04T18:18:00+00:00",
+      "source": "Tom's Hardware",
+      "sourceColor": "#9B2D2D"
+    },
+    {
+      "title": "OnePlus Turbo 7 Pro avvistato su Geekbench, il vero erede del Turbo 6?",
+      "link": "https://www.hdblog.it/smartphone/articoli/n679394/oneplus-turbo-7-pro--geekbench-chip/",
+      "excerpt": "Il device è basato su Snapdragon 8 Elite Gen 5.",
+      "image": "https://hd2.tudocdn.net/1313713?w=660",
+      "publishedAt": "2026-12-04T17:55:00+00:00",
+      "source": "HDblog.it",
+      "sourceColor": "#0066CC"
+    },
+    {
+      "title": "iOS e iPhone OS, le vecchie versioni arrivano su iPod Nano 7° gen",
+      "link": "https://www.hdblog.it/apple/articoli/n679389/ipod-nano-7-gen-ios-iphone-os-modding-porting/",
+      "excerpt": "L'idea è simpatica, ma le prestazioni sono piuttosto terribili: iOS 10 ci mette più di 11 minuti a partire.",
+      "image": "https://hd2.tudocdn.net/1196732?w=660",
+      "publishedAt": "2026-12-04T17:35:00+00:00",
+      "source": "HDblog.it",
+      "sourceColor": "#0066CC"
+    },
+    {
+      "title": "Quiz: quanto ne sai davvero su Age of Empires?",
+      "link": "https://www.tomshw.it/videogioco/quiz-quanto-ne-sai-davvero-su-age-of-empires",
+      "excerpt": "Ci sono serie che hanno definito un genere, e poi c'è Age of Empires. Dal lontano ottobre 1997, quando Ensemble Studios pubblicò il primo capitolo appoggiandosi a Microsoft,…",
+      "image": "https://cdn.tomshw.it/storage/media/2026/12/128593/quiz-quanto-ne-sai-ddloteua8fhonbeyEy3N.png",
+      "publishedAt": "2026-12-04T17:32:00+00:00",
+      "source": "Tom's Hardware",
+      "sourceColor": "#9B2D2D"
+    },
+    {
+      "title": "Audi Nuvolari, il design del futuro nasce da una matita italiana e fa già incetta di premi",
+      "link": "https://www.hdmotori.it/audi-nuvolari-premio-design/",
+      "excerpt": "Audi Nuvolari eletta Production Car of the Year ai Car Design News People Awards 2026. La sportiva porterà su strada il nuovo stile Audi nel 2027",
+      "image": "https://hd2.tudocdn.net/1390374?w=660",
+      "publishedAt": "2026-12-04T17:30:00+00:00",
+      "source": "HDblog.it",
+      "sourceColor": "#0066CC"
+    },
+    {
+      "title": "Accesso commercialista: cosa permettono Qonto, Finom, Tot. e Hype",
+      "link": "https://www.tomshw.it/business/accesso-commercialista-cosa-permettono",
+      "excerpt": "Cosa può fare il commercialista sul conto business? Dipende dal ruolo assegnato: Qonto offre un profilo contabile, Finom separa compilazione e approvazione degli F24, Tot.…",
+      "image": "https://cdn.tomshw.it/storage/media/2026/11/127412/accesso-commercialista-828621-cover.png",
+      "publishedAt": "2026-12-04T17:30:00+00:00",
+      "source": "Tom's Hardware",
+      "sourceColor": "#9B2D2D"
+    },
+    {
+      "title": "AMD, il lato positivo del crollo delle vendite dei PC? Più RAM per i datacenter",
+      "link": "https://www.hdblog.it/hardware/articoli/n679387/amd-crollo-vendite-pc-ram-datacenter/",
+      "excerpt": "Per fortuna, poverini! Eravamo così preoccupati...",
+      "image": "https://hd2.tudocdn.net/1372679?w=660",
+      "publishedAt": "2026-12-04T17:25:00+00:00",
+      "source": "HDblog.it",
+      "sourceColor": "#0066CC"
+    },
+    {
+      "title": "Meta ragiona su un dispositivo stile smartphone e torna sugli smartwatch",
+      "link": "https://www.hdblog.it/indossabili/articoli/n679287/meta-dispositivo-smartphone-smartwatch-muse-bosworth/",
+      "excerpt": "Andrew Bosworth spiega perché Muse riapre il discorso sugli smartwatch e su un dispositivo con schermo più grande.",
+      "image": "https://hd2.tudocdn.net/1389407?w=660",
+      "publishedAt": "2026-12-04T17:15:00+00:00",
+      "source": "HDblog.it",
+      "sourceColor": "#0066CC"
+    },
+    {
+      "title": "A che punto siamo con il Galaxy Z TriFold 2? Samsung si mette finalmente all'opera",
+      "link": "https://www.hdblog.it/smartphone/articoli/n679346/samsung-galaxy-z-trifold-2-uscita/",
+      "excerpt": "Samsung inizia concretamente a lavorare sul Galaxy Z TriFold 2, ma il lancio nel 2027 resta incerto.",
+      "image": "https://hd2.tudocdn.net/1370979?w=660",
+      "publishedAt": "2026-12-04T17:05:00+00:00",
+      "source": "HDblog.it",
+      "sourceColor": "#0066CC"
+    },
+    {
+      "title": "Stellantis ed Enel abbassano il costo della ricarica: 47 centesimi al kWh anche in ultrafast",
+      "link": "https://www.hdmotori.it/stellantis-enel-abbassano-costo-ricarica-47-centesimi-kwh/",
+      "excerpt": "Stellantis ed Enel lanciano una tariffa da 0,47 euro al kWh con un abbonamento mensile di 4,99 euro, valido su oltre 78.000 punti di ricarica in Italia",
+      "image": "https://hd2.tudocdn.net/1390372?w=660",
+      "publishedAt": "2026-12-04T17:00:35+00:00",
+      "source": "HDblog.it",
+      "sourceColor": "#0066CC"
+    },
+    {
+      "title": "Windows 11, la patch di novembre può rendere illeggibili file Autodesk",
+      "link": "https://www.hdblog.it/microsoft/articoli/n679238/windows-11-kb5132061-autodesk-desktop-connector-file-revit/",
+      "excerpt": "Desktop Connector può indicare il completamento anche con una copia locale illeggibile.",
+      "image": "https://hd2.tudocdn.net/1390033?w=660",
+      "publishedAt": "2026-12-04T16:55:00+00:00",
+      "source": "HDblog.it",
+      "sourceColor": "#0066CC"
+    },
+    {
+      "title": "Leica Q3 43 Monochrom, cosa cambia rispetto alla Q3 da 28 mm",
+      "link": "https://www.hdblog.it/fotografia/articoli/n679234/leica-q3-43-monochrom-confronto-28-mm-prezzi/",
+      "excerpt": "La nuova full frame in bianco e nero ha un 43 mm f/2 fisso. Prezzo da 7.490 euro.",
+      "image": "https://hd2.tudocdn.net/1390026?w=660",
+      "publishedAt": "2026-12-04T16:40:00+00:00",
+      "source": "HDblog.it",
+      "sourceColor": "#0066CC"
+    },
+    {
+      "title": "Una casetta per uccelli intelligente che riconosce i suoi visitatori, con Arduino",
+      "link": "https://www.hdblog.it/domotica/articoli/n679381/casa-uccelli-smart-ai-arduino-q-progetto/",
+      "excerpt": "C'è un sistema meccanico che anima il pupazzo di un pettirosso, e perfino una stampante termica che stampa le schede degli uccelli identificati.",
+      "image": "https://hd2.tudocdn.net/1390363?w=660",
+      "publishedAt": "2026-12-04T16:35:00+00:00",
+      "source": "HDblog.it",
+      "sourceColor": "#0066CC"
     },
     {
       "title": "Riscoprirsi maker ai tempi dell'IA: con Claude e xTool M2 dall'idea al prodotto finito in pochi giorni",
@@ -21,69 +192,6 @@
       "publishedAt": "2026-12-04T16:13:00+00:00",
       "source": "DDay.it",
       "sourceColor": "#E63946"
-    },
-    {
-      "title": "Un cristallo ultrasottile svela nuove possibilità per la quantistica",
-      "link": "https://www.tomshw.it/scienze/effetto-quantistico-a-temperatura-ambiente-sensori-piu-efficienti",
-      "excerpt": "Un gruppo della Purdue University ha creato a temperatura ambiente un legame quantistico tra un elettrone e un nucleo atomico in un cristallo ultrasottile. I loro spin condividono…",
-      "image": "https://cdn.tomshw.it/storage/media/2026/12/128545/effetto-quantistico-a-temperatura-ambiente-sensori-piu-efficienti.png",
-      "publishedAt": "2026-12-04T16:00:00+00:00",
-      "source": "Tom's Hardware",
-      "sourceColor": "#9B2D2D"
-    },
-    {
-      "title": "Ars Technica apre la raccolta fondi, in palio hardware da vincere",
-      "link": "https://www.tomshw.it/hardware/ars-technica-apre-la-raccolta-fondi-in-palio-hardware-da-vincere",
-      "excerpt": "Ars Technica ha aperto l’edizione 2026 della sua raccolta fondi, mettendo in palio decine di premi per un valore complessivo di quasi 4.000 dollari. Il montepremi è composto da…",
-      "image": "https://cdn.tomshw.it/storage/media/2026/12/128544/ars-technica-apre-la-raccolta-fondi-in-palio-hardware-da-vincere.png",
-      "publishedAt": "2026-12-04T16:00:00+00:00",
-      "source": "Tom's Hardware",
-      "sourceColor": "#9B2D2D"
-    },
-    {
-      "title": "Le parole dell'AI: cosa significa LLM, token, finestra di contesto? (Podcast)",
-      "link": "https://www.tomshw.it/business/le-parole-dellai-cosa-significa-llm-token-finestra-di-contesto-podcast",
-      "excerpt": "Un LLM, cioè un modello linguistico di grandi dimensioni, si descrive in una frase: prende un testo e calcola quale parola ha più probabilità di venire dopo. Ne abbiamo parlato in…",
-      "image": "https://cdn.tomshw.it/storage/media/2026/12/128393/01-parole-ai-llm-token-contesto.jpg",
-      "publishedAt": "2026-12-04T16:00:00+00:00",
-      "source": "Tom's Hardware",
-      "sourceColor": "#9B2D2D"
-    },
-    {
-      "title": "Congatec porta l’AI nelle fabbriche con un PC grande quanto un palmo",
-      "link": "https://www.tomshw.it/hardware/congatec-lancia-conga-pc300-lai-gira-in-fabbrica-senza-cloud",
-      "excerpt": "Congatec ha presentato la conga-PC300, un computer su scheda singola in formato Pico-ITX da 100 × 72 mm progettato per eseguire modelli di intelligenza artificiale direttamente…",
-      "image": "https://cdn.tomshw.it/storage/media/2026/12/128540/congatec-lancia-conga-pc300-l-ai-gira-in-fabbrica-senza-cloud.png",
-      "publishedAt": "2026-12-04T15:50:00+00:00",
-      "source": "Tom's Hardware",
-      "sourceColor": "#9B2D2D"
-    },
-    {
-      "title": "Qwen 4, pesi aperti, 1 milione di token di contesto, e puoi usarlo in locale",
-      "link": "https://www.tomshw.it/business/qwen-4-pesi-aperti-1-milione-di-token-di-contesto-e-puoi-usarlo-in-locale",
-      "excerpt": "Alibaba ha pubblicato il 4 dicembre Qwen4-35B-A3B, il primo modello della famiglia Qwen 4 con pesi aperti e licenza Apache 2.0, che consente l'uso commerciale. Si tratta di un…",
-      "image": "https://cdn.tomshw.it/storage/media/2026/12/128400/13-qwen4-35b-a3b-pesi-aperti-locale.jpg",
-      "publishedAt": "2026-12-04T15:48:51+00:00",
-      "source": "Tom's Hardware",
-      "sourceColor": "#9B2D2D"
-    },
-    {
-      "title": "DR Automobiles Groupe punta a produrre in Italia dal 2027",
-      "link": "https://www.tomshw.it/automotive/dr-automobiles-groupe-punta-a-produrre-in-italia-dal-2027",
-      "excerpt": "Il nuovo impianto di Macchia d’Isernia ha un’inaugurazione prevista per l’inizio del 2027. È il primo riferimento concreto del piano con cui DR Automobiles Groupe punta a…",
-      "image": "https://cdn.tomshw.it/storage/media/2026/12/128535/news-flash-2436103.png",
-      "publishedAt": "2026-12-04T15:47:46+00:00",
-      "source": "Tom's Hardware",
-      "sourceColor": "#9B2D2D"
-    },
-    {
-      "title": "8 banche USA inviano dati a Reddit e X prima del clic",
-      "link": "https://www.tomshw.it/altro/reddit-e-x-ricevono-dati-da-8-banche-usa-prima-del-clic",
-      "excerpt": "Il numero di previdenza sociale inserito in una richiesta di apertura conto poteva essere trasmesso, sotto forma di hash, a una piattaforma pubblicitaria prima ancora dell'invio…",
-      "image": "https://cdn.tomshw.it/storage/media/2026/02/83086/reddit-punta-sulla-ricerca-ai-come-priorita-2026-02-06-v5JWz3Ve93de78q8qkq9gJRTsh.png",
-      "publishedAt": "2026-12-04T15:46:16+00:00",
-      "source": "Tom's Hardware",
-      "sourceColor": "#9B2D2D"
     },
     {
       "title": "Techly ha fatto una docking USB con ricarica wireless integrata: un cavo solo per tutta la scrivania",
@@ -104,69 +212,6 @@
       "sourceColor": "#E63946"
     },
     {
-      "title": "Samsung e SanDisk puntano ai 512 TB, ma c'è chi guarda già oltre",
-      "link": "https://www.tomshw.it/hardware/ssd-aziendali-da-512-tb-nel-2027-piu-dati-nello-stesso-spazio",
-      "excerpt": "La roadmap più recente di Kioxia colloca entro fine 2027 i campioni di valutazione di un SSD aziendale da oltre 18 milioni di IOPS. È lo stesso anno indicato da Samsung e SanDisk…",
-      "image": "https://cdn.tomshw.it/storage/media/2026/12/128536/ssd-aziendali-da-512-tb-nel-2027-piu-dati-nello-stesso-spazio.png",
-      "publishedAt": "2026-12-04T15:40:00+00:00",
-      "source": "Tom's Hardware",
-      "sourceColor": "#9B2D2D"
-    },
-    {
-      "title": "AMD promette FSR anche sulle Radeon che hai già",
-      "link": "https://www.tomshw.it/hardware/amd-portera-fsr-su-piu-gpu-tocchera-anche-alla-tua-radeon",
-      "excerpt": "AMD porterà FSR su altre GPU delle generazioni precedenti e sui prodotti delle prossime generazioni. Jack Huynh ha confermato l’impegno in un colloquio con Geoff Keighley,…",
-      "image": "https://cdn.tomshw.it/storage/media/2026/12/128533/amd-portera-fsr-su-piu-gpu-tocchera-anche-alla-tua-radeon.png",
-      "publishedAt": "2026-12-04T15:30:00+00:00",
-      "source": "Tom's Hardware",
-      "sourceColor": "#9B2D2D"
-    },
-    {
-      "title": "Apple rimuove 19 false app Meta Ads Manager dall’App Store",
-      "link": "https://www.hdblog.it/apple/articoli/n679361/apple-rimuove-19-false-app-meta-ads-manager-app-store/",
-      "excerpt": "Apple ha rimosso le 19 app segnalate dal ricercatore Hussein Saleh. Due erano comparse tra i risultati sponsorizzati.",
-      "image": "https://hd2.tudocdn.net/1347897?w=660",
-      "publishedAt": "2026-12-04T15:15:00+00:00",
-      "source": "HDblog.it",
-      "sourceColor": "#0066CC"
-    },
-    {
-      "title": "Pillowfort è l'ennesimo strumento di Google, basato su Gemini 4, per creare giochi con l'AI",
-      "link": "https://www.hdblog.it/business/articoli/n679344/pillowfort-google-gemini-4-creare-giochi-ai/",
-      "excerpt": "Dal prompt al gioco finito: ci pensa Pillowfort, il nuovo tool AI annunciato da Google e basato sui modelli della famiglia Gemini 4.",
-      "image": "https://hd2.tudocdn.net/1390303?w=660",
-      "publishedAt": "2026-12-04T15:05:00+00:00",
-      "source": "HDblog.it",
-      "sourceColor": "#0066CC"
-    },
-    {
-      "title": "KTM RC 8C 2023, 200 moto vendute in 158 secondi: tre anni dopo il valore crolla",
-      "link": "https://www.hdmotori.it/ktm-rc-8c-moto-pista-vendita-lampo-quotazioni-usato/",
-      "excerpt": "Venduta online in soli 158 secondi a quasi quarantamila dollari, la sportiva solo pista della casa austriaca oggi fatica a mantenere il suo valore sul mercato dell'usato.",
-      "image": "https://hd2.tudocdn.net/1390334?w=660",
-      "publishedAt": "2026-12-04T15:00:24+00:00",
-      "source": "HDblog.it",
-      "sourceColor": "#0066CC"
-    },
-    {
-      "title": "TIM, sono in arrivo nuovi aumenti: da gennaio sul mobile e da febbraio sul fisso",
-      "link": "https://www.hdblog.it/tim/articoli/n679359/tim-nuovi-aumenti-da-gennaio-2027/",
-      "excerpt": "Il 2027 inizierà con nuovi aumenti tariffari per alcuni clienti di TIM, sia di rete fissa che di rete mobile",
-      "image": "https://hd2.tudocdn.net/1322337?w=660",
-      "publishedAt": "2026-12-04T14:55:00+00:00",
-      "source": "HDblog.it",
-      "sourceColor": "#0066CC"
-    },
-    {
-      "title": "IT-Wallet da oggi ufficialmente attivo per tutti gli italiani nell'app IO: come funziona",
-      "link": "https://www.hdblog.it/android/articoli/n679353/it-wallet-app-io-attiva-italia-come-funziona/",
-      "excerpt": "Tutte le novità del portafoglio digitale.",
-      "image": "https://hd2.tudocdn.net/1390322?w=660",
-      "publishedAt": "2026-12-04T14:45:00+00:00",
-      "source": "HDblog.it",
-      "sourceColor": "#0066CC"
-    },
-    {
       "title": "Aspira, soffia e gonfia: il mini dispositivo multifunzione è in offerta",
       "link": "https://images.dday.it/IQ725vMhE3qtIM-8RrfFxnHqesva2B9BPqwVAe0_bmU/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/59759/a4ae6b_71DVCAjYdVL._AC_SL1500_.jpeg",
       "excerpt": "Un mini aspirapolvere portatile e senza fili da 20000 Pa, pensato per auto, scrivania e piccoli angoli di casa, utilizzabile anche come pompa di gonfiaggio. Ora in sconto a 27…",
@@ -176,42 +221,6 @@
       "sourceColor": "#E63946"
     },
     {
-      "title": "Xiaomi 18 Pro Max: display posteriore e fotocamere convincono dopo l'hype? Video",
-      "link": "https://www.hdblog.it/smartphone/recensioni/n679186/xiaomi-18-pro-max-video-display-posteriore-test/",
-      "excerpt": "Qualcosa di diverso nel mercato smartphone...",
-      "image": "https://hd2.tudocdn.net/1389896?w=660",
-      "publishedAt": "2026-12-04T14:31:00+00:00",
-      "source": "HDblog.it",
-      "sourceColor": "#0066CC"
-    },
-    {
-      "title": "Ferrari 499 P2, la nuova Hypercar del Cavallino riporta in pista un nome storico",
-      "link": "https://www.hdmotori.it/ferrari-499-p2-nuova-hypercar/",
-      "excerpt": "Ferrari annuncia il nome della nuova Hypercar per il Mondiale Endurance 2027. La 499 P2 verrà presentata l'8 e il 9 febbraio e succederà alla vittoriosa 499P",
-      "image": "https://hd2.tudocdn.net/1390319?w=660",
-      "publishedAt": "2026-12-04T14:30:26+00:00",
-      "source": "HDblog.it",
-      "sourceColor": "#0066CC"
-    },
-    {
-      "title": "Ferrari Purosangue in divisa a Beverly Hills: il V12 che non fa inseguimenti",
-      "link": "https://www.hdmotori.it/ferrari-purosangue-polizia-beverly-hills-livrea-v12/",
-      "excerpt": "Un esemplare di Ferrari Purosangue ha vestito i colori della polizia di Beverly Hills per eventi cittadini e sicurezza stradale, mantenendo il 6.5 V12 da 725 CV",
-      "image": "https://hd2.tudocdn.net/1390311?w=660",
-      "publishedAt": "2026-12-04T14:00:29+00:00",
-      "source": "HDblog.it",
-      "sourceColor": "#0066CC"
-    },
-    {
-      "title": "Google Fitbit Air torna in offerta: il fitness tracker senza schermo costa 76,90€ su Amazon",
-      "link": "https://www.hdblog.it/indossabili/offerte/n679355/google-fitbit-air-amazon-offerta-fitness-tracker/",
-      "excerpt": "Google Fitbit Air torna a 76,90 euro su Amazon, lo stesso prezzo visto a ottobre da Unieuro. Monitoraggio del sonno, coaching con Gemini e 7 giorni di autonomia.",
-      "image": "https://hd2.tudocdn.net/1389282?w=660",
-      "publishedAt": "2026-12-04T14:00:00+00:00",
-      "source": "HDblog.it",
-      "sourceColor": "#0066CC"
-    },
-    {
       "title": "Ha creato GameToMac con l'aiuto dell'AI. Ora è stato assunto in Xbox Labs",
       "link": "https://images.dday.it/rBdVe0bT-jlH1mU-L5bxdT4UOPgbCM1b2GfygxCe3o0/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/59761/108c6b_Screenshot_2026-12-04_alle_14.38.43.png",
       "excerpt": "Marc Ibrahim ha portato un'esperienza praticamente nativa per alcuni videogiochi Windows che su macOS non ci sono ufficialmente. Ora lavorerà per Xbox... Leggi tutto",
@@ -219,15 +228,6 @@
       "publishedAt": "2026-12-04T13:34:00+00:00",
       "source": "DDay.it",
       "sourceColor": "#E63946"
-    },
-    {
-      "title": "Le Migliori VPN per Torrenting 2026: Veloci e Sicure",
-      "link": "https://www.hdblog.it/sicurezza/guide/n637256/migliori-vpn-torrent/",
-      "excerpt": "Scopri le migliori VPN per torrenting 2026: download rapidi, anonimato totale e massima sicurezza. Confronto prezzi e funzioni.",
-      "image": "https://hd2.tudocdn.net/1300404?w=660",
-      "publishedAt": "2026-12-04T13:07:00+00:00",
-      "source": "HDblog.it",
-      "sourceColor": "#0066CC"
     },
     {
       "title": "App Adobe “rifatte” dall’IA, un mese dopo. Ora sono 17, ma sono tutt’altro che pronte",
