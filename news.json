@@ -1,71 +1,161 @@
 {
-  "generatedAt": "2026-12-08T12:39:38.564450+00:00",
+  "generatedAt": "2026-12-09T00:28:03.934844+00:00",
   "count": 30,
   "sourcesOk": 3,
   "sourcesTotal": 3,
   "items": [
     {
-      "title": "AMD apre il codice dell'IA locale su Ryzen AI, ora tocca agli sviluppatori",
-      "link": "https://www.tomshw.it/hardware/amd-apre-il-motore-ia-di-fastflowlm-puoi-modificarlo-per-ryzen-ai",
-      "excerpt": "AMD ha pubblicato i sorgenti del backend NPU di FastFlowLM, il software che esegue modelli di intelligenza artificiale in locale sui PC con Ryzen AI. L’apertura riguarda il codice…",
-      "image": "https://cdn.tomshw.it/storage/media/2026/12/128940/amd-apre-il-motore-ia-di-fastflowlm-puoi-modificarlo-per-ryzen-ai.png",
-      "publishedAt": "2026-12-08T12:30:00+00:00",
+      "title": "ASUS TUF da 200 Hz, bastano 109€ per una postazione da FPS",
+      "link": "https://www.tomshw.it/hardware/asus-tuf-da-200-hz-bastano-109eur-per-una-postazione-da-fps",
+      "excerpt": "A 109€ su Amazon, ASUS TUF Gaming VG259Q5A offre un pannello Fast IPS da 24,5 pollici con refresh a 200 Hz. È un monitor da considerare se gli sparatutto occupano buona parte…",
+      "image": "https://cdn.tomshw.it/storage/media/2026/12/128989/tomshw-offer-2452081.png",
+      "publishedAt": "2026-12-08T21:17:00+00:00",
       "source": "Tom's Hardware",
       "sourceColor": "#9B2D2D"
     },
     {
-      "title": "La Nigeria vuole dire addio agli smartphone d'importazione",
-      "link": "https://www.tomshw.it/smartphone/nigeria-abia-punta-su-una-fabbrica-di-smartphone-meno-importazioni",
-      "excerpt": "Alex Otti, governatore dello Stato nigeriano di Abia, ha annunciato il sostegno della sua amministrazione al progetto di una fabbrica di smartphone nel sud-est del Paese. A…",
-      "image": "https://cdn.tomshw.it/storage/media/2026/12/128938/nigeria-abia-punta-su-una-fabbrica-di-smartphone-meno-importazioni.png",
-      "publishedAt": "2026-12-08T12:20:00+00:00",
+      "title": "Anycubic Photon P1 a 499,99€, il minimo di sempre per chi stampa miniature",
+      "link": "https://www.tomshw.it/hardware/anycubic-photon-p1-a-49999eur-il-minimo-di-sempre-per-chi-stampa-miniature",
+      "excerpt": "A 499,99€ su Amazon, Anycubic Photon P1 porta la stampa 3D a resina 14K sul banco di chi realizza miniature e prototipi. Il livellamento automatico e i controlli AI alleggeriscono…",
+      "image": "https://cdn.tomshw.it/storage/media/2026/12/128988/tomshw-offer-2452045.png",
+      "publishedAt": "2026-12-08T19:48:00+00:00",
       "source": "Tom's Hardware",
       "sourceColor": "#9B2D2D"
     },
     {
-      "title": "Con Xiaomi Electric Scooter 5 Max viaggi più comodo, a soli 399,99€",
-      "link": "https://www.tomshw.it/automotive/con-xiaomi-electric-scooter-5-max-viaggi-piu-comodo-a-soli-39999eur",
-      "excerpt": "Xiaomi Electric Scooter 5 Max costa 399,99€ su Amazon e combina sospensioni anteriori e posteriori per rendere più confortevoli gli spostamenti quotidiani. È un monopattino da…",
-      "image": "https://cdn.tomshw.it/storage/media/2026/12/128942/tomshw-offer-2451495.png",
-      "publishedAt": "2026-12-08T12:18:00+00:00",
+      "title": "Nanoleaf 4D V2 al -40%, porta i colori di film e giochi dietro la TV",
+      "link": "https://www.tomshw.it/altro/nanoleaf-4d-v2-al-40-porta-i-colori-di-film-e-giochi-dietro-la-tv",
+      "excerpt": "Nanoleaf 4D V2 costa 59,99€ su Amazon, con il 40% di sconto sui 99,99€ di listino. Questa retroilluminazione RGB per TV da 65 pollici estende i colori di film e videogiochi sulla…",
+      "image": "https://cdn.tomshw.it/storage/media/2026/12/128987/tomshw-offer-2452023.png",
+      "publishedAt": "2026-12-08T19:18:00+00:00",
       "source": "Tom's Hardware",
       "sourceColor": "#9B2D2D"
     },
     {
-      "title": "Il cinema arriva a casa per Natale: gli accessori per vivere film e serie TV al meglio",
-      "link": "https://www.tomshw.it/offerte/il-cinema-arriva-a-casa-per-natale-gli-accessori-per-vivere-film-e-serie-tv-al-meglio",
-      "excerpt": "Durante le festività natalizie si trascorre più tempo in casa, tra giornate di relax, pomeriggi in famiglia e serate dedicate a film, serie TV e maratone di grandi classici. È…",
-      "image": "https://cdn.tomshw.it/storage/media/2026/12/128804/Il-cinema-arriva-a-casa-per-Natale-gli-accessori-per-vivere-film-e-serie-TV-al-meglio.png",
-      "publishedAt": "2026-12-08T12:13:00+00:00",
+      "title": "Mouse impazzito: i controlli da fare su Windows e switch",
+      "link": "https://www.tomshw.it/hardware/mouse-doppio-clic-da-solo-windows",
+      "excerpt": "Se il mouse fa da solo un doppio clic quando premi una volta il tasto sinistro, controlla prima come Esplora file apre le cartelle e quale azione è assegnata al pulsante. Se il…",
+      "image": "https://cdn.tomshw.it/storage/media/2026/12/128632/cover.png",
+      "publishedAt": "2026-12-08T19:00:00+00:00",
       "source": "Tom's Hardware",
       "sourceColor": "#9B2D2D"
     },
     {
-      "title": "Intel Nova Lake, Colorful punta su un BIOS più semplice e RAM più veloce",
-      "link": "https://www.tomshw.it/hardware/colorful-mostra-le-schede-madri-z990-ottimizzi-cpu-e-ram-con-un-clic",
-      "excerpt": "Colorful ha mostrato le schede madri Z990 iGame Vulcan e iGame Ultra per i processori desktop Intel Core Ultra 4, nome in codice Nova Lake. L’anteprima introduce un BIOS…",
-      "image": "https://cdn.tomshw.it/storage/media/2026/12/128937/colorful-mostra-le-schede-madri-z990-ottimizzi-cpu-e-ram-con-un-clic.png",
-      "publishedAt": "2026-12-08T12:10:00+00:00",
+      "title": "SteelSeries Apex Pro TKL Wireless Gen 3 a 246€, più controllo negli FPS",
+      "link": "https://www.tomshw.it/hardware/steelseries-apex-pro-tkl-wireless-gen-3-a-246eur-piu-controllo-negli-fps",
+      "excerpt": "SteelSeries Apex Pro TKL Wireless Gen 3 costa 246€ su Amazon: una tastiera pensata per personalizzare la risposta dei comandi e gestire movimenti e ripartenze negli sparatutto.…",
+      "image": "https://cdn.tomshw.it/storage/media/2026/12/128986/tomshw-offer-2452011.png",
+      "publishedAt": "2026-12-08T18:48:00+00:00",
       "source": "Tom's Hardware",
       "sourceColor": "#9B2D2D"
     },
     {
-      "title": "E se la gravità non si limitasse ad attrarre? Oxford vuole scoprirlo",
-      "link": "https://www.tomshw.it/scienze/la-gravita-potrebbe-respingere-un-test-per-capire-se-e-quantistica",
-      "excerpt": "Tre fisici dell’Università di Oxford e dell’Università federale del Minas Gerais hanno proposto un esperimento in cui la gravità potrebbe allontanare due oggetti microscopici. Lo…",
-      "image": "https://cdn.tomshw.it/storage/media/2026/12/128934/la-gravita-potrebbe-respingere-un-test-per-capire-se-e-quantistica.png",
-      "publishedAt": "2026-12-08T12:00:00+00:00",
+      "title": "Aqara E1 salva i video di casa su microSD e costa 54,25€, il minimo di sempre",
+      "link": "https://www.tomshw.it/altro/aqara-e1-salva-i-video-di-casa-su-microsd-e-costa-5425eur-il-minimo-di-sempre",
+      "excerpt": "Aqara E1 costa 54,25€ su Amazon, al minimo di sempre con il 20% di sconto sui 67,81€ di listino. La telecamera da interno permette di controllare casa in 2K e conservare le…",
+      "image": "https://cdn.tomshw.it/storage/media/2026/12/128985/tomshw-offer-2451985.png",
+      "publishedAt": "2026-12-08T18:18:00+00:00",
       "source": "Tom's Hardware",
       "sourceColor": "#9B2D2D"
     },
     {
-      "title": "Con Creality K2 SE Combo stampi a colori senza cambi manuali, a soli 402€",
-      "link": "https://www.tomshw.it/hardware/con-creality-k2-se-combo-stampi-a-colori-senza-cambi-manuali-a-soli-402eur",
-      "excerpt": "Creality K2 SE Combo costa 402€ su Amazon, con il sistema CFS incluso per stampare modelli multicolore senza cambiare manualmente il filamento. La gestione di quattro bobine…",
-      "image": "https://cdn.tomshw.it/storage/media/2026/12/128933/tomshw-offer-2451479.png",
-      "publishedAt": "2026-12-08T11:48:00+00:00",
+      "title": "Tredicesima: quanto lasciare sul conto e quanto spostare sulla liquidità",
+      "link": "https://www.tomshw.it/altro/tredicesima-quanto-lasciare-sul-conto-e-quanto-spostare-sulla-liquidita",
+      "excerpt": "Della tredicesima, sul conto usato per pagare serve la parte che copre le spese fino alla prossima entrata, più un margine per gli imprevisti. Il resto può andare in una riserva…",
+      "image": "https://cdn.tomshw.it/storage/media/2026/12/128227/tredicesima-liquidita-829040-cover.png",
+      "publishedAt": "2026-12-08T17:30:00+00:00",
       "source": "Tom's Hardware",
       "sourceColor": "#9B2D2D"
+    },
+    {
+      "title": "Nespresso CitiZ a 136,99€, si scalda in 25 secondi per il caffè del mattino",
+      "link": "https://www.tomshw.it/altro/nespresso-citiz-a-13699eur-si-scalda-in-25-secondi-per-il-caffe-del-mattino",
+      "excerpt": "La Nespresso CitiZ costa 136,99€ su Amazon, con uno sconto del 23% sul prezzo di listino di 179€. Si scalda in 25 secondi e permette di scegliere tra espresso e lungo: una…",
+      "image": "https://cdn.tomshw.it/storage/media/2026/12/128983/tomshw-offer-2451919.png",
+      "publishedAt": "2026-12-08T17:17:00+00:00",
+      "source": "Tom's Hardware",
+      "sourceColor": "#9B2D2D"
+    },
+    {
+      "title": "DJI Osmo Pocket 4 vs DJI Osmo Pocket 3: quale scegliere?",
+      "link": "https://www.tomshw.it/altro/dji-osmo-pocket-4-vs-dji-osmo-pocket-3-quale-scegliere",
+      "excerpt": "DJI Osmo Pocket 4 rende più semplice filmare da soli grazie al nuovo inseguimento del soggetto e permette di partire anche senza microSD, con 107 GB di memoria integrata. Entrambe…",
+      "image": "https://cdn.tomshw.it/storage/media/2026/12/128627/dji-osmo-pocket-4-vs-dji-osmo-pocket-3-quale-scegliere.png",
+      "publishedAt": "2026-12-08T17:00:00+00:00",
+      "source": "Tom's Hardware",
+      "sourceColor": "#9B2D2D"
+    },
+    {
+      "title": "Philips Serie 3000 a 31,99€, sistemi la barba e lo lavi sotto il rubinetto",
+      "link": "https://www.tomshw.it/smartphone/philips-serie-3000-a-3199eur-sistemi-la-barba-e-lo-lavi-sotto-il-rubinetto",
+      "excerpt": "Con 31,99€ su Amazon, Philips Serie 3000 aiuta a tenere la barba in ordine a casa, con una regolazione da 0,5 a 10 mm. Il pettine Lift&Trim indirizza i peli verso le lame, mentre…",
+      "image": "https://cdn.tomshw.it/storage/media/2026/12/128981/tomshw-offer-2451905.png",
+      "publishedAt": "2026-12-08T16:48:00+00:00",
+      "source": "Tom's Hardware",
+      "sourceColor": "#9B2D2D"
+    },
+    {
+      "title": "LibreOffice critica il rivale Euro-Office per una scelta \"discutibile\"",
+      "link": "https://www.hdblog.it/microsoft/articoli/n679640/libreoffice-euro-office-critica/",
+      "excerpt": "Non rispetterebbe gli standard open-source",
+      "image": "https://hd2.tudocdn.net/1387793?w=660",
+      "publishedAt": "2026-12-08T16:05:00+00:00",
+      "source": "HDblog.it",
+      "sourceColor": "#0066CC"
+    },
+    {
+      "title": "YouTube su Android Auto, la prova mostra PiP, Shorts e video fino a 2160p",
+      "link": "https://www.hdblog.it/google/articoli/n679596/youtube-android-auto-prova-pip-shorts-2160p/",
+      "excerpt": "La prova di YouTube su Android Auto mostra Shorts, picture-in-picture e un flusso fino a 2160p.",
+      "image": "https://hd2.tudocdn.net/1362609?w=660",
+      "publishedAt": "2026-12-08T14:10:00+00:00",
+      "source": "HDblog.it",
+      "sourceColor": "#0066CC"
+    },
+    {
+      "title": "Su Xbox arriva l'accesso con Apple e Google: registrazione più rapida per i nuovi utenti",
+      "link": "https://www.hdblog.it/microsoft/articoli/n679628/xbox-accesso-google-apple/",
+      "excerpt": "Addio all'obbligo dell'account Microsoft",
+      "image": "https://hd2.tudocdn.net/1390779?w=660",
+      "publishedAt": "2026-12-08T13:25:00+00:00",
+      "source": "HDblog.it",
+      "sourceColor": "#0066CC"
+    },
+    {
+      "title": "Marchionne voleva unire FCA e General Motors, ma un consiglio di Buffett cambiò tutto",
+      "link": "https://www.hdmotori.it/marchionne-voleva-unire-fca-general-motors-consiglio-buffet/",
+      "excerpt": "John Elkann racconta perché lui e Sergio Marchionne rinunciarono alla fusione tra FCA e General Motors dopo averne discusso con Warren Buffett",
+      "image": "https://hd2.tudocdn.net/1390785?w=660",
+      "publishedAt": "2026-12-08T13:00:20+00:00",
+      "source": "HDblog.it",
+      "sourceColor": "#0066CC"
+    },
+    {
+      "title": "Windows 11, presto ci dirà quale app tiene bloccata una cartella",
+      "link": "https://www.hdblog.it/microsoft/articoli/n679517/windows-11-esplora-file-cartella-bloccata-app/",
+      "excerpt": "Nelle build sperimentali Esplora file può indicare il nome dell’app che impedisce di spostare, rinominare o eliminare una cartella.",
+      "image": "https://hd2.tudocdn.net/1297603?w=660",
+      "publishedAt": "2026-12-08T12:55:00+00:00",
+      "source": "HDblog.it",
+      "sourceColor": "#0066CC"
+    },
+    {
+      "title": "KDE Plasma 6.9 permetterà di riordinare le icone nell’area di sistema",
+      "link": "https://www.hdblog.it/linux/articoli/n679528/kde-plasma-6-9-riordinare-icone-area-sistema/",
+      "excerpt": "KDE Plasma 6.9 permetterà di cambiare l’ordine delle icone nell’area di sistema. La funzione è entrata nel ramo di sviluppo del desktop.",
+      "image": "https://hd2.tudocdn.net/1336839?w=660",
+      "publishedAt": "2026-12-08T12:35:00+00:00",
+      "source": "HDblog.it",
+      "sourceColor": "#0066CC"
+    },
+    {
+      "title": "Maserati Day: le indiscrezioni, i teaser del concept e le sinergie con la Cina",
+      "link": "https://www.hdmotori.it/nuovo-concept-maserati-teaser-piani-futuri-modena/",
+      "excerpt": "Il 10 dicembre a Modena arriva il concept: tra teaser, piani Stellantis su Levante e Quattroporte, ruolo di Cassino e voci sulle sinergie con JAC e Huawei",
+      "image": "https://hd2.tudocdn.net/1390783?w=660",
+      "publishedAt": "2026-12-08T12:00:37+00:00",
+      "source": "HDblog.it",
+      "sourceColor": "#0066CC"
     },
     {
       "title": "XPeng IRON, il robot umanoide potrebbe superare i 300.000 yuan",
@@ -77,15 +167,6 @@
       "sourceColor": "#0066CC"
     },
     {
-      "title": "Frulla, trita e impasta con il robot Ninja 3 in 1 a 181,99€",
-      "link": "https://www.tomshw.it/altro/frulla-trita-e-impasta-con-il-robot-ninja-3-in-1-a-18199eur",
-      "excerpt": "Ninja Detect costa 181,99€ su Amazon e riunisce tre elettrodomestici in una sola base. Dal frullato da portare con sé alle verdure da tritare e agli impasti, permette di…",
-      "image": "https://cdn.tomshw.it/storage/media/2026/12/128914/tomshw-offer-2451410.png",
-      "publishedAt": "2026-12-08T11:18:00+00:00",
-      "source": "Tom's Hardware",
-      "sourceColor": "#9B2D2D"
-    },
-    {
       "title": "Amazon Kindle, arrivano le Note degli Autori, ecco come funzionano",
       "link": "https://www.hdblog.it/amazon/articoli/n679635/amazon-kindle-note-autori-libri-ebook-ios-app/",
       "excerpt": "Per ora sono in Beta negli USA solo per l'app iOS in un numero ristretto di libri; Amazon ha confermato l'arrivo nell'app Android l'anno prossimo, ma sui Kindle veri e propri?",
@@ -95,92 +176,11 @@
       "sourceColor": "#0066CC"
     },
     {
-      "title": "A 18 anni sceglie una Volvo con 450.000 km come prima auto: perché non se ne pente",
-      "link": "https://www.hdmotori.it/proprietario-18-anni-volvo-940/",
-      "excerpt": "450.000 chilometri sul contachilometri rappresentano un problema? No per chi ha scelto di viaggiare a bordo di una Volvo 940",
-      "image": "https://hd2.tudocdn.net/1390777?w=660",
-      "publishedAt": "2026-12-08T11:00:18+00:00",
-      "source": "HDblog.it",
-      "sourceColor": "#0066CC"
-    },
-    {
-      "title": "Raspberry Pi 5 taglia i consumi con una novità attesa da tempo",
-      "link": "https://www.tomshw.it/hardware/raspberry-pi-5-sospensione-in-beta-riprendi-senza-riavviare",
-      "excerpt": "Raspberry Pi ha rilasciato la beta della sospensione in RAM per Raspberry Pi 5. La funzione aggiunge uno stato intermedio tra la scheda accesa e lo standby. Il sistema può…",
-      "image": "https://cdn.tomshw.it/storage/media/2026/12/128911/raspberry-pi-5-sospensione-in-beta-riprendi-senza-riavviare.png",
-      "publishedAt": "2026-12-08T11:00:00+00:00",
-      "source": "Tom's Hardware",
-      "sourceColor": "#9B2D2D"
-    },
-    {
-      "title": "Il giradischi si sente bassissimo collegato alle casse? Serve un preamplificatore phono",
-      "link": "https://www.tomshw.it/offerte/il-giradischi-si-sente-bassissimo-collegato-alle-casse-serve-un-preamplificatore-phono",
-      "excerpt": "Collegare il proprio giradischi a un paio di casse amplificate o a un amplificatore stereo tramite gli ingressi AUX o LINE e ritrovarsi con un audio appena percettibile, sottile e…",
-      "image": "https://cdn.tomshw.it/storage/media/2026/12/128832/Il-giradischi-si-sente-bassissimo-collegato-alle-casse-Serve-un-preamplificatore-phono.png",
-      "publishedAt": "2026-12-08T11:00:00+00:00",
-      "source": "Tom's Hardware",
-      "sourceColor": "#9B2D2D"
-    },
-    {
-      "title": "WhatsApp testa gli Insights per singolo post nei Canali: cosa mostrano le nuove statistiche",
-      "link": "https://www.hdblog.it/applicazioni/articoli/n679614/whatsapp-insights-post-canali-statistiche/",
-      "excerpt": "Nuovo aggiornamento in fase di test su WhatsApp",
-      "image": "https://hd2.tudocdn.net/1390767?w=660",
-      "publishedAt": "2026-12-08T10:55:00+00:00",
-      "source": "HDblog.it",
-      "sourceColor": "#0066CC"
-    },
-    {
-      "title": "Anche su Google Foto arriva il recap 2026: sempre più personalizzabile",
-      "link": "https://www.hdblog.it/google/articoli/n679632/google-foto-recap-2026-novita-distribuzione/",
-      "excerpt": "È possibile scegliere la colonna sonora e soprattutto fare un montaggio molto più avanzato con CapCut.",
-      "image": "https://hd2.tudocdn.net/1390776?w=660",
-      "publishedAt": "2026-12-08T10:45:00+00:00",
-      "source": "HDblog.it",
-      "sourceColor": "#0066CC"
-    },
-    {
-      "title": "Chrome cambia il menu dei tre puntini nella versione desktop",
-      "link": "https://www.hdblog.it/google/articoli/n679525/chrome-desktop-nuovo-menu-tre-puntini-stabile/",
-      "excerpt": "Il menu di Chrome per PC introduce scorciatoie più visibili per schede e finestre e raggruppa le voci in sezioni.",
-      "image": "https://hd2.tudocdn.net/1390605?w=660",
-      "publishedAt": "2026-12-08T10:35:00+00:00",
-      "source": "HDblog.it",
-      "sourceColor": "#0066CC"
-    },
-    {
-      "title": "F1, una stagione salvata da re Antonelli: Ferrari con il freno a mano",
-      "link": "https://www.hdmotori.it/f1-re-antonelli-ferrari-pronostici-stagione/",
-      "excerpt": "Gli italiani hanno riavuto un campione del mondo dopo 73 anni, ma sono tanti gli interrogativi sul futuro della Formula 1.",
-      "image": "https://hd2.tudocdn.net/1390773?w=660",
-      "publishedAt": "2026-12-08T10:30:46+00:00",
-      "source": "HDblog.it",
-      "sourceColor": "#0066CC"
-    },
-    {
-      "title": "Spider-Man: Beyond the Spider-Verse, ecco il trailer ufficiale!",
-      "link": "https://www.hdblog.it/spettacolo/articoli/n679630/spider-man-beyond-spider-verse-trailer/",
-      "excerpt": "Appuntamento al cinema a metà giugno!",
-      "image": "https://hd2.tudocdn.net/1390771?w=660",
-      "publishedAt": "2026-12-08T10:10:00+00:00",
-      "source": "HDblog.it",
-      "sourceColor": "#0066CC"
-    },
-    {
-      "title": "GTA 6, una mod sperimenta il multiplayer a due su PS5",
-      "link": "https://www.hdblog.it/sony/articoli/n679516/gta-6-mod-viceonline-co-op-due-giocatori-ps5/",
-      "excerpt": "ViceOnline è una mod sperimentale che permette a due giocatori di esplorare insieme GTA 6 in una sessione privata su PS5 modificate.",
-      "image": "https://hd2.tudocdn.net/1390065?w=660",
-      "publishedAt": "2026-12-08T09:55:00+00:00",
-      "source": "HDblog.it",
-      "sourceColor": "#0066CC"
-    },
-    {
-      "title": "Realme 17 Ultra confermato ufficialmente, ecco come potrebbe essere",
-      "link": "https://www.hdblog.it/smartphone/articoli/n679627/realme-17-ultra-conferma-ufficiale-teaser/",
-      "excerpt": "Teaser su Twitter in occasione del lancio del nuovo slogan \"Own Your Game\".",
-      "image": "https://hd2.tudocdn.net/1390770?w=660",
-      "publishedAt": "2026-12-08T09:45:00+00:00",
+      "title": "Samsung Galaxy S26, oltre 280€ di sconto (listino): tutto quello che serve ad un prezzo più ragionevole",
+      "link": "https://www.hdblog.it/smartphone/offerte/n679633/samsung-galaxy-s26-sconto-ebay-codice-promo/",
+      "excerpt": "In doppio sconto su eBay il Samsung Galaxy S26 da 256GB, smartphone con tripla fotocamera, display Dynamic AMOLED 2X a 120Hz e aggiornamenti garantiti per 7 anni.",
+      "image": "https://hd2.tudocdn.net/1370758?w=660",
+      "publishedAt": "2026-12-08T11:11:00+00:00",
       "source": "HDblog.it",
       "sourceColor": "#0066CC"
     },
