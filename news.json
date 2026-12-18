@@ -1,9 +1,189 @@
 {
-  "generatedAt": "2026-12-18T01:06:52.326211+00:00",
+  "generatedAt": "2026-12-18T07:35:28.948147+00:00",
   "count": 30,
   "sourcesOk": 3,
   "sourcesTotal": 3,
   "items": [
+    {
+      "title": "Le auto volanti esistono già: perché restano prototipi?",
+      "link": "https://www.tomshw.it/scienze/le-auto-volanti-esistono-gia-perche-restano-prototipi",
+      "excerpt": "La startup Ardent ha effettuato a Moscow, in Idaho, il primo collaudo in volo del P-1, un prototipo senza equipaggio con cui studia il trasporto aereo personale. Il velivolo si è…",
+      "image": "https://cdn.tomshw.it/storage/media/2026/12/130571/le-auto-volanti-esistono-gia-perche-restano-prototipi.png",
+      "publishedAt": "2026-12-18T07:30:00+00:00",
+      "source": "Tom's Hardware",
+      "sourceColor": "#9B2D2D"
+    },
+    {
+      "title": "Con le cuffie SteelSeries Arctis Nova 1P ascolti l’audio mentre giochi",
+      "link": "https://www.tomshw.it/offerte/con-le-cuffie-steelseries-arctis-nova-1p-ascolti-laudio-mentre-giochi",
+      "excerpt": "Le SteelSeries Arctis Nova 1P sono cuffie da gaming con cavo e microfono retrattile, pensate per ascoltare il gioco e parlare con la squadra. Su Amazon costano 39,99€ invece di…",
+      "image": "https://cdn.tomshw.it/storage/media/2026/12/129860/B0B7X6PWMR.webp",
+      "publishedAt": "2026-12-18T07:30:00+00:00",
+      "source": "Tom's Hardware",
+      "sourceColor": "#9B2D2D"
+    },
+    {
+      "title": "Migliori dash cam (2026)",
+      "link": "https://www.tomshw.it/automotive/migliori-dashcam",
+      "excerpt": "La 70mai Dash Cam A810S è la scelta più equilibrata per registrare davanti e dietro l’auto. La Garmin Dash Cam Mini 3 privilegia discrezione e gestione via telefono; la 70mai Dash…",
+      "image": "https://cdn.tomshw.it/storage/media/2026/03/88221/migliori-dashcam-copertina.jpg",
+      "publishedAt": "2026-12-18T07:26:03+00:00",
+      "source": "Tom's Hardware",
+      "sourceColor": "#9B2D2D"
+    },
+    {
+      "title": "Tumore al pancreas, un nuovo test fa luce su due bersagli terapeutici",
+      "link": "https://www.tomshw.it/scienze/farmaci-per-il-tumore-al-pancreas-il-dna-luminoso-accelera-la-ricerca",
+      "excerpt": "I ricercatori del Politecnico federale di Losanna (EPFL) e dell’Istituto di bioingegneria della Catalogna (IBEC) hanno sviluppato un test fluorescente per misurare in tempo reale…",
+      "image": "https://cdn.tomshw.it/storage/media/2026/12/130569/farmaci-per-il-tumore-al-pancreas-il-dna-luminoso-accelera-la-ricerca.png",
+      "publishedAt": "2026-12-18T07:25:00+00:00",
+      "source": "Tom's Hardware",
+      "sourceColor": "#9B2D2D"
+    },
+    {
+      "title": "Il telescopio Roman entra in orbita a 1,5 milioni di km dalla Terra",
+      "link": "https://www.tomshw.it/scienze/il-telescopio-roman-entra-in-orbita-a-15-milioni-di-km-dalla-terra",
+      "excerpt": "Il telescopio spaziale Roman della NASA è entrato in orbita attorno al punto di Lagrange L2, a circa 1,5 milioni di chilometri dalla Terra. L’osservatorio, intitolato…",
+      "image": "https://cdn.tomshw.it/storage/media/2026/12/130566/il-telescopio-roman-entra-in-orbita-a-1-5-milioni-di-km-dalla-terra.png",
+      "publishedAt": "2026-12-18T07:20:00+00:00",
+      "source": "Tom's Hardware",
+      "sourceColor": "#9B2D2D"
+    },
+    {
+      "title": "TP-Link Deco M4, tre unità per il Wi-Fi di casa a 107,89€: minimo di sempre",
+      "link": "https://www.tomshw.it/hardware/tp-link-deco-m4-tre-unita-per-il-wi-fi-di-casa-a-10789eur-minimo-di-sempre",
+      "excerpt": "TP-Link Deco M4 costa 107,89€ su Amazon: il kit da tre unità raggiunge il minimo storico con uno sconto del 17% sul listino di 129,99€. È pensato per distribuire il Wi-Fi anche…",
+      "image": "https://cdn.tomshw.it/storage/media/2026/12/130563/tomshw-offer-2485511.png",
+      "publishedAt": "2026-12-18T07:18:00+00:00",
+      "source": "Tom's Hardware",
+      "sourceColor": "#9B2D2D"
+    },
+    {
+      "title": "Migliori SSD interni per PS5 (2026)",
+      "link": "https://www.tomshw.it/videogioco/ssd-interni-piu-veloci-ps5",
+      "excerpt": "Per PS5 consigliamo il Corsair MP600 PRO LPX 2TB, completo di dissipatore a basso profilo. Scegliete un SSD M.2 NVMe compatibile con PCIe 4.0 x4: 1 TB per pochi giochi, 2 TB per…",
+      "image": "https://cdn.tomshw.it/storage/media/2026/04/90331/migliori-ssd-interni-ps5-copertina.jpg",
+      "publishedAt": "2026-12-18T07:17:12+00:00",
+      "source": "Tom's Hardware",
+      "sourceColor": "#9B2D2D"
+    },
+    {
+      "title": "Zone calde su Marte: le foto di una sonda spenta potrebbero rivelarle",
+      "link": "https://www.tomshw.it/scienze/zone-calde-su-marte-le-foto-di-una-sonda-spenta-potrebbero-rivelarle",
+      "excerpt": "La NASA ha spento la sonda Mars Odyssey dopo 25 anni di servizio attorno al pianeta. Il veicolo ha esaurito il propellente, ma il suo archivio di oltre un milione di immagini a…",
+      "image": "https://cdn.tomshw.it/storage/media/2026/12/130561/zone-calde-su-marte-le-foto-di-una-sonda-spenta-potrebbero-rivelarle.png",
+      "publishedAt": "2026-12-18T07:15:00+00:00",
+      "source": "Tom's Hardware",
+      "sourceColor": "#9B2D2D"
+    },
+    {
+      "title": "Quanto ne sai sui TV Mini LED? Le sfide di TCL per sapere cosa stai comprando",
+      "link": "https://images.dday.it/DppzD1ShtyRfyPg2odXBFaaNHDiYVB4IC3X2QvmrodA/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/59864/faa8f0_Screenshot_2026-12-15_alle_11.35.20.png",
+      "excerpt": "Quanti LED servono per ottenere un buon contrasto? E quanto conta la qualità del pannello? Con la campagna #vediamocichiaro, TCL mostra cosa si nasconde dietro lo schermo e quali…",
+      "image": "https://images.dday.it/DppzD1ShtyRfyPg2odXBFaaNHDiYVB4IC3X2QvmrodA/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/59864/faa8f0_Screenshot_2026-12-15_alle_11.35.20.png",
+      "publishedAt": "2026-12-18T07:02:00+00:00",
+      "source": "DDay.it",
+      "sourceColor": "#E63946"
+    },
+    {
+      "title": "Migliori macchine da caffè a capsule (2026)",
+      "link": "https://www.tomshw.it/offerte/migliori-macchine-da-caffe-a-capsule",
+      "excerpt": "Per due espressi consigliamo Philips L’OR Barista Sublime; per bevande diverse Dolce Gusto Genio S Plus; per alternare capsule Original e Dolce Gusto Cecotec FreeStyle Compact.…",
+      "image": "https://cdn.tomshw.it/storage/media/2026/03/86808/migliori-macchine-caffe-capsule-copertina.jpg",
+      "publishedAt": "2026-12-18T06:57:52+00:00",
+      "source": "Tom's Hardware",
+      "sourceColor": "#9B2D2D"
+    },
+    {
+      "title": "Spotify, ora potete caricare la vostra musica e ascoltarla ovunque",
+      "link": "https://www.hdblog.it/android/articoli/n680628/spotify-vostra-musica-ascoltarla-ovunque/",
+      "excerpt": "I file audio personali si potranno importare nella libreria e ascoltare su più dispositivi.",
+      "image": "https://hd2.tudocdn.net/1391301?w=660",
+      "publishedAt": "2026-12-18T06:35:00+00:00",
+      "source": "HDblog.it",
+      "sourceColor": "#0066CC"
+    },
+    {
+      "title": "Codice della Strada, giallo al semaforo incubo dei bus: la richiesta degli autisti",
+      "link": "https://www.hdmotori.it/codice-della-strada-giallo-semaforo-bus-autisti/",
+      "excerpt": "An.bti Confcommercio ha espressamente richiesto una modifica per quanto concerne il giallo al semaforo, una problematica atavica per i conducenti di bus",
+      "image": "https://hd2.tudocdn.net/1392724?w=660",
+      "publishedAt": "2026-12-18T06:30:57+00:00",
+      "source": "HDblog.it",
+      "sourceColor": "#0066CC"
+    },
+    {
+      "title": "OpenAI e Jony Ive, il dispositivo AI costerà più di 300 dollari?",
+      "link": "https://www.hdblog.it/tecnologia/articoli/n680634/openai-jony-ive-dispositivo-ai-prezzo-lancio/",
+      "excerpt": "Uno speaker senza display, con parti mobili e lancio atteso in primavera.",
+      "image": "https://hd2.tudocdn.net/1384695?w=660",
+      "publishedAt": "2026-12-18T06:25:00+00:00",
+      "source": "HDblog.it",
+      "sourceColor": "#0066CC"
+    },
+    {
+      "title": "RAM DDR5, primi segnali di tregua: prezzi spot giù del 38%",
+      "link": "https://www.hdblog.it/hardware/articoli/n680630/ram-ddr5-server-prezzi-spot-calo-38-percento/",
+      "excerpt": "In calo le quotazioni dei moduli RDIMM da 32 GB, ma non i prezzi dei contratti.",
+      "image": "https://hd2.tudocdn.net/1388517?w=660",
+      "publishedAt": "2026-12-18T06:15:00+00:00",
+      "source": "HDblog.it",
+      "sourceColor": "#0066CC"
+    },
+    {
+      "title": "Android 18, Google rilascia la Beta 2 per i Pixel: bug risolti e patch di dicembre",
+      "link": "https://www.hdblog.it/smartphone/articoli/n680640/android-18-google-rilascia-la-beta-2/",
+      "excerpt": "Google ha avviato la distribuzione della Beta 2 per tutti i Pixel compatibili.",
+      "image": "https://hd2.tudocdn.net/1392721?w=660",
+      "publishedAt": "2026-12-18T06:10:00+00:00",
+      "source": "HDblog.it",
+      "sourceColor": "#0066CC"
+    },
+    {
+      "title": "GPT-6.3 Astra aiuta un matematico a studiare i limiti della crittografia",
+      "link": "https://www.hdblog.it/sicurezza/articoli/n680632/gpt-6-3-astra-limiti-crittografia/",
+      "excerpt": "Un risultato teorico ottenuto con Codex, ancora da verificare.",
+      "image": "https://hd2.tudocdn.net/1391585?w=660",
+      "publishedAt": "2026-12-18T06:05:00+00:00",
+      "source": "HDblog.it",
+      "sourceColor": "#0066CC"
+    },
+    {
+      "title": "GTA 6 gira su GTX 1060 e GTX 1050 Ti: ecco come va il port non ufficiale",
+      "link": "https://www.hdblog.it/nvidia/articoli/n680633/gta-6-port-non-ufficiale-gtx-1060-1050-ti/",
+      "excerpt": "Due GPU del 2016 messe alla prova con un porting amatoriale del gioco.",
+      "image": "https://hd2.tudocdn.net/1390022?w=660",
+      "publishedAt": "2026-12-18T05:50:00+00:00",
+      "source": "HDblog.it",
+      "sourceColor": "#0066CC"
+    },
+    {
+      "title": "iPhone XS Max e iPhone 6s Plus diventano obsoleti: cosa cambia per chi li ha ancora",
+      "link": "https://www.hdblog.it/smartphone/articoli/n680639/apple-dichiara-obsoleti-iphone-xs-max--6s-plus/",
+      "excerpt": "Apple ha inserito iPhone XS Max e iPhone 6s Plus nell’elenco dei prodotti obsoleti in tutto il mondo",
+      "image": "https://hd2.tudocdn.net/793645?w=660",
+      "publishedAt": "2026-12-18T05:45:00+00:00",
+      "source": "HDblog.it",
+      "sourceColor": "#0066CC"
+    },
+    {
+      "title": "Claude scrive al posto vostro in quasi tutte le app, anche gratis",
+      "link": "https://www.hdblog.it/linux/articoli/n680627/claude-quick-write-dettatura-traduzione-live/",
+      "excerpt": "Claude introduce Quick Write, traduzione in tempo reale e più lingue per la voce.",
+      "image": "https://hd2.tudocdn.net/1387639?w=660",
+      "publishedAt": "2026-12-18T05:40:00+00:00",
+      "source": "HDblog.it",
+      "sourceColor": "#0066CC"
+    },
+    {
+      "title": "iOS, macOS, iPadOS e watchOS 27.4 Beta 1, arrivano le build pubbliche",
+      "link": "https://www.hdblog.it/smartphone/articoli/n680625/apple-ios-macos-watchos-27-4-beta-1-pubbliche/",
+      "excerpt": "Pronti per installarle sul vostro iDevice?",
+      "image": "https://hd2.tudocdn.net/1378342?w=660",
+      "publishedAt": "2026-12-18T05:35:00+00:00",
+      "source": "HDblog.it",
+      "sourceColor": "#0066CC"
+    },
     {
       "title": "Per chi corre anche a Santo Stefano: le cuffie OpenRun Pro 2 e OpenRun di Shokz in offerta per il Natale",
       "link": "https://images.dday.it/LMA6mLszfvcdx0T6FYIjbrbkvz0bODfUXJryvL1IJks/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/59828/18c965_openrun_pro_2.jpg",
@@ -30,177 +210,6 @@
       "publishedAt": "2026-12-17T19:40:00+00:00",
       "source": "Tom's Hardware",
       "sourceColor": "#9B2D2D"
-    },
-    {
-      "title": "WINDTRE sposta i servizi per le imprese nei data center di Vaultica",
-      "link": "https://www.tomshw.it/business/windtre-sposta-i-servizi-per-le-imprese-nei-data-center-di-vaultica",
-      "excerpt": "WINDTRE ha quintuplicato la propria infrastruttura nei data center milanesi di Vaultica, dove si appoggiano i servizi destinati alle imprese. Infatti la collaborazione era…",
-      "image": "https://cdn.tomshw.it/storage/media/2026/12/130270/04-windtre-vaultica.jpg",
-      "publishedAt": "2026-12-17T19:35:49+00:00",
-      "source": "Tom's Hardware",
-      "sourceColor": "#9B2D2D"
-    },
-    {
-      "title": "Compreresti il realme 17 Ultra per passare da 120 a 185 FPS?",
-      "link": "https://www.tomshw.it/smartphone/compreresti-il-realme-17-ultra-per-passare-da-120-a-185-fps",
-      "excerpt": "Immagina che il telefono tenga bene Mobile Legends quando attraversi la mappa e cominci a perdere fluidità dopo qualche partita, nel momento in cui due squadre si concentrano…",
-      "image": "https://cdn.tomshw.it/storage/media/2026/12/130546/2026-12-17-334759-20-830707-cover.jpg",
-      "publishedAt": "2026-12-17T19:00:00+00:00",
-      "source": "Tom's Hardware",
-      "sourceColor": "#9B2D2D"
-    },
-    {
-      "title": "Un abbonamento solo per la musica vale ancora la spesa?",
-      "link": "https://www.tomshw.it/altro/ti-basta-ancora-un-abbonamento-solo-per-la-musica",
-      "excerpt": "Quando ti sei abbonato alla musica, la scelta era semplice. Volevi sentire un disco appena uscito, scaricarlo prima di prendere il treno e ritrovarlo la sera sul divano. Oggi,…",
-      "image": "https://cdn.tomshw.it/storage/media/2026/12/129995/musica-collage-cover.jpg",
-      "publishedAt": "2026-12-17T19:00:00+00:00",
-      "source": "Tom's Hardware",
-      "sourceColor": "#9B2D2D"
-    },
-    {
-      "title": "Aggiornamento Windows 11 di nuovo in coda: ecco perché",
-      "link": "https://www.tomshw.it/hardware/windows-11-ripropone-stesso-aggiornamento-controlli-kb",
-      "excerpt": "Se a ogni riavvio sembra che Windows 11 reinstalli lo stesso aggiornamento, apri Impostazioni > Windows Update > Cronologia aggiornamenti e controlla numero KB, data ed esito del…",
-      "image": "https://cdn.tomshw.it/storage/media/2026/12/129657/cover.png",
-      "publishedAt": "2026-12-17T19:00:00+00:00",
-      "source": "Tom's Hardware",
-      "sourceColor": "#9B2D2D"
-    },
-    {
-      "title": "Chrome si aggiorna: tutte le novità della versione 159 sui Googlebook",
-      "link": "https://www.hdblog.it/google/articoli/n680618/googlebook-chrome-159-aggiornamento-novita-schede/",
-      "excerpt": "Un'esperienza più familiare.",
-      "image": "https://hd2.tudocdn.net/1392709?w=660",
-      "publishedAt": "2026-12-17T18:20:00+00:00",
-      "source": "HDblog.it",
-      "sourceColor": "#0066CC"
-    },
-    {
-      "title": "Samsung, altri 100 miliardi di dollari per le fabbriche di chip in Texas",
-      "link": "https://www.hdblog.it/hardware/articoli/n680622/samsung-100-miliardi-fonderie-texas-hbm/",
-      "excerpt": "Chip super avanzati ad almeno 2 nm e RAM HBM.",
-      "image": "https://hd2.tudocdn.net/1374057?w=660",
-      "publishedAt": "2026-12-17T18:10:00+00:00",
-      "source": "HDblog.it",
-      "sourceColor": "#0066CC"
-    },
-    {
-      "title": "Tecno compra Synerlab per certificare in casa i dati sull'energia",
-      "link": "https://www.tomshw.it/business/tecno-compra-synerlab-per-certificare-in-casa-i-dati-sullenergia",
-      "excerpt": "Tecno ha firmato l'accordo vincolante per comprare Synerlab per intero, una società specializzata in analisi tecniche, verifiche e caratterizzazione dei materiali. La firma è del…",
-      "image": "https://cdn.tomshw.it/storage/media/2026/12/130269/03-tecno-synerlab.jpg",
-      "publishedAt": "2026-12-17T18:01:58+00:00",
-      "source": "Tom's Hardware",
-      "sourceColor": "#9B2D2D"
-    },
-    {
-      "title": "Compra un biglietto della lotteria e si ritrova proprietario di una Fiat Panda del 1982",
-      "link": "https://www.hdmotori.it/fiat-panda-34-vincita-lotteria/",
-      "excerpt": "Deve essere stata una bella soddisfazione avere tra le mani il biglietto vincente della lotteria che metteva in palio una FIAT Panda del 1982",
-      "image": "https://hd2.tudocdn.net/1392712?w=660",
-      "publishedAt": "2026-12-17T18:00:56+00:00",
-      "source": "HDblog.it",
-      "sourceColor": "#0066CC"
-    },
-    {
-      "title": "Devi reimpostare il PC se la patch di Windows 11 fallisce al 99%?",
-      "link": "https://www.tomshw.it/hardware/devi-reimpostare-il-pc-se-la-patch-di-windows-11-fallisce-al-99",
-      "excerpt": "Immagina di aver chiuso il lavoro e di concedere al portatile un ultimo riavvio prima di riporlo. L’installazione dell’aggiornamento di Windows 11 arriva al 99%, poi il sistema…",
-      "image": "https://cdn.tomshw.it/storage/media/2026/12/130545/2026-12-17-334759-19-830745-cover.jpg",
-      "publishedAt": "2026-12-17T18:00:00+00:00",
-      "source": "Tom's Hardware",
-      "sourceColor": "#9B2D2D"
-    },
-    {
-      "title": "Claude Mythos a caccia di falle nei sistemi critici delle aziende",
-      "link": "https://www.tomshw.it/business/claude-mythos-a-caccia-di-falle-nei-sistemi-critici-delle-aziende",
-      "excerpt": "Kyndryl ha portato Claude Mythos nei test di sicurezza sui sistemi da cui dipende l'attività delle imprese. Il nuovo servizio cerca falle in infrastrutture, applicazioni e sistemi…",
-      "image": "https://cdn.tomshw.it/storage/media/2026/12/130268/01-kyndryl-claude-mythos.jpg",
-      "publishedAt": "2026-12-17T17:45:51+00:00",
-      "source": "Tom's Hardware",
-      "sourceColor": "#9B2D2D"
-    },
-    {
-      "title": "SpaceX lavora con Broadcom allo sviluppo di chip AI custom? Musk dice no",
-      "link": "https://www.hdblog.it/mercato/articoli/n680615/spacex-chip-ai-custom-broadcom-musk-smentita/",
-      "excerpt": "Elon Musk smentisce, ma la fonte è affidabile.",
-      "image": "https://hd2.tudocdn.net/1363364?w=660",
-      "publishedAt": "2026-12-17T17:35:00+00:00",
-      "source": "HDblog.it",
-      "sourceColor": "#0066CC"
-    },
-    {
-      "title": "Targhe polacche, risarcimenti per 8 milioni in otto mesi: ora scattano i controlli online",
-      "link": "https://www.hdmotori.it/targhe-polacche-come-verificare-assicurazione/",
-      "excerpt": "Novità importanti per gli italiani che circolano con targhe straniere alle nostre latitudini. La verifica dell’assicurazione si può fare online",
-      "image": "https://hd2.tudocdn.net/1369572?w=660",
-      "publishedAt": "2026-12-17T17:30:43+00:00",
-      "source": "HDblog.it",
-      "sourceColor": "#0066CC"
-    },
-    {
-      "title": "Physical Intelligence, Pi1 allunga l’autonomia dei robot: cosa sa fare",
-      "link": "https://www.hdblog.it/tecnologia/articoli/n680509/physical-intelligence-pi1-robot-autonomia-compiti/",
-      "excerpt": "Il modello impara insieme linguaggio, immagini, video e azioni fisiche per affrontare compiti più lunghi.",
-      "image": "https://hd2.tudocdn.net/1392467?w=660",
-      "publishedAt": "2026-12-17T17:30:00+00:00",
-      "source": "HDblog.it",
-      "sourceColor": "#0066CC"
-    },
-    {
-      "title": "Migliori intermediari per ETF monetari e liquidità (dicembre 2026)",
-      "link": "https://www.tomshw.it/altro/migliori-intermediari-per-etf-monetari-e-liquidita",
-      "excerpt": "Quanto costa acquistare un ETF monetario? La risposta dipende dall’intermediario, dal tipo di ordine e dalla frequenza degli acquisti. Oltre al canone del conto, pesano le…",
-      "image": "https://cdn.tomshw.it/storage/media/2026/12/129214/fintech-bestof-829806-etf-monetari-liquidita.png",
-      "publishedAt": "2026-12-17T17:30:00+00:00",
-      "source": "Tom's Hardware",
-      "sourceColor": "#9B2D2D"
-    },
-    {
-      "title": "Microsoft fa dietro front su Outlook Classic: supporto prolungato almeno fino al 2035",
-      "link": "https://www.hdblog.it/microsoft/articoli/n680611/microsoft-outlook-classic-supporto-prolungato/",
-      "excerpt": "Si potrà anche fare \"avanti e indietro\" tutte le volte che si vuole tra la nuova interfaccia e quella classica.",
-      "image": "https://hd2.tudocdn.net/1392701?w=660",
-      "publishedAt": "2026-12-17T17:25:00+00:00",
-      "source": "HDblog.it",
-      "sourceColor": "#0066CC"
-    },
-    {
-      "title": "Belkin 2 in 1 a 36,99€, ricarichi iPhone e AirPods insieme",
-      "link": "https://www.tomshw.it/smartphone/belkin-2-in-1-a-3699eur-ricarichi-iphone-e-airpods-insieme",
-      "excerpt": "Il Belkin 2 in 1 costa 36,99€ su Amazon, con uno sconto del 38% sui 59,99€ di listino. Riunisce la ricarica di iPhone e AirPods in una base pieghevole, comoda sul comodino e da…",
-      "image": "https://cdn.tomshw.it/storage/media/2026/12/130555/tomshw-offer-2484949.png",
-      "publishedAt": "2026-12-17T17:18:00+00:00",
-      "source": "Tom's Hardware",
-      "sourceColor": "#9B2D2D"
-    },
-    {
-      "title": "Gemini Notebook, arrivano i podcast AI con musica e fino a 10 voci",
-      "link": "https://www.hdblog.it/google/articoli/n680501/gemini-notebook-immersive-audio-overviews/",
-      "excerpt": "I riepiloghi audio immersivi sono disponibili in beta.",
-      "image": "https://hd2.tudocdn.net/1392458?w=660",
-      "publishedAt": "2026-12-17T17:15:00+00:00",
-      "source": "HDblog.it",
-      "sourceColor": "#0066CC"
-    },
-    {
-      "title": "NVIDIA GeForce NOW, arrivano otto nuovi giochi e non solo",
-      "link": "https://www.hdblog.it/nvidia/articoli/n680608/nvidia-geforce-now-nuovi-giochi-dlss-ray-tracing/",
-      "excerpt": "Diversi giochi già compatibili ottengono miglioramenti in ambito DLSS e Ray Tracing.",
-      "image": "https://hd2.tudocdn.net/1263401?w=660",
-      "publishedAt": "2026-12-17T17:05:00+00:00",
-      "source": "HDblog.it",
-      "sourceColor": "#0066CC"
-    },
-    {
-      "title": "BYD Dolphin G DM-i, la piccola plug-in per l'Europa nasconde già qualche novità?",
-      "link": "https://www.hdmotori.it/byd-dolphin-g-test-cina/",
-      "excerpt": "Pur essendo arrivata sul mercato europeo, la prima utilitaria ibrida di BYD continua a essere sottoposta a prove in Cina",
-      "image": "https://hd2.tudocdn.net/1392700?w=660",
-      "publishedAt": "2026-12-17T17:00:05+00:00",
-      "source": "HDblog.it",
-      "sourceColor": "#0066CC"
     },
     {
       "title": "Recensione monitor LG UltraGear evo 39GX950, come va il primo OLED UltraWide 5K",
@@ -262,15 +271,6 @@
       "excerpt": "Superheat porterà al CES 2027 un boiler da 189 litri che scalda l’acqua con il calore di due schede NVIDIA RTX 4090 e promette di ripagarsi affittando potenza di calcolo. Abbiamo…",
       "image": "https://images.dday.it/RyS5gkxYj3zwM7env6e4OCDFla_XeiymNoZpu9EaEho/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/main_image/59924/74a6c6_i2c.jpg",
       "publishedAt": "2026-12-17T11:37:00+00:00",
-      "source": "DDay.it",
-      "sourceColor": "#E63946"
-    },
-    {
-      "title": "Da Gemini 4 Live a Gemini Live 1 in due settimane. Google riparte da uno e introduce il duplex",
-      "link": "https://images.dday.it/waysuhB-TwNeDXGXtnUF8Vl4KYbOf9Kq-WouXnsDulg/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/59922/0ea9b7_Screenshot_2026-12-17_alle_12.33.23.png",
-      "excerpt": "Con Gemini Live Duplex 1 l’assistente può interromperci se sbagliamo o limitarsi a un “mh mh” mentre parliamo. Nell’app per smartphone arriva un altro modello, più bravo a…",
-      "image": "https://images.dday.it/waysuhB-TwNeDXGXtnUF8Vl4KYbOf9Kq-WouXnsDulg/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/59922/0ea9b7_Screenshot_2026-12-17_alle_12.33.23.png",
-      "publishedAt": "2026-12-17T11:34:00+00:00",
       "source": "DDay.it",
       "sourceColor": "#E63946"
     }
