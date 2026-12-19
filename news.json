@@ -1,9 +1,27 @@
 {
-  "generatedAt": "2026-12-19T17:59:46.338012+00:00",
+  "generatedAt": "2026-12-19T21:00:19.078730+00:00",
   "count": 30,
   "sourcesOk": 3,
   "sourcesTotal": 3,
   "items": [
+    {
+      "title": "Portatile con schermo nero all'avvio? Ecco cosa controllare",
+      "link": "https://www.tomshw.it/hardware/schermo-portatile-nero-avvio-video-post",
+      "excerpt": "Se all’accensione del portatile la ventola gira ma lo schermo resta nero e il logo del produttore non compare, prova ad avviare il notebook senza periferiche. Se il problema…",
+      "image": "https://cdn.tomshw.it/storage/media/2026/12/129661/cover.png",
+      "publishedAt": "2026-12-19T19:00:00+00:00",
+      "source": "Tom's Hardware",
+      "sourceColor": "#9B2D2D"
+    },
+    {
+      "title": "Un OLED LG da 45 pollici può farti togliere il secondo monitor?",
+      "link": "https://www.tomshw.it/hardware/un-oled-lg-da-45-pollici-puo-farti-togliere-il-secondo-monitor",
+      "excerpt": "Stai condividendo lo schermo in riunione quando ti chiedono di aprire il foglio da cui hai ricavato il grafico. Sul monitor di fianco hai la chat interna e le note che ti servono…",
+      "image": "https://cdn.tomshw.it/storage/media/2026/12/130653/lg-cover.jpg",
+      "publishedAt": "2026-12-19T18:00:00+00:00",
+      "source": "Tom's Hardware",
+      "sourceColor": "#9B2D2D"
+    },
     {
       "title": "Dreame L10s Pro Gen 3 lava con due moci rotanti ed è scontato del 40%",
       "link": "https://www.tomshw.it/altro/dreame-l10s-pro-gen-3-lava-con-due-moci-rotanti-ed-e-scontato-del-40",
@@ -93,24 +111,6 @@
       "publishedAt": "2026-12-19T14:31:00+00:00",
       "source": "HDblog.it",
       "sourceColor": "#0066CC"
-    },
-    {
-      "title": "Garmin inReach Mini 2 invia messaggi via satellite senza rete mobile",
-      "link": "https://www.tomshw.it/offerte/garmin-inreach-mini-2-invia-messaggi-via-satellite-senza-rete-mobile",
-      "excerpt": "Garmin inReach Mini 2 è un comunicatore satellitare pensato per scambiare messaggi e condividere la posizione durante le escursioni lontano dalla copertura cellulare. Su Amazon,…",
-      "image": "https://cdn.tomshw.it/storage/media/2026/12/129927/B09RQZPQ1T.webp",
-      "publishedAt": "2026-12-19T14:30:00+00:00",
-      "source": "Tom's Hardware",
-      "sourceColor": "#9B2D2D"
-    },
-    {
-      "title": "Scendono i prezzi delle RAM server, perché quelli consumer no?",
-      "link": "https://www.tomshw.it/hardware/ram-per-pc-ancora-cara-perche-il-calo-server-non-basta",
-      "excerpt": "Il ribasso delle memorie server non basta a far scendere il prezzo della memoria RAM DDR5 per PC: riguarda prodotti, compratori e forniture diversi. Sul mercato spot gli operatori…",
-      "image": "https://cdn.tomshw.it/storage/media/2026/12/130618/approfondimenti-weekend-cover-2486117.png",
-      "publishedAt": "2026-12-19T14:20:00+00:00",
-      "source": "Tom's Hardware",
-      "sourceColor": "#9B2D2D"
     },
     {
       "title": "MacBook Air (M5) in offerta su Amazon: è il portatile da prendere a Natale (13 o 15 pollici)",
