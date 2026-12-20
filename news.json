@@ -1,9 +1,18 @@
 {
-  "generatedAt": "2026-12-20T18:09:49.523346+00:00",
+  "generatedAt": "2026-12-20T22:59:09.293785+00:00",
   "count": 30,
   "sourcesOk": 3,
   "sourcesTotal": 3,
   "items": [
+    {
+      "title": "Stampante sparita da AirPrint? I controlli da fare subito",
+      "link": "https://www.tomshw.it/hardware/airprint-stampante-non-trovata-cambio-router",
+      "excerpt": "Se dopo il cambio di router non viene trovata nessuna stampante AirPrint, collega l’iPhone e la stampante alla stessa rete locale principale e riprova dal menu Stampa. Controlla…",
+      "image": "https://cdn.tomshw.it/storage/media/2026/12/129663/cover.png",
+      "publishedAt": "2026-12-20T19:00:00+00:00",
+      "source": "Tom's Hardware",
+      "sourceColor": "#9B2D2D"
+    },
     {
       "title": "Un graffio sul PCIe basta per negare la garanzia di una GPU?",
       "link": "https://www.tomshw.it/hardware/un-graffio-sul-pcie-basta-per-negare-la-garanzia-di-una-gpu",
@@ -91,15 +100,6 @@
       "excerpt": "Horrible Therapist: Extra Horrible Edition è un gioco di carte di Exploding Kittens in cui si costruiscono fumetti sulla terapia, cercando gli abbinamenti più assurdi e…",
       "image": "https://cdn.tomshw.it/storage/media/2026/12/129951/B0D2JG7873.webp",
       "publishedAt": "2026-12-20T15:30:00+00:00",
-      "source": "Tom's Hardware",
-      "sourceColor": "#9B2D2D"
-    },
-    {
-      "title": "Redis corre ai ripari dopo il furto dei dati di 26 database",
-      "link": "https://www.tomshw.it/hardware/redis-conferma-il-furto-di-backup-da-26-database-dei-clienti",
-      "excerpt": "Redis ha confermato il furto di backup di 26 database dei clienti dopo un accesso non autorizzato alla propria infrastruttura di sviluppo e rilascio del software. L’autore…",
-      "image": "https://cdn.tomshw.it/storage/media/2026/12/130739/redis-conferma-il-furto-di-backup-da-26-database-dei-clienti.png",
-      "publishedAt": "2026-12-20T15:00:00+00:00",
       "source": "Tom's Hardware",
       "sourceColor": "#9B2D2D"
     },
