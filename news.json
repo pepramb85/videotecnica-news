@@ -1,44 +1,134 @@
 {
-  "generatedAt": "2026-12-20T13:58:05.431790+00:00",
+  "generatedAt": "2026-12-20T18:09:49.523346+00:00",
   "count": 30,
   "sourcesOk": 3,
   "sourcesTotal": 3,
   "items": [
     {
-      "title": "Addio al BIOS per Windows 11: ora cosa succede?",
-      "link": "https://www.tomshw.it/hardware/windows-11-lascia-il-bios-cambiare-pc-non-e-obbligatorio",
-      "excerpt": "Lo stop all’avvio Legacy di Windows 11 non obbliga a cambiare PC chi usa UEFI, il firmware che ha sostituito il BIOS tradizionale. Se il firmware offre UEFI ma Windows parte in…",
-      "image": "https://cdn.tomshw.it/storage/media/2026/12/130320/approfondimenti-weekend-cover-2481795.png",
-      "publishedAt": "2026-12-20T13:51:00+00:00",
+      "title": "Un graffio sul PCIe basta per negare la garanzia di una GPU?",
+      "link": "https://www.tomshw.it/hardware/un-graffio-sul-pcie-basta-per-negare-la-garanzia-di-una-gpu",
+      "excerpt": "Quando una scheda video sparisce persino dal BIOS, hai già un problema abbastanza concreto. Poi la mandi in assistenza e ti torna indietro una foto. In primo piano ci sono i…",
+      "image": "https://cdn.tomshw.it/storage/media/2026/12/130650/zotac-cover.jpg",
+      "publishedAt": "2026-12-20T18:00:00+00:00",
       "source": "Tom's Hardware",
       "sourceColor": "#9B2D2D"
     },
     {
-      "title": "Le luci TV Philips seguono i colori di film, serie e videogiochi",
-      "link": "https://www.tomshw.it/offerte/le-luci-tv-philips-seguono-i-colori-di-film-serie-e-videogiochi",
-      "excerpt": "Philips Smart Lighting HDMI Sync Box 2.1 abbina una centralina HDMI a una striscia LED per riprodurre dietro il televisore i colori di film, serie e videogiochi. Su Amazon costa…",
-      "image": "https://cdn.tomshw.it/storage/media/2026/12/129946/B0H4LLLFWX.webp",
-      "publishedAt": "2026-12-20T13:30:00+00:00",
+      "title": "WINDTRE chiude il 3G: bisogna cambiare telefono?",
+      "link": "https://www.tomshw.it/smartphone/windtre-senza-3g-quando-serve-cambiare-telefono",
+      "excerpt": "Il blocco progressivo del 3G di WINDTRE e Very Mobile non obbliga tutti a cambiare telefono: sostituire una SIM incompatibile o correggere un’impostazione può bastare, senza…",
+      "image": "https://cdn.tomshw.it/storage/media/2026/12/130249/approfondimenti-weekend-cover-2480687.png",
+      "publishedAt": "2026-12-20T17:52:00+00:00",
       "source": "Tom's Hardware",
       "sourceColor": "#9B2D2D"
     },
     {
-      "title": "Gucci, Prada, Cucinelli e Loro Piana nel mirino degli hacker",
-      "link": "https://www.tomshw.it/hardware/brunello-cucinelli-e-loro-piana-indagano-su-presunti-cyberattacchi",
-      "excerpt": "Le case di moda Brunello Cucinelli e Loro Piana hanno avviato verifiche su presunti attacchi informatici dopo che il gruppo Emperador ha rivendicato il furto di dati ai danni di…",
-      "image": "https://cdn.tomshw.it/storage/media/2026/12/130737/brunello-cucinelli-e-loro-piana-indagano-su-presunti-cyberattacchi.png",
-      "publishedAt": "2026-12-20T13:00:00+00:00",
+      "title": "Meno medici, attese più lunghe: MioDottore risponde con l’AI, e nel 2027 la porta anche ai pazienti",
+      "link": "https://images.dday.it/5Y06TtHuvIE-M4Y5weYThXlhHSCfH7IBaqeTAMv8P1w/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/59977/813ede_DSC03044.jpg",
+      "excerpt": "Dopo la trascrizione delle visite e il centralino virtuale arrivano NOA Evidence per i medici e, nel 2027, NOVA per i pazienti. L’AI suggerisce, decide il medico, ripete la…",
+      "image": "https://images.dday.it/5Y06TtHuvIE-M4Y5weYThXlhHSCfH7IBaqeTAMv8P1w/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/59977/813ede_DSC03044.jpg",
+      "publishedAt": "2026-12-20T17:20:00+00:00",
+      "source": "DDay.it",
+      "sourceColor": "#E63946"
+    },
+    {
+      "title": "JBL Bar 1000 MK2, surround senza cavi a 948,99€: minimo di sempre",
+      "link": "https://www.tomshw.it/altro/jbl-bar-1000-mk2-surround-senza-cavi-a-94899eur-minimo-di-sempre",
+      "excerpt": "JBL Bar 1000 MK2 costa 948,99€ su Amazon, al minimo di sempre con il 17% in meno rispetto a 1.149,99€. I diffusori wireless rimovibili si possono sistemare vicino al divano e…",
+      "image": "https://cdn.tomshw.it/storage/media/2026/12/130781/tomshw-offer-2490386.png",
+      "publishedAt": "2026-12-20T17:18:00+00:00",
       "source": "Tom's Hardware",
       "sourceColor": "#9B2D2D"
     },
     {
-      "title": "Con le cuffie Razer BlackShark V3 giochi senza fili su PC, console e mobile",
-      "link": "https://www.tomshw.it/offerte/con-le-cuffie-razer-blackshark-v3-giochi-senza-fili-su-pc-console-e-mobile",
-      "excerpt": "Le Razer BlackShark V3 sono cuffie wireless pensate per seguire i suoni della partita e comunicare con la squadra, soprattutto negli sparatutto competitivi. Su Amazon costano…",
-      "image": "https://cdn.tomshw.it/storage/media/2026/12/129945/B0F93QP4RK.webp",
-      "publishedAt": "2026-12-20T13:00:00+00:00",
+      "title": "Dreame unisce aspirapolvere e lavapavimenti per pulire casa",
+      "link": "https://www.tomshw.it/offerte/dreame-unisce-aspirapolvere-e-lavapavimenti-per-pulire-casa",
+      "excerpt": "Dreame Z30 Pro Aqua-A è un aspirapolvere senza fili con funzione lavapavimenti, pensato per raccogliere lo sporco e lavare le superfici di casa. Su Amazon costa 429,00€ invece di…",
+      "image": "https://cdn.tomshw.it/storage/media/2026/12/129954/B0GLYFK4J2.webp",
+      "publishedAt": "2026-12-20T17:00:00+00:00",
       "source": "Tom's Hardware",
       "sourceColor": "#9B2D2D"
+    },
+    {
+      "title": "Apple Watch Series 11 vs Apple Watch Series 10: quale scegliere?",
+      "link": "https://www.tomshw.it/altro/apple-watch-series-11-vs-apple-watch-series-10-quale-scegliere",
+      "excerpt": "Apple Watch Series 11 arriva a 24 ore di autonomia dichiarata contro le 18 di Apple Watch Series 10. Il vantaggio interessa soprattutto chi vuole tenere l’orologio al polso anche…",
+      "image": "https://cdn.tomshw.it/storage/media/2026/12/129650/apple-watch-series-11-vs-apple-watch-series-10-quale-scegliere.png",
+      "publishedAt": "2026-12-20T17:00:00+00:00",
+      "source": "Tom's Hardware",
+      "sourceColor": "#9B2D2D"
+    },
+    {
+      "title": "Philips Hue Flux Outdoor illumina il giardino con una striscia LED multicolore",
+      "link": "https://www.tomshw.it/offerte/philips-hue-flux-outdoor-illumina-il-giardino-con-una-striscia-led-multicolore",
+      "excerpt": "Philips Hue Flux Outdoor è una striscia LED smart per illuminare balconi, terrazze e giardini con luce bianca e sfumature colorate. Su Amazon costa 289,99€ invece di 349,99€, con…",
+      "image": "https://cdn.tomshw.it/storage/media/2026/12/129953/B0FJNR38M9.webp",
+      "publishedAt": "2026-12-20T16:30:00+00:00",
+      "source": "Tom's Hardware",
+      "sourceColor": "#9B2D2D"
+    },
+    {
+      "title": "La tastiera Logitech MX Keys Mini ti fa scrivere senza fili",
+      "link": "https://www.tomshw.it/offerte/la-tastiera-logitech-mx-keys-mini-ti-fa-scrivere-senza-fili",
+      "excerpt": "Logitech MX Keys Mini è una tastiera wireless compatta pensata per scrivere e lavorare lasciando più spazio al mouse sulla scrivania. Su Amazon costa 89,99€ invece di 99,99€, con…",
+      "image": "https://cdn.tomshw.it/storage/media/2026/12/129952/B07W7KMK4Y.webp",
+      "publishedAt": "2026-12-20T16:00:00+00:00",
+      "source": "Tom's Hardware",
+      "sourceColor": "#9B2D2D"
+    },
+    {
+      "title": "Phishing, ecco perché le passkey superano gli OTP",
+      "link": "https://www.tomshw.it/hardware/passkey-battono-i-codici-dellapp-contro-i-siti-falsi",
+      "excerpt": "Chi usa già i codici dell’app di autenticazione fa bene a preferire le passkey, quando il servizio le offre e può contare su un secondo accesso affidabile. Proteggono meglio dalle…",
+      "image": "https://cdn.tomshw.it/storage/media/2026/12/130469/approfondimenti-weekend-cover-2483780.png",
+      "publishedAt": "2026-12-20T15:52:00+00:00",
+      "source": "Tom's Hardware",
+      "sourceColor": "#9B2D2D"
+    },
+    {
+      "title": "Horrible Therapist: vince chi crea il fumetto più divertente sulla terapia",
+      "link": "https://www.tomshw.it/offerte/horrible-therapist-vince-chi-crea-il-fumetto-piu-divertente-sulla-terapia",
+      "excerpt": "Horrible Therapist: Extra Horrible Edition è un gioco di carte di Exploding Kittens in cui si costruiscono fumetti sulla terapia, cercando gli abbinamenti più assurdi e…",
+      "image": "https://cdn.tomshw.it/storage/media/2026/12/129951/B0D2JG7873.webp",
+      "publishedAt": "2026-12-20T15:30:00+00:00",
+      "source": "Tom's Hardware",
+      "sourceColor": "#9B2D2D"
+    },
+    {
+      "title": "Redis corre ai ripari dopo il furto dei dati di 26 database",
+      "link": "https://www.tomshw.it/hardware/redis-conferma-il-furto-di-backup-da-26-database-dei-clienti",
+      "excerpt": "Redis ha confermato il furto di backup di 26 database dei clienti dopo un accesso non autorizzato alla propria infrastruttura di sviluppo e rilascio del software. L’autore…",
+      "image": "https://cdn.tomshw.it/storage/media/2026/12/130739/redis-conferma-il-furto-di-backup-da-26-database-dei-clienti.png",
+      "publishedAt": "2026-12-20T15:00:00+00:00",
+      "source": "Tom's Hardware",
+      "sourceColor": "#9B2D2D"
+    },
+    {
+      "title": "Google Fitbit Air al minimo su Amazon: è il fitness tracker da scegliere oggi",
+      "link": "https://www.hdblog.it/indossabili/offerte/n680792/google-fitbit-air-offerta-amazon-dic26/",
+      "excerpt": "La Google Fitbit Air è in offerta su Amazon e tocca oggi il prezzo minimo storico.",
+      "image": "https://hd2.tudocdn.net/1349544?w=660",
+      "publishedAt": "2026-12-20T13:55:00+00:00",
+      "source": "HDblog.it",
+      "sourceColor": "#0066CC"
+    },
+    {
+      "title": "L'ex CEO di Volkswagen fa chiarezza: dagli errori sull'elettrico al ruolo di Musk",
+      "link": "https://www.hdmotori.it/herbert-diess-volkswagen-dichiarazioni/",
+      "excerpt": "L’ex numero uno di Volkswagen torna a parlare del gruppo, critica Elon Musk e lancia un allarme sulla sovrapproduzione cinese di automobili",
+      "image": "https://hd2.tudocdn.net/1393063?w=660",
+      "publishedAt": "2026-12-20T13:00:38+00:00",
+      "source": "HDblog.it",
+      "sourceColor": "#0066CC"
+    },
+    {
+      "title": "Le giapponesi pronte a stupire al prossimo salone di Tokyo: concept dal passato e novità",
+      "link": "https://www.hdmotori.it/novita-jdm-salone-tokyo-2027/",
+      "excerpt": "Dal ritorno della Skyline alle Supra da oltre 1.300 CV, il salone giapponese promette concept spettacolari e anteprime attese dal 15 gennaio",
+      "image": "https://hd2.tudocdn.net/1393062?w=660",
+      "publishedAt": "2026-12-20T13:00:06+00:00",
+      "source": "HDblog.it",
+      "sourceColor": "#0066CC"
     },
     {
       "title": "Come funziona Alexa: dalla nostra voce all'AI",
@@ -50,15 +140,6 @@
       "sourceColor": "#0066CC"
     },
     {
-      "title": "Con il carrello in legno JANOD, i bambini imparano ad avvitare e martellare",
-      "link": "https://www.tomshw.it/offerte/con-il-carrello-in-legno-janod-i-bambini-imparano-ad-avvitare-e-martellare",
-      "excerpt": "Il carrello magnetico Brico'Kids JANOD è un banco da lavoro giocattolo in legno, pensato per avvitare, martellare e costruire imitando i piccoli lavori degli adulti. Su Amazon…",
-      "image": "https://cdn.tomshw.it/storage/media/2026/12/129944/B079TJ96MK.webp",
-      "publishedAt": "2026-12-20T12:30:00+00:00",
-      "source": "Tom's Hardware",
-      "sourceColor": "#9B2D2D"
-    },
-    {
       "title": "53 ore con una mano sulla Fiat 500 per portarsela a casa: il contest fa discutere",
       "link": "https://www.hdmotori.it/contest-fiat-500-mano/",
       "excerpt": "",
@@ -66,51 +147,6 @@
       "publishedAt": "2026-12-20T12:00:04+00:00",
       "source": "HDblog.it",
       "sourceColor": "#0066CC"
-    },
-    {
-      "title": "Letargo per proteggere gli astronauti: il progetto parte dagli animali",
-      "link": "https://www.tomshw.it/scienze/letargo-per-proteggere-gli-astronauti-il-progetto-parte-dagli-animali",
-      "excerpt": "La NASA ha selezionato il progetto STASH per una seconda fase di finanziamento. Il gruppo guidato da Ryan Sprenger di Fauna Bio vuole sviluppare un laboratorio per studiare gli…",
-      "image": "https://cdn.tomshw.it/storage/media/2026/12/130728/letargo-per-proteggere-gli-astronauti-il-progetto-parte-dagli-animali.png",
-      "publishedAt": "2026-12-20T12:00:00+00:00",
-      "source": "Tom's Hardware",
-      "sourceColor": "#9B2D2D"
-    },
-    {
-      "title": "Il tappetino SteelSeries fa scorrere il mouse nei giochi più veloci",
-      "link": "https://www.tomshw.it/offerte/il-tappetino-steelseries-fa-scorrere-il-mouse-nei-giochi-piu-veloci",
-      "excerpt": "Il tappetino per mouse SteelSeries QcK Performance Speed è pensato per il gioco su PC, con una superficie ultra-liscia dedicata ai movimenti rapidi del mouse. Su Amazon costa…",
-      "image": "https://cdn.tomshw.it/storage/media/2026/12/129943/B0HBX1WDDL.webp",
-      "publishedAt": "2026-12-20T12:00:00+00:00",
-      "source": "Tom's Hardware",
-      "sourceColor": "#9B2D2D"
-    },
-    {
-      "title": "SwitchBot Curtain 3 apre e chiude le tende dall’app, senza attrezzi",
-      "link": "https://www.tomshw.it/offerte/switchbot-curtain-3-apre-e-chiude-le-tende-dallapp-senza-attrezzi",
-      "excerpt": "SwitchBot Curtain 3 è un motore per tende che automatizza apertura e chiusura senza sostituire il bastone o ricorrere ad attrezzi. Su Amazon costa 69,99 € invece di 89,99 €, con…",
-      "image": "https://cdn.tomshw.it/storage/media/2026/12/129942/B0F5QLDY8B.webp",
-      "publishedAt": "2026-12-20T11:30:00+00:00",
-      "source": "Tom's Hardware",
-      "sourceColor": "#9B2D2D"
-    },
-    {
-      "title": "Nespresso Vertuo Pop al -46%: macchina e 60 capsule a soli 69,90€",
-      "link": "https://www.tomshw.it/altro/nespresso-vertuo-pop-al-46-macchina-e-60-capsule-a-soli-6990eur",
-      "excerpt": "Nespresso Vertuo Pop costa 69,90€ su Amazon, con 60 capsule incluse e il 46% di sconto sui 129€ di listino. Il kit De’Longhi permette di cominciare subito con ristretto, espresso…",
-      "image": "https://cdn.tomshw.it/storage/media/2026/12/130753/tomshw-offer-2490056.png",
-      "publishedAt": "2026-12-20T11:18:00+00:00",
-      "source": "Tom's Hardware",
-      "sourceColor": "#9B2D2D"
-    },
-    {
-      "title": "Cervello, l’invecchiamento cambia il modo in cui si producono proteine",
-      "link": "https://www.tomshw.it/scienze/una-mappa-mostra-dove-nascono-proteine-nel-cervello-dei-topi-anziani",
-      "excerpt": "Un gruppo guidato da Xiao Wang, del Broad Institute e del MIT, ha pubblicato su Nature uno studio che localizza la sintesi di proteine nelle cellule cerebrali di topi giovani e…",
-      "image": "https://cdn.tomshw.it/storage/media/2026/12/130727/una-mappa-mostra-dove-nascono-proteine-nel-cervello-dei-topi-anziani.png",
-      "publishedAt": "2026-12-20T11:00:00+00:00",
-      "source": "Tom's Hardware",
-      "sourceColor": "#9B2D2D"
     },
     {
       "title": "Microsoft ha corretto un bug che rendeva i vecchi PC vulnerabili ai virus",
@@ -165,33 +201,6 @@
       "publishedAt": "2026-12-20T09:05:00+00:00",
       "source": "DDay.it",
       "sourceColor": "#E63946"
-    },
-    {
-      "title": "Produttività su Windows: ecco Tools3000, la suite gratuita che consuma poca RAM",
-      "link": "https://www.hdblog.it/windows-os/guide/n680557/tools3000-app-produttivita-windows/",
-      "excerpt": "Salva appunti al riavvio, ricerca nel testo dei file e traduzione a schermo",
-      "image": "https://hd2.tudocdn.net/1392560?w=660",
-      "publishedAt": "2026-12-20T08:55:00+00:00",
-      "source": "HDblog.it",
-      "sourceColor": "#0066CC"
-    },
-    {
-      "title": "Lascia la macchina per un cambio gomme, la concessionaria la rivende",
-      "link": "https://www.hdmotori.it/concessionaria-rivende-auto-cambio-gomme/",
-      "excerpt": "Il musicista britannico TOMI denuncia sui social la scomparsa della sua auto, affidata a un concessionario per sostituire gli pneumatici",
-      "image": "https://hd2.tudocdn.net/1393058?w=660",
-      "publishedAt": "2026-12-20T08:30:33+00:00",
-      "source": "HDblog.it",
-      "sourceColor": "#0066CC"
-    },
-    {
-      "title": "TP-Link cambia nome negli USA: nasce Arqorem: cosa cambia",
-      "link": "https://www.hdblog.it/hardware/articoli/n680748/tp-link-arqorem-nome-usa-router-tapo/",
-      "excerpt": "La società americana cambia nome, ma TP-Link e Tapo restano.",
-      "image": "https://hd2.tudocdn.net/1305874?w=660",
-      "publishedAt": "2026-12-20T08:25:00+00:00",
-      "source": "HDblog.it",
-      "sourceColor": "#0066CC"
     },
     {
       "title": "Samsung Secrets: Music Studio arreda il salotto con audio immersivo e zero cavi in vista",
@@ -262,15 +271,6 @@
       "excerpt": "La traduzione dal vivo è in beta su iPhone e Android per gli abbonati Pro, Max e Ultra. Sul computer arriva invece \"Scrivi per me\", che scrive dentro le altre app ma con ‘una…",
       "image": "https://images.dday.it/ozKHcwQ04lvQQhNzX_OCGnbH4QEH0rDJPWO5yQ2YgUI/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/59944/880e87_small_edit_t1_1_copia.jpg",
       "publishedAt": "2026-12-18T15:29:00+00:00",
-      "source": "DDay.it",
-      "sourceColor": "#E63946"
-    },
-    {
-      "title": "DJI Mic Mini, due microfoni wireless e custodia di ricarica a soli 79 euro su Amazon",
-      "link": "https://images.dday.it/USzkpSkMW4jWZFYjZ9REklHGIQtaLm3Ue7S22XYhfeU/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/59943/6084e0_Screenshot_2026-12-18_alle_15.02.25.png",
-      "excerpt": "Appena 10 grammi per microfono, due livelli di cancellazione del rumore e fino a 48 ore di autonomia con la custodia. Il kit completo è al prezzo più basso degli ultimi 30…",
-      "image": "https://images.dday.it/USzkpSkMW4jWZFYjZ9REklHGIQtaLm3Ue7S22XYhfeU/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/59943/6084e0_Screenshot_2026-12-18_alle_15.02.25.png",
-      "publishedAt": "2026-12-18T14:03:00+00:00",
       "source": "DDay.it",
       "sourceColor": "#E63946"
     }
