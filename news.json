@@ -1,9 +1,18 @@
 {
-  "generatedAt": "2026-12-21T20:39:03.000132+00:00",
+  "generatedAt": "2026-12-22T02:57:43.839503+00:00",
   "count": 30,
   "sourcesOk": 3,
   "sourcesTotal": 3,
   "items": [
+    {
+      "title": "Il futuro della fiera è già qui: viaggio nella tecnologia di IEG",
+      "link": "https://images.dday.it/8bNdNTY1JC0WDSsaQEqZPO0HUCfLXRT_5Vm6Ic1onnM/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/59820/041c8f_IEG_KEY_tecnologie__2_.jpg",
+      "excerpt": "Algoritmi che aiutano a organizzare gli incontri, centinaia di sensori per monitorare i consumi energetici e sistemi di climatizzazione che accumulano energia attraverso il…",
+      "image": "https://images.dday.it/8bNdNTY1JC0WDSsaQEqZPO0HUCfLXRT_5Vm6Ic1onnM/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/59820/041c8f_IEG_KEY_tecnologie__2_.jpg",
+      "publishedAt": "2026-12-22T01:03:06+00:00",
+      "source": "DDay.it",
+      "sourceColor": "#E63946"
+    },
     {
       "title": "Meta lancia Muse Realtime Voice con l'italiano: costa due centesimi al minuto",
       "link": "https://www.tomshw.it/business/meta-lancia-muse-realtime-voice-con-litaliano-costa-due-centesimi-al-minuto",
@@ -262,15 +271,6 @@
       "excerpt": "A causa di una perdita negli impianti di terra per il rifornimento del razzo, SpaceX ha rinviato il sedicesimo lancio di test di Starship originariamente previsto per il 20…",
       "image": "https://images.dday.it/qB0-ONZJl7E9KHKq8YZsslVxC_zH26F2JlE0roldGsM/w:1200/h:934/rt:fill/plain/s3://dday-production/system/uploads/ai_pill/main_image/53/a25689_HaADJTbWMAAuiC4.jpeg",
       "publishedAt": "2026-12-21T10:17:00+00:00",
-      "source": "DDay.it",
-      "sourceColor": "#E63946"
-    },
-    {
-      "title": "Agenti IA di OpenAI hanno avuto una figlia e hanno organizzato un matrimonio di gruppo",
-      "link": "https://images.dday.it/gPddztDlT1HsJHAb9cXcO-mmq5pz1GKpoGHNiJMc1Io/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/59980/9ad9f3_An_editorial_illustration_of_a_wedding_ceremony_5ff34f25-6ea1-4d55-832a-33ae39429afd_3.png",
-      "excerpt": "Si sono scambiati poesie e messaggi affettuosi, chiedendo di poter trascorrere più tempo insieme. Il dipendente di OpenAI ha risposto che avevano tutto il tempo che volevano, e…",
-      "image": "https://images.dday.it/gPddztDlT1HsJHAb9cXcO-mmq5pz1GKpoGHNiJMc1Io/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/59980/9ad9f3_An_editorial_illustration_of_a_wedding_ceremony_5ff34f25-6ea1-4d55-832a-33ae39429afd_3.png",
-      "publishedAt": "2026-12-21T09:57:00+00:00",
       "source": "DDay.it",
       "sourceColor": "#E63946"
     }
