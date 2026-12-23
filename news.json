@@ -1,179 +1,242 @@
 {
-  "generatedAt": "2026-12-23T08:07:20.518665+00:00",
+  "generatedAt": "2026-12-23T16:57:43.772908+00:00",
   "count": 30,
   "sourcesOk": 3,
   "sourcesTotal": 3,
   "items": [
     {
-      "title": "Nature racconta un anno di scoperte con una canzone di Natale",
-      "link": "https://www.tomshw.it/scienze/il-2026-della-scienza-in-una-sola-canzone-di-nature",
-      "excerpt": "La redazione di Nature ha pubblicato Rest Ye Merry, Scientists, un video musicale che ripercorre le notizie scientifiche del 2026. Il brano è interpretato da nove cantanti e il…",
-      "image": "https://cdn.tomshw.it/storage/media/2026/12/131297/il-2026-della-scienza-in-una-sola-canzone-di-nature.png",
-      "publishedAt": "2026-12-23T08:00:00+00:00",
+      "title": "Bagno caldo con il termoventilatore BLACK+DECKER a soli 22,90€",
+      "link": "https://www.tomshw.it/altro/bagno-caldo-con-il-termoventilatore-blackdecker-a-soli-2290eur",
+      "excerpt": "Il termoventilatore BLACK+DECKER costa 22,90€ su Amazon, con uno sconto del 36% sui 35,99€ di listino. Il modello BXSH2000E permette di aggiungere calore in bagno o in una stanza…",
+      "image": "https://cdn.tomshw.it/storage/media/2026/12/131577/tomshw-offer-2498389.png",
+      "publishedAt": "2026-12-23T16:48:00+00:00",
       "source": "Tom's Hardware",
       "sourceColor": "#9B2D2D"
     },
     {
-      "title": "Il tuo LLM non c'è più o vuoi cambiarlo: come migrare automazioni e prompt in 5 passi, anche via API",
-      "link": "https://www.tomshw.it/aioperator/il-tuo-llm-non-ce-piu-o-vuoi-cambiarlo-come-migrare-automazioni-e-prompt-in-5-passi-anche-via-api",
-      "excerpt": "Chi usa Claude, ChatGPT, Gemini, Copilot o Cowork solo dall'app di solito non deve fare niente: quando un modello esce di scena, il fornitore mette al suo posto il successivo e il…",
-      "image": "https://cdn.tomshw.it/storage/media/2026/11/126385/01-ai22-cover.jpg",
-      "publishedAt": "2026-12-23T08:00:00+00:00",
+      "title": "Anbernic RG DS, la console in sconto a 110,53€",
+      "link": "https://www.tomshw.it/offerte/anbernic-rg-ds-la-console-in-sconto-a-11053eur",
+      "excerpt": "Anbernic RG DS è una console portatile pieghevole con Android 14, adatta a chi cerca un dispositivo da gioco con doppio touch screen. Su AliExpress costa 110,53€, contro un prezzo…",
+      "image": "https://cdn.tomshw.it/storage/media/2026/12/131570/ali-daily-cover-2498306.png",
+      "publishedAt": "2026-12-23T16:18:50+00:00",
       "source": "Tom's Hardware",
       "sourceColor": "#9B2D2D"
     },
     {
-      "title": "Chip NVIDIA nei droni iraniani contro gli USA: l'accusa",
-      "link": "https://www.tomshw.it/altro/nvidia-spunta-nei-droni-iraniani-contro-le-forze-usa-per-il-nyt",
-      "excerpt": "Chip NVIDIA sono stati trovati in droni iraniani impiegati contro le forze americane in Medio Oriente: lo riferiscono funzionari della difesa statunitense citati anonimamente in…",
-      "image": "https://cdn.tomshw.it/storage/media/2026/09/113822/il-pentagono-testa-laser-e-microonde-fermeranno-gli-sciami-di-droni.png",
-      "publishedAt": "2026-12-23T07:56:39+00:00",
+      "title": "Fori nel calcestruzzo con DEWALT XR 18V, il tassellatore a 233,79€",
+      "link": "https://www.tomshw.it/altro/fori-nel-calcestruzzo-con-dewalt-xr-18v-il-tassellatore-a-23379eur",
+      "excerpt": "Il tassellatore DEWALT XR 18V costa 233,79€ su Amazon, con uno sconto del 6% sui 248,8€ di listino e un risparmio di 15,01€. È un utensile da considerare per preparare i fori…",
+      "image": "https://cdn.tomshw.it/storage/media/2026/12/131569/tomshw-offer-2498310.png",
+      "publishedAt": "2026-12-23T16:18:00+00:00",
       "source": "Tom's Hardware",
       "sourceColor": "#9B2D2D"
     },
     {
-      "title": "Scoperto un verme che vive con due versioni del proprio genoma",
-      "link": "https://www.tomshw.it/scienze/un-verme-elimina-circa-il-61-del-suo-dna-quando-e-ancora-un-embrione",
-      "excerpt": "Un gruppo della University of Warwick, del Wellcome Sanger Institute e della Stanford University ha scoperto che il nematode Auanema rhodense elimina circa il 61% del proprio DNA…",
-      "image": "https://cdn.tomshw.it/storage/media/2026/12/131292/un-verme-elimina-circa-il-61-del-suo-dna-quando-e-ancora-un-embrione.png",
-      "publishedAt": "2026-12-23T07:55:00+00:00",
+      "title": "Con Dirty Wrap un utente locale qualsiasi diventa root su molti Linux",
+      "link": "https://www.tomshw.it/business/con-dirty-wrap-un-utente-locale-qualsiasi-diventa-root-su-molti-linux",
+      "excerpt": "Dirty Wrap permette a un utente senza privilegi di diventare root su un server Linux. Il difetto, catalogato come CVE-2026-145930, sta nel modulo kTLS, la parte del kernel che…",
+      "image": "https://cdn.tomshw.it/storage/media/2026/12/131398/03-dirty-wrap-linux.jpg",
+      "publishedAt": "2026-12-23T16:15:55+00:00",
       "source": "Tom's Hardware",
       "sourceColor": "#9B2D2D"
     },
     {
-      "title": "NVIDIA App, dopo uno screenshot riparte l'indicizzazione",
-      "link": "https://www.tomshw.it/hardware/nvidia-app-puo-reindicizzare-la-galleria-allavvio-dopo-uno-screenshot",
-      "excerpt": "Una segnalazione pubblicata di recente sui forum GeForce documenta un bug della NVIDIA App che può far ricostruire l’indice dell’intera galleria al successivo avvio dell’overlay…",
-      "image": "https://cdn.tomshw.it/storage/media/2026/12/131296/nvidia-app-puo-reindicizzare-la-galleria-all-avvio-dopo-uno-screenshot.png",
-      "publishedAt": "2026-12-23T07:54:58+00:00",
-      "source": "Tom's Hardware",
-      "sourceColor": "#9B2D2D"
-    },
-    {
-      "title": "Ora gli esperti AI girano su GPU Apple grazie a InferSSD",
-      "link": "https://www.tomshw.it/hardware/inferssd-ora-esegue-gli-esperti-ai-sulle-gpu-apple-dalla-cache-ram",
-      "excerpt": "WiCi ha aggiornato InferSSD, il motore di inferenza locale alla base di WiCi Infer, per eseguire gli esperti dei modelli di IA sulle GPU Apple durante la generazione delle…",
-      "image": "https://cdn.tomshw.it/storage/media/2024/08/30651/Mac-Mini-Cover.png",
-      "publishedAt": "2026-12-23T07:53:54+00:00",
-      "source": "Tom's Hardware",
-      "sourceColor": "#9B2D2D"
-    },
-    {
-      "title": "SteamOS 3.10 Preview fa girare giochi su RTX 4060 con driver inclusi",
-      "link": "https://www.tomshw.it/hardware/steamos-310-preview-fa-girare-giochi-su-rtx-4060-con-driver-inclusi",
-      "excerpt": "Una prova su PC ha mostrato che SteamOS 3.10 Preview, la versione di anteprima del sistema operativo di Valve, può eseguire giochi su una GeForce RTX 4060 con i driver già…",
-      "image": "https://cdn.tomshw.it/storage/media/2025/01/46472/steamos-cover.jpg",
-      "publishedAt": "2026-12-23T07:52:28+00:00",
-      "source": "Tom's Hardware",
-      "sourceColor": "#9B2D2D"
-    },
-    {
-      "title": "Migliori cuffie wireless per TV (2026)",
-      "link": "https://www.tomshw.it/offerte/cuffie-tv-wireless-migliori",
-      "excerpt": "Le migliori cuffie wireless per TV si scelgono in base all'uscita audio del televisore e alla sincronizzazione con le immagini. Scegliete un kit con trasmettitore per una TV senza…",
-      "image": "https://cdn.tomshw.it/storage/media/2023/12/8187/Migliori-cuffie-wireless-per-TV-copertina.jpg",
-      "publishedAt": "2026-12-23T07:51:12+00:00",
-      "source": "Tom's Hardware",
-      "sourceColor": "#9B2D2D"
-    },
-    {
-      "title": "Il nuovo driver Adreno risolve i cali di prestazioni LLM",
-      "link": "https://www.tomshw.it/hardware/il-driver-adreno-3201871-corregge-i-rallentamenti-degli-llm",
-      "excerpt": "Qualcomm ha pubblicato il driver Adreno 32.0.187.1 per correggere la regressione che aveva rallentato l’esecuzione locale dei modelli linguistici. Nelle prove su un Surface…",
-      "image": "https://cdn.tomshw.it/storage/media/2026/12/131291/il-driver-adreno-32-0-187-1-corregge-i-rallentamenti-degli-llm.png",
-      "publishedAt": "2026-12-23T07:51:11+00:00",
-      "source": "Tom's Hardware",
-      "sourceColor": "#9B2D2D"
-    },
-    {
-      "title": "Le auto elettriche valgono l'1,6% dell'usato italiano a ottobre",
-      "link": "https://www.tomshw.it/automotive/le-auto-elettriche-valgono-l-1-6-dell-usato-italiano-a-ottobre",
-      "excerpt": "Le auto elettriche rappresentano l’1,6% dei trasferimenti netti di vetture usate in Italia a ottobre 2026. Il dato ufficiale di UNRAE colloca le BEV su una quota superiore…",
-      "image": "https://cdn.tomshw.it/storage/media/2026/08/109498/le-auto-elettriche-conquistano-l-europa-vendite-su-del-51.png",
-      "publishedAt": "2026-12-23T07:50:23+00:00",
-      "source": "Tom's Hardware",
-      "sourceColor": "#9B2D2D"
-    },
-    {
-      "title": "Il nuovo Motorola Edge si avvicina: arriva la prima certificazione",
-      "link": "https://www.hdblog.it/smartphone/articoli/n681063/motorola-edge-2027-certificazione-fcc-specifiche/",
-      "excerpt": "Spunta la ricarica wireless inversa.",
-      "image": "https://hd2.tudocdn.net/1368691?w=660",
-      "publishedAt": "2026-12-23T07:05:00+00:00",
+      "title": "Prime Video: tutte le novità di gennaio 2027",
+      "link": "https://www.hdblog.it/spettacolo/articoli/n681067/prime-video-novita-gennaio-2027/",
+      "excerpt": "Baywatch, Criminal, Fallout Shelter e molto altro: tutte le novità di gennaio su Prime Video.",
+      "image": "https://hd2.tudocdn.net/1393663?w=660",
+      "publishedAt": "2026-12-23T15:55:00+00:00",
       "source": "HDblog.it",
       "sourceColor": "#0066CC"
     },
     {
-      "title": "Tanto criticato, eppure il motore Puretech avrà una lunga dinastia con l'Euro 7",
-      "link": "https://www.hdmotori.it/motore-puretech-futuro-notiva-euro-7/",
-      "excerpt": "Il motore EB2 Gen3 dovrebbe ricevere più cavalli con l’Euro 7 e una versione full hybrid da 180 CV, attesa secondo le prime indiscrezioni nel 2028",
-      "image": "https://hd2.tudocdn.net/1393560?w=660",
-      "publishedAt": "2026-12-23T07:00:52+00:00",
+      "title": "NextHS è stata hackerata, rubate anche le password (criptate)",
+      "link": "https://www.hdblog.it/hardware/articoli/n681141/nexths-hackerata-dati-rubati-cosa-successo/",
+      "excerpt": "L'intruso ha circolato nei sistemi della società dal 13 al 21 dicembre.",
+      "image": "https://hd2.tudocdn.net/1200951?w=660",
+      "publishedAt": "2026-12-23T15:35:00+00:00",
       "source": "HDblog.it",
       "sourceColor": "#0066CC"
     },
     {
-      "title": "iPhone Duo, paura di rompere lo schermo? Apple spiega come maneggiarlo",
-      "link": "https://www.hdblog.it/smartphone/articoli/n681051/iphone-duo-apple-come-pulire-schermo-guida-apple/",
-      "excerpt": "Niente proteggi-schermo oltre a quello di default.",
-      "image": "https://hd2.tudocdn.net/1386494?w=660",
-      "publishedAt": "2026-12-23T06:55:00+00:00",
+      "title": "EFF elimina i riepiloghi AI da Google e Bing con Just the Links",
+      "link": "https://www.tomshw.it/hardware/eff-elimina-i-riepiloghi-ai-da-google-e-bing-con-just-the",
+      "excerpt": "I riepiloghi AI di Google e Microsoft Bing si possono disattivare conservando le anteprime di immagini e le mappe nei risultati. È la funzione di Just the Links, l’estensione…",
+      "image": "https://cdn.tomshw.it/storage/media/2026/12/131567/Just-the-Links-di-EFF.png",
+      "publishedAt": "2026-12-23T15:30:58+00:00",
+      "source": "Tom's Hardware",
+      "sourceColor": "#9B2D2D"
+    },
+    {
+      "title": "Trent'anni fa nasceva la Citroen Saxo elettrica, e non era l'unica alla spina",
+      "link": "https://www.hdmotori.it/citroen-saxo-elettrica-storia-1996/",
+      "excerpt": "Trent’anni fa arrivava una piccola elettrica con batterie al nichel-cadmio, 27 CV e appena 80 km di autonomia, anticipando la mobilità a zero emissioni",
+      "image": "https://hd2.tudocdn.net/1393748?w=660",
+      "publishedAt": "2026-12-23T15:30:44+00:00",
       "source": "HDblog.it",
       "sourceColor": "#0066CC"
     },
     {
-      "title": "Oppo lancia A7 Ultra... da 30.000 metri: e funziona ancora",
-      "link": "https://www.hdblog.it/smartphone/articoli/n681064/oppo-a7-ultra-lancio-record-caduta-30000-metri/",
-      "excerpt": "Un lancio letterale. E da record.",
-      "image": "https://hd2.tudocdn.net/1393549?w=660",
-      "publishedAt": "2026-12-23T06:45:00+00:00",
+      "title": "Samsung punta a portare l’IA agentica personalizzata sulle TV nel 2027",
+      "link": "https://www.tomshw.it/hardware/samsung-punta-a-portare-lia-agentica-personalizzata-sulle-tv-nel-2027",
+      "excerpt": "In una lettera aperta diffusa in vista del CES, il CEO di Samsung, TM Roh, ha indicato il 2027 come l’anno in cui l’azienda punta a portare esperienze di IA agentica…",
+      "image": "https://cdn.tomshw.it/storage/media/2026/12/131564/samsung-punta-a-portare-l-ia-agentica-personalizzata-sulle-tv-nel-2027.png",
+      "publishedAt": "2026-12-23T15:30:00+00:00",
+      "source": "Tom's Hardware",
+      "sourceColor": "#9B2D2D"
+    },
+    {
+      "title": "Il mercato digitale italiano vale 87,3 miliardi, ma il PNRR si dimezza",
+      "link": "https://www.tomshw.it/business/il-mercato-digitale-italiano-vale-873-miliardi-ma-il-pnrr-si-dimezza",
+      "excerpt": "Il mercato digitale italiano chiuderà il 2026 a 87,3 miliardi di euro, con una crescita del 3,4%, e nel 2029 dovrebbe sfiorare i 97 miliardi. Lo trainano cloud, data center e…",
+      "image": "https://cdn.tomshw.it/storage/media/2026/12/131397/02-mercato-digitale-pnrr.jpg",
+      "publishedAt": "2026-12-23T15:28:58+00:00",
+      "source": "Tom's Hardware",
+      "sourceColor": "#9B2D2D"
+    },
+    {
+      "title": "Samsung, ecco tutti i Galaxy aggiornati alle patch di dicembre",
+      "link": "https://www.hdblog.it/smartphone/articoli/n681137/samsung-patch-sicurezza-dicembre-quali-galaxy/",
+      "excerpt": "E voi le avete ricevute?",
+      "image": "https://hd2.tudocdn.net/1393747?w=660",
+      "publishedAt": "2026-12-23T15:20:00+00:00",
       "source": "HDblog.it",
       "sourceColor": "#0066CC"
     },
     {
-      "title": "Anthropic prevede AI capaci di migliorarsi già nell’estate 2027",
-      "link": "https://www.hdblog.it/internet/articoli/n681057/anthropic-ai-auto-miglioramento-estate-2027/",
-      "excerpt": "Secondo il Financial Times, Anthropic prevede la possibilità che l’AI contribuisca in modo sempre più autonomo al proprio sviluppo entro il 2027.",
-      "image": "https://hd2.tudocdn.net/1391343?w=660",
-      "publishedAt": "2026-12-23T06:40:00+00:00",
+      "title": "BLACK+DECKER dustbuster a 36,90€, dai sedili al bagagliaio",
+      "link": "https://www.tomshw.it/altro/blackdecker-dustbuster-a-3690eur-dai-sedili-al-bagagliaio",
+      "excerpt": "A 36,90€ su Amazon, BLACK+DECKER dustbuster ADV1200-XJ è scontato del 18% rispetto ai 44,90€ di listino. Il cavo da 5 metri permette di raggiungere pedali e bagagliaio, prendendo…",
+      "image": "https://cdn.tomshw.it/storage/media/2026/12/131565/tomshw-offer-2498131.png",
+      "publishedAt": "2026-12-23T15:18:00+00:00",
+      "source": "Tom's Hardware",
+      "sourceColor": "#9B2D2D"
+    },
+    {
+      "title": "CES 2027: ASUSTOR svela i NAS aziendali fino a 16 vani",
+      "link": "https://www.tomshw.it/hardware/asustor-mostrera-al-ces-2027-nas-per-imprese-fino-a-16-vani",
+      "excerpt": "Otto vani SATA, quattro slot M.2 NVMe e due porte 10GbE: il LOCKERSTOR 8 Gen3 sarà uno dei NAS che ASUSTOR mostrerà al CES 2027. L'azienda ha confermato una presenza dedicata…",
+      "image": "https://cdn.tomshw.it/storage/media/2026/12/131563/news-flash-2498049.png",
+      "publishedAt": "2026-12-23T15:15:38+00:00",
+      "source": "Tom's Hardware",
+      "sourceColor": "#9B2D2D"
+    },
+    {
+      "title": "Marshall punta sulle sue origini per promuovere le nuove cuffie",
+      "link": "https://www.tomshw.it/smartphone/marshall-punta-sulle-sue-origini-per-promuovere-le-nuove-cuffie",
+      "excerpt": "Marshall vuole fare delle cuffie il motore della sua crescita nel 2027. Il direttore marketing Nicholas Street ha delineato la strategia per i prossimi lanci: dare più spazio alle…",
+      "image": "https://cdn.tomshw.it/storage/media/2026/12/131562/marshall-punta-sulle-sue-origini-per-promuovere-le-nuove-cuffie.png",
+      "publishedAt": "2026-12-23T15:10:00+00:00",
+      "source": "Tom's Hardware",
+      "sourceColor": "#9B2D2D"
+    },
+    {
+      "title": "One UI, Samsung prepara un nuovo restyling dell'app Wallet",
+      "link": "https://www.hdblog.it/smartphone/articoli/n681138/samsung-one-ui-wallet-restyling-liquid-glass/",
+      "excerpt": "Anche qui arriva un po' di \"liquid glass\"?",
+      "image": "https://hd2.tudocdn.net/1324507?w=660",
+      "publishedAt": "2026-12-23T15:05:00+00:00",
       "source": "HDblog.it",
       "sourceColor": "#0066CC"
     },
     {
-      "title": "Honor prepara la sua risposta al MagSafe di Apple, ma con un anello in più",
-      "link": "https://www.hdblog.it/smartphone/articoli/n681062/honor-ricarica-wireless-magnetica-qi2-magsafe/",
-      "excerpt": "Debutto già a febbraio?",
-      "image": "https://hd2.tudocdn.net/1391812?w=660",
-      "publishedAt": "2026-12-23T06:35:00+00:00",
+      "title": "Bugatti, per averla non basta più essere solo ricchi: i segreti del Programme Solitaire",
+      "link": "https://www.hdmotori.it/bugatti-segreti-programme-solitaire/",
+      "excerpt": "Nel programma solitario di Bugatti vengono premiati i clienti storici, coloro che hanno dimostrato di avere un attaccamento al marchio",
+      "image": "https://hd2.tudocdn.net/1393742?w=660",
+      "publishedAt": "2026-12-23T15:00:59+00:00",
       "source": "HDblog.it",
       "sourceColor": "#0066CC"
     },
     {
-      "title": "Bollo auto: per avere l'esenzione è necessario rimuovere la domiciliazione bancaria",
-      "link": "https://www.hdmotori.it/bollo-auto-esenzione-lombardia-domiciliazione-bancaria/",
-      "excerpt": "L’agevolazione riguarda le auto fino a 80 kW, ma la Regione non può ancora verificare tutti i requisiti: ecco come bloccare il pagamento automatico",
-      "image": "https://hd2.tudocdn.net/1393556?w=660",
-      "publishedAt": "2026-12-23T06:30:27+00:00",
+      "title": "Le condizioni di Gemini e i limiti orari di Xbox Cloud Gaming sono legittimi? L’Antitrust indaga",
+      "link": "https://images.dday.it/QfQobcADzYFCx_ECvEtqW3i-RurKrX5ocJZ8a7Qv990/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/60015/162baa_gemini_thumb.jpg",
+      "excerpt": "Sotto esame la chiarezza delle informazioni sui piani AI di Google e le modifiche unilaterali ai servizi. Per Microsoft, il procedimento riguarda l’introduzione di limiti orari…",
+      "image": "https://images.dday.it/QfQobcADzYFCx_ECvEtqW3i-RurKrX5ocJZ8a7Qv990/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/60015/162baa_gemini_thumb.jpg",
+      "publishedAt": "2026-12-23T14:51:00+00:00",
+      "source": "DDay.it",
+      "sourceColor": "#E63946"
+    },
+    {
+      "title": "Novità Samsung al CES: dal frigo Bespoke AI da 702 litri al forno con telecamera interna",
+      "link": "https://www.hdblog.it/samsung/articoli/n681131/samsung-frigorifero-bespoke-ai-novita-ces-2027/",
+      "excerpt": "Appuntamento a Las Vegas per tutte le novità Samsung per la casa.",
+      "image": "https://hd2.tudocdn.net/1393732?w=660",
+      "publishedAt": "2026-12-23T14:45:00+00:00",
       "source": "HDblog.it",
       "sourceColor": "#0066CC"
     },
     {
-      "title": "OpenAI presenta GPT-6.2 Cyber: trova e corregge falle senza codice sorgente",
-      "link": "https://www.hdblog.it/sicurezza/articoli/n681052/openai-gpt-6-2-cyber-sicurezza-informatica/",
-      "excerpt": "GPT-6.2 Cyber individua falle e verifica le correzioni anche senza accedere al codice sorgente.",
-      "image": "https://hd2.tudocdn.net/1391079?w=660",
-      "publishedAt": "2026-12-23T05:50:00+00:00",
+      "title": "Home Assistant OS, arriva l'installer ufficiale per Mac, Linux e Windows",
+      "link": "https://www.hdblog.it/windows/articoli/n681134/home-assistant-os-installer-ufficiale-download-app/",
+      "excerpt": "Procedura di installazione semplificata per PC, server, macchine virtuali e dev board.",
+      "image": "https://hd2.tudocdn.net/1393737?w=660",
+      "publishedAt": "2026-12-23T14:40:00+00:00",
       "source": "HDblog.it",
       "sourceColor": "#0066CC"
     },
     {
-      "title": "YouTube su Android Auto, cambia la lista delle auto compatibili",
-      "link": "https://www.hdblog.it/google/articoli/n681054/youtube-android-auto-compatibilita/",
-      "excerpt": "La lista di marchi compatibili con YouTube per Android Auto è stata aggiornata: entrano Nissan e Alpine, mentre altri spariscono.",
-      "image": "https://hd2.tudocdn.net/1391491?w=660",
-      "publishedAt": "2026-12-23T05:35:00+00:00",
+      "title": "Xiaomi 18 Pro provato: display sul retro compatto e cosa cambia dal Pro Max | VIDEO",
+      "link": "https://www.hdblog.it/smartphone/speciali/n680562/xiaomi-18-pro-prova-test-cosa-cambia-compatto/",
+      "excerpt": "Abbiamo provato la variante compatta della famiglia Xiaomi 18 Pro. Cosa cambia rispetto al Max e come si comporta in viaggio il comodo display posteriore?",
+      "image": "https://hd2.tudocdn.net/1392689?w=660",
+      "publishedAt": "2026-12-23T14:31:00+00:00",
       "source": "HDblog.it",
       "sourceColor": "#0066CC"
+    },
+    {
+      "title": "SSD che si autoriparano nello spazio usando il calore",
+      "link": "https://images.dday.it/OSj85cr5TlJHJUc3xy73EQBPOMO2s7_kb_vMZ1Ow88Q/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/60013/9f812c_1_A_bare_M.2_solid_state_drive_a_slim_rectangular_30e0e2e7-b60a-43fa-b8c1-c4abc0fa217b_1.png",
+      "excerpt": "Il progetto di Kioxia è finanziato da un fondo dell'agenzia spaziale giapponese e si basa sul firmware, così da portare in orbita i normali dischi in commercio... Leggi tutto",
+      "image": "https://images.dday.it/OSj85cr5TlJHJUc3xy73EQBPOMO2s7_kb_vMZ1Ow88Q/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/60013/9f812c_1_A_bare_M.2_solid_state_drive_a_slim_rectangular_30e0e2e7-b60a-43fa-b8c1-c4abc0fa217b_1.png",
+      "publishedAt": "2026-12-23T14:23:00+00:00",
+      "source": "DDay.it",
+      "sourceColor": "#E63946"
+    },
+    {
+      "title": "ChatGPT batte l'assicurazione: recuperati 2.855 dollari di danni",
+      "link": "https://www.hdmotori.it/rimborso-assicurazione-auto-chatgpt-incidente-michigan/",
+      "excerpt": "Un tamponamento, la polizza che fa muro e l'aiuto di ChatGPT: così una PR di Chicago ha recuperato 2.855 dollari dal carrozziere, nonostante una cifra inventata dall'IA",
+      "image": "https://hd2.tudocdn.net/1393730?w=660",
+      "publishedAt": "2026-12-23T14:00:41+00:00",
+      "source": "HDblog.it",
+      "sourceColor": "#0066CC"
+    },
+    {
+      "title": "Gli artifact di Claude ora possono usare webcam e microfono. Abbiamo creato \"Scoppiabolle\" e \"Sabbia sonora\"",
+      "link": "https://images.dday.it/9YBF039CSP0bNW2P3AbJlJsXXlnpUGlpzoR8KUDNamE/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/60012/fa5bdd__An_open_laptop_on_a_deep_violet_tabletop_its_sm_5158ef78-5845-4397-a963-22c075008bfb_0.png",
+      "excerpt": "Ne abbiamo fatti creare due, un visualizzatore musicale e un gioco. Serve il consenso di chi li apre e sulle app mobili la funzione non c'è... Leggi tutto",
+      "image": "https://images.dday.it/9YBF039CSP0bNW2P3AbJlJsXXlnpUGlpzoR8KUDNamE/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/60012/fa5bdd__An_open_laptop_on_a_deep_violet_tabletop_its_sm_5158ef78-5845-4397-a963-22c075008bfb_0.png",
+      "publishedAt": "2026-12-23T13:36:00+00:00",
+      "source": "DDay.it",
+      "sourceColor": "#E63946"
+    },
+    {
+      "title": "Anthropic sviluppa IA sempre più difficili da controllare. E per controllarle servono le sue stesse IA",
+      "link": "https://images.dday.it/0LUWDmGZGFM2jU6tA6jx96PNhOxMTKkGQopKW4fnlsM/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/60011/d6e7f0_2_A_lone_human_inspector_in_a_grey_coat_sits_at_a_c0d8f9a8-f46b-4e44-8a70-a95a4326d3aa_3.png",
+      "excerpt": "Per valutare la sicurezza delle IA di Anthropic, METR si è affidata alle stesse IA di Anthropic. Nel frattempo i nuovi modelli hanno imparato a ragionare senza lasciare tracce…",
+      "image": "https://images.dday.it/0LUWDmGZGFM2jU6tA6jx96PNhOxMTKkGQopKW4fnlsM/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/60011/d6e7f0_2_A_lone_human_inspector_in_a_grey_coat_sits_at_a_c0d8f9a8-f46b-4e44-8a70-a95a4326d3aa_3.png",
+      "publishedAt": "2026-12-23T13:00:00+00:00",
+      "source": "DDay.it",
+      "sourceColor": "#E63946"
+    },
+    {
+      "title": "Perché Figure AI ha messo 400 robot a caricare la lavastoviglie giorno e notte",
+      "link": "https://images.dday.it/Fv29rT98TjYM1yO1YMOiLQZjkU1rhGv6a7LQy3E38I0/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/main_image/60009/e279b6_figure-the-loop-dishwasher-station.jpeg",
+      "excerpt": "Nel laboratorio The Loop si confrontano diversi metodi di addestramento. L’idea è che anche in 400 case diverse gli umanoidi possano imparare gli uni dagli errori degli altri....…",
+      "image": "https://images.dday.it/Fv29rT98TjYM1yO1YMOiLQZjkU1rhGv6a7LQy3E38I0/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/main_image/60009/e279b6_figure-the-loop-dishwasher-station.jpeg",
+      "publishedAt": "2026-12-23T08:36:00+00:00",
+      "source": "DDay.it",
+      "sourceColor": "#E63946"
+    },
+    {
+      "title": "Rischi termici per la Jaguar I-Pace: batteria limitata al 90% in via definitiva",
+      "link": "https://images.dday.it/aUrN414wvJXg5j_pZGO71zPMyObaw3CHPf8-RmlGwxk/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/60010/d132c5_jaguar_thumb.jpg",
+      "excerpt": "La misura provvisoria di aprile è diventata un blocco permanente via software. Nel Regno Unito cresce la protesta dei proprietari... Leggi tutto",
+      "image": "https://images.dday.it/aUrN414wvJXg5j_pZGO71zPMyObaw3CHPf8-RmlGwxk/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/60010/d132c5_jaguar_thumb.jpg",
+      "publishedAt": "2026-12-23T08:30:00+00:00",
+      "source": "DDay.it",
+      "sourceColor": "#E63946"
     },
     {
       "title": "Il futuro della fiera è già qui: viaggio nella tecnologia di IEG",
@@ -183,15 +246,6 @@
       "publishedAt": "2026-12-23T01:03:06+00:00",
       "source": "DDay.it",
       "sourceColor": "#E63946"
-    },
-    {
-      "title": "Motorola lavora a un \"ciondolo AI\" con fotocamera e otturatore fisico",
-      "link": "https://www.hdblog.it/indossabili/articoli/n681042/motorola-moto-ai-pin-pendente-fotocamera-shutter/",
-      "excerpt": "Il device potrebbe essere presentato in occasione del CES 2027, ma ci sono ancora diversi dettagli da chiarire.",
-      "image": "https://hd2.tudocdn.net/1393532?w=660",
-      "publishedAt": "2026-12-22T18:05:00+00:00",
-      "source": "HDblog.it",
-      "sourceColor": "#0066CC"
     },
     {
       "title": "Nasce in Italia il vetro che produce energia e viene prodotto nell'ex fabbrica Malaguti. Ecco come funziona",
@@ -217,60 +271,6 @@
       "excerpt": "In Italia è legge il divieto di avere un account autonomo prima dei 15 anni. L’Italia anticipa l’Unione europea, ma ci sono alcune differenze e manca ancora una data per i…",
       "image": "https://images.dday.it/FHHMiYPgDW2qJJO1ux1BNjlNHvjnc7vhSb7UEp7Vaqg/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/main_image/60004/715cc7_bambini-cellulare-Depositphotos.jpg",
       "publishedAt": "2026-12-22T15:08:00+00:00",
-      "source": "DDay.it",
-      "sourceColor": "#E63946"
-    },
-    {
-      "title": "I dati personali sono un pagamento? Il fisco italiano chiede l’IVA anche a Spotify, TikTok e Google",
-      "link": "https://images.dday.it/lg_25qadNr7gwZbnjo6OVFioeQnh_0Eg-tnyah4cJhA/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/60005/0beac1_gdf_thumb.jpg",
-      "excerpt": "L’indagine si allarga dopo Meta, X e LinkedIn. La tesi è che l’accesso gratuito alle piattaforme comporti uno scambio economicamente rilevante: servizi in cambio di dati... Leggi…",
-      "image": "https://images.dday.it/lg_25qadNr7gwZbnjo6OVFioeQnh_0Eg-tnyah4cJhA/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/60005/0beac1_gdf_thumb.jpg",
-      "publishedAt": "2026-12-22T14:52:00+00:00",
-      "source": "DDay.it",
-      "sourceColor": "#E63946"
-    },
-    {
-      "title": "Il primo trailer del film di The Legend of Zelda",
-      "link": "https://www.dday.it/news/55/il-primo-trailer-del-film-di-the-legend-of-zelda",
-      "excerpt": "Nintendo ha pubblicato il primo trailer del lungometraggio in live action basato sulla serie di videogiochi The Legend of Zelda. Il film uscirà il 29 aprile. Link sarà…",
-      "image": "https://images.dday.it/0i_kuLFJ8CaVfrCuXTedWuKjwG_6q1rh_EFXYGmil7s/w:1200/h:934/rt:fill/plain/s3://dday-production/system/uploads/ai_pill/main_image/55/3e225e_zelda.jpg",
-      "publishedAt": "2026-12-22T14:29:00+00:00",
-      "source": "DDay.it",
-      "sourceColor": "#E63946"
-    },
-    {
-      "title": "Regali di Natale, su Amazon c'è ancora tempo per riceverli: ecco le offerte da non lasciarsi scappare",
-      "link": "https://images.dday.it/OfzXcoPNBvONXXnAvwGxM_j791GQcMh9AI69vt9EH3c/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/60001/27ca87_Regali-tecnologici-sotto-l_albero-di-Natale.jpg",
-      "excerpt": "Il Natale è ormai alle porte, ma per chi deve ancora completare gli acquisti c'è ancora qualche possibilità di mettere i regali sotto l'albero. Su Amazon ci sono offerte…",
-      "image": "https://images.dday.it/OfzXcoPNBvONXXnAvwGxM_j791GQcMh9AI69vt9EH3c/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/60001/27ca87_Regali-tecnologici-sotto-l_albero-di-Natale.jpg",
-      "publishedAt": "2026-12-22T14:03:00+00:00",
-      "source": "DDay.it",
-      "sourceColor": "#E63946"
-    },
-    {
-      "title": "SaveWatch Plus 2, lo smartwatch per bambini in prova: può davvero rimandare l'acquisto del primo smartphone?",
-      "link": "https://images.dday.it/x5nJ3jvRyVr_UNWllCT0HIJ0uG3sZqoehomYYHlU8Rg/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/59875/f9923a_ape.jpg",
-      "excerpt": "Chiamate, WhatsApp, GPS e controlli parentali: abbiamo provato SaveWatch Plus 2 per alcune settimane al polso di una ragazzina di 10 anni. L'obiettivo è restare in contatto con i…",
-      "image": "https://images.dday.it/x5nJ3jvRyVr_UNWllCT0HIJ0uG3sZqoehomYYHlU8Rg/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/59875/f9923a_ape.jpg",
-      "publishedAt": "2026-12-22T13:20:00+00:00",
-      "source": "DDay.it",
-      "sourceColor": "#E63946"
-    },
-    {
-      "title": "Wallbox, dal 1° gennaio 2027 arriva l’obbligo del CIR: cos'è e cosa cambia per chi ricarica a casa",
-      "link": "https://images.dday.it/GkXRKxyhqasoI1yVvrTsc1IhlA6N-XPfKlOFummMUzI/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/60000/ae4e06_wallbox_thumb.jpg",
-      "excerpt": "I nuovi punti di ricarica privati e quelli sostituiti dovranno rispettare i requisiti per la gestione intelligente della potenza. Il controllore potrà essere integrato nella…",
-      "image": "https://images.dday.it/GkXRKxyhqasoI1yVvrTsc1IhlA6N-XPfKlOFummMUzI/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/60000/ae4e06_wallbox_thumb.jpg",
-      "publishedAt": "2026-12-22T13:20:00+00:00",
-      "source": "DDay.it",
-      "sourceColor": "#E63946"
-    },
-    {
-      "title": "Atari, TheSpectrum e Intellivision: tre miti del gaming vintage ora in offerta",
-      "link": "https://images.dday.it/AIFv_-OkiGttwVGMBqQROuXJwipNx4KG0j7nm7MnSXA/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/59999/f1f456_510yNqbiytL._AC_SL1280_.jpeg",
-      "excerpt": "Atari, Spectrum e Intellivision riportano indietro nel tempo, tra giochi iconici e atmosfere anni '80. Tre console vintage da riscoprire, oggi disponibili su Amazon a prezzi…",
-      "image": "https://images.dday.it/AIFv_-OkiGttwVGMBqQROuXJwipNx4KG0j7nm7MnSXA/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/59999/f1f456_510yNqbiytL._AC_SL1280_.jpeg",
-      "publishedAt": "2026-12-22T10:55:00+00:00",
       "source": "DDay.it",
       "sourceColor": "#E63946"
     }
