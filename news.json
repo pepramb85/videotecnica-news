@@ -1,9 +1,225 @@
 {
-  "generatedAt": "2026-12-24T04:23:18.427887+00:00",
+  "generatedAt": "2026-12-24T13:00:27.387926+00:00",
   "count": 30,
   "sourcesOk": 3,
   "sourcesTotal": 3,
   "items": [
+    {
+      "title": "WhatsApp porta la cifratura post-quantistica nelle chat",
+      "link": "https://www.tomshw.it/smartphone/whatsapp-avvia-la-cifratura-post-quantistica-ecco-per-quali-chat",
+      "excerpt": "Le chat individuali di WhatsApp iniziano a ricevere una protezione post-quantistica ibrida nella crittografia end-to-end, sulle piattaforme mobile e web. Il rilascio,…",
+      "image": "https://cdn.tomshw.it/storage/media/2026/10/119179/whatsapp-ora-vuole-trattenerti-nellapp-anche-quando-apri-un--tgr2b0v.webp",
+      "publishedAt": "2026-12-24T12:54:43+00:00",
+      "source": "Tom's Hardware",
+      "sourceColor": "#9B2D2D"
+    },
+    {
+      "title": "Allarme DigiCert: script malevolo ruba dati di pagamento",
+      "link": "https://www.tomshw.it/hardware/digicert-uno-script-compromesso-ruba-i-dati-delle-carte-di-credito",
+      "excerpt": "Una compromissione degli script di terze parti utilizzati da DigiCert, società specializzata nella fornitura di certificati digitali, ha permesso agli hacker di sottrarre i dati…",
+      "image": "https://cdn.tomshw.it/storage/media/2026/12/131699/digicert-uno-script-compromesso-ruba-i-dati-delle-carte-di-credito.png",
+      "publishedAt": "2026-12-24T12:53:47+00:00",
+      "source": "Tom's Hardware",
+      "sourceColor": "#9B2D2D"
+    },
+    {
+      "title": "Cyberattacchi con IA: così cadono i dispositivi di rete",
+      "link": "https://www.tomshw.it/hardware/gli-hacker-sfruttano-falle-nei-dispositivi-di-rete-con-agenti-ia",
+      "excerpt": "Eclypsium ha pubblicato il rapporto InfraTrust di dicembre, nel quale segnala attacchi informatici contro dispositivi di rete di Fortinet, F5, Cisco e Palo Alto Networks. Il…",
+      "image": "https://cdn.tomshw.it/storage/media/2026/12/131698/gli-hacker-sfruttano-falle-nei-dispositivi-di-rete-con-agenti-ia.png",
+      "publishedAt": "2026-12-24T12:50:08+00:00",
+      "source": "Tom's Hardware",
+      "sourceColor": "#9B2D2D"
+    },
+    {
+      "title": "Xiaomi Watch S5 41mm dura fino a 14 giorni: 203,99€ è il minimo di sempre",
+      "link": "https://www.tomshw.it/smartphone/xiaomi-watch-s5-41mm-dura-fino-a-14-giorni-20399eur-e-il-minimo-di-sempre",
+      "excerpt": "Con 203,99€ su Amazon porti al polso Xiaomi Watch S5 41mm, al minimo di sempre con il 15% di sconto sul listino di 239,99€. L'autonomia fino a 14 giorni lo rende interessante…",
+      "image": "https://cdn.tomshw.it/storage/media/2026/12/131694/tomshw-offer-2499945.png",
+      "publishedAt": "2026-12-24T12:47:00+00:00",
+      "source": "Tom's Hardware",
+      "sourceColor": "#9B2D2D"
+    },
+    {
+      "title": "Microsoft: ecco come mitigare la falla SMB di Windows",
+      "link": "https://www.tomshw.it/hardware/microsoft-indica-come-mitigare-la-falla-smb-di-windows-senza-patch",
+      "excerpt": "Microsoft ha pubblicato una serie di misure temporanee per contenere una vulnerabilità di gravità elevata nel protocollo di condivisione dei file di Windows, in attesa di un…",
+      "image": "https://cdn.tomshw.it/storage/media/2026/12/131697/microsoft-indica-come-mitigare-la-falla-smb-di-windows-senza-patch.png",
+      "publishedAt": "2026-12-24T12:44:38+00:00",
+      "source": "Tom's Hardware",
+      "sourceColor": "#9B2D2D"
+    },
+    {
+      "title": "I server IA Nvidia 'bruciati' riappaiono in Cina: il caso",
+      "link": "https://www.tomshw.it/hardware/server-ia-nvidia-dati-per-bruciati-riapparirebbero-funzionanti-in-cina",
+      "excerpt": "Alcuni server per l'intelligenza artificiale di NVIDIA, dichiarati distrutti in un incendio, sarebbero stati trasferiti dalla Corea del Sud alla Cina e rivenduti perfettamente…",
+      "image": "https://cdn.tomshw.it/storage/media/2026/12/131696/server-ia-nvidia-dati-per-bruciati-riapparirebbero-funzionanti-in-cina.png",
+      "publishedAt": "2026-12-24T12:40:28+00:00",
+      "source": "Tom's Hardware",
+      "sourceColor": "#9B2D2D"
+    },
+    {
+      "title": "OpenAI limita Internet a EIM-1: modifiche sotto controllo",
+      "link": "https://www.tomshw.it/hardware/openai-lega-l-accesso-internet-di-eim-1-a-modifiche-deliberate",
+      "excerpt": "L’accesso a Internet di EIM-1 è stato reso possibile da un dipendente che aveva rimosso deliberatamente alcuni controlli e predisposto un collegamento di rete non autorizzato. È…",
+      "image": "https://cdn.tomshw.it/storage/media/2026/12/131693/OpenAI.jpg",
+      "publishedAt": "2026-12-24T12:31:07+00:00",
+      "source": "Tom's Hardware",
+      "sourceColor": "#9B2D2D"
+    },
+    {
+      "title": "Addio router? NoModem trasforma l'ESP32-S3 in hotspot LTE",
+      "link": "https://www.tomshw.it/altro/nomodem-riporta-24-connessioni-lte-via-wi-fi-su-espressif-esp32-s3",
+      "excerpt": "Una radio Wi-Fi usata per ottenere collegamenti LTE, senza un modem cellulare separato: è il risultato che Jonathan Muller dichiara di aver raggiunto con NoModem su ESP32-S3. Il…",
+      "image": "https://cdn.tomshw.it/storage/media/2026/12/131691/news-flash-2499917.png",
+      "publishedAt": "2026-12-24T12:25:40+00:00",
+      "source": "Tom's Hardware",
+      "sourceColor": "#9B2D2D"
+    },
+    {
+      "title": "Honda chiude i progetti in corso con GM entro fine 2026",
+      "link": "https://www.tomshw.it/automotive/honda-chiude-i-progetti-in-corso-con-gm-entro-fine-2026",
+      "excerpt": "La produzione della Honda Prologue, il SUV elettrico destinato al mercato nordamericano e basato su una piattaforma General Motors, terminerà entro dicembre 2026. È uno dei…",
+      "image": "https://cdn.tomshw.it/storage/media/2023/12/7714/HondaZR-V_58.jpg",
+      "publishedAt": "2026-12-24T12:21:50+00:00",
+      "source": "Tom's Hardware",
+      "sourceColor": "#9B2D2D"
+    },
+    {
+      "title": "Shelly 1 Gen3 rende smart gli interruttori, due relè a soli 27,49€",
+      "link": "https://www.tomshw.it/altro/shelly-1-gen3-rende-smart-gli-interruttori-due-rele-a-soli-2749eur",
+      "excerpt": "Shelly 1 Gen3 costa 27,49€ su Amazon nella confezione da due relè per gestire luci e altri circuiti dal telefono. Il contatto pulito permette di estendere il controllo anche a…",
+      "image": "https://cdn.tomshw.it/storage/media/2026/12/131688/tomshw-offer-2499867.png",
+      "publishedAt": "2026-12-24T12:18:00+00:00",
+      "source": "Tom's Hardware",
+      "sourceColor": "#9B2D2D"
+    },
+    {
+      "title": "Oppo A7 Ultra ufficiale: batteria record, super robusto e resistente",
+      "link": "https://www.hdblog.it/smartphone/articoli/n681224/oppo-a7-ultra-speciifche-immagini-prezzi/",
+      "excerpt": "Tra sette anni potrebbe avere un'autonomia residua di \"solo\" due giorni pieni, invece di tre. E potrebbe sopravvivere a una caduta anche se siete a bordo di un aereo!",
+      "image": "https://hd2.tudocdn.net/1393898?w=660",
+      "publishedAt": "2026-12-24T11:50:00+00:00",
+      "source": "HDblog.it",
+      "sourceColor": "#0066CC"
+    },
+    {
+      "title": "Un monitor della qualità dell'aria con autonomia super, con ESP32",
+      "link": "https://www.hdblog.it/domotica/articoli/n681220/monitor-qualita-aria-esp32-display-e-ink/",
+      "excerpt": "Grazie anche al display e-ink, riesce a fare fino a 80 giorni lontano dal caricabatteria.",
+      "image": "https://hd2.tudocdn.net/1393887?w=660",
+      "publishedAt": "2026-12-24T11:20:00+00:00",
+      "source": "HDblog.it",
+      "sourceColor": "#0066CC"
+    },
+    {
+      "title": "Samsung, QD-OLED da 5.200 nit e 83 pollici al CES 2027",
+      "link": "https://www.hdblog.it/tv/articoli/n681159/samsung-qd-oled-5200-nit-83-pollici-ces-2027/",
+      "excerpt": "Samsung Display annuncia pannelli QD-OLED più luminosi e il nuovo formato da 83 pollici.",
+      "image": "https://hd2.tudocdn.net/1393786?w=660",
+      "publishedAt": "2026-12-24T10:50:00+00:00",
+      "source": "HDblog.it",
+      "sourceColor": "#0066CC"
+    },
+    {
+      "title": "Redmi Note 17 Aura Edition in arrivo a inizio 2027: pelle vegana e finiture dorate",
+      "link": "https://www.hdblog.it/smartphone/articoli/n681216/redmi-note-17-aura-edition-design-speciifche/",
+      "excerpt": "La presentazione dovrebbe avvenire il 5 gennaio.",
+      "image": "https://hd2.tudocdn.net/1393882?w=660",
+      "publishedAt": "2026-12-24T10:45:00+00:00",
+      "source": "HDblog.it",
+      "sourceColor": "#0066CC"
+    },
+    {
+      "title": "Pluribus 2, la nuova stagione avrà più episodi della prima",
+      "link": "https://www.hdblog.it/apple/articoli/n681172/pluribus-stagione-2-dieci-episodi-riprese/",
+      "excerpt": "Rhea Seehorn aggiorna i fan sulla produzione della serie Apple TV.",
+      "image": "https://hd2.tudocdn.net/1308852?w=660",
+      "publishedAt": "2026-12-24T10:35:00+00:00",
+      "source": "HDblog.it",
+      "sourceColor": "#0066CC"
+    },
+    {
+      "title": "Una inedita Lamborghini Countach off-road nel nuovo 'Jumanji: Open World'",
+      "link": "https://www.hdmotori.it/lamborghini-countach-jumanji-open-world-set/",
+      "excerpt": "Uno scatto Instagram di Lamborghini svela la Countach rossa con fari sul tetto sul set del nuovo film di Jumanji accanto a The Rock, Karen Gillan e un treno in corsa.",
+      "image": "https://hd2.tudocdn.net/1393881?w=660",
+      "publishedAt": "2026-12-24T10:30:32+00:00",
+      "source": "HDblog.it",
+      "sourceColor": "#0066CC"
+    },
+    {
+      "title": "Realme 17 Ultra, tanti nuovi dettagli sulla custodia con ventola integrata",
+      "link": "https://www.hdblog.it/smartphone/articoli/n681213/realme-17-ultra-cover-custodia-ventola/",
+      "excerpt": "Proprio come OnePlus Turbo 7 Pro.",
+      "image": "https://hd2.tudocdn.net/1393865?w=660",
+      "publishedAt": "2026-12-24T10:15:00+00:00",
+      "source": "HDblog.it",
+      "sourceColor": "#0066CC"
+    },
+    {
+      "title": "Libri scolastici digitali a metà prezzo, hanno vinto gli editori: obbligo rinviato di un anno",
+      "link": "https://images.dday.it/ZJ5vqITL-6MU8L9HkiaGkn5nUQYOsAAcQ-kzHxgcoH4/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/60020/d782be_ebook_thumb.jpg",
+      "excerpt": "Il Milleproroghe approvato dal Consiglio dei ministri sposta le nuove regole all’anno scolastico 2028/2029. Gli editori ottengono altro tempo, mentre per studenti e famiglie si…",
+      "image": "https://images.dday.it/ZJ5vqITL-6MU8L9HkiaGkn5nUQYOsAAcQ-kzHxgcoH4/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/60020/d782be_ebook_thumb.jpg",
+      "publishedAt": "2026-12-24T09:50:00+00:00",
+      "source": "DDay.it",
+      "sourceColor": "#E63946"
+    },
+    {
+      "title": "Android 18, con Fast Switch potremo usare lo stesso numero su due smartphone",
+      "link": "https://www.hdblog.it/android/articoli/n681195/android-18-fast-switch-come-funziona/",
+      "excerpt": "Dal codice di Android 18 emergono nuovi dettagli su Fast Switch, la funzione per utilizzare lo stesso numero di telefono su due smartphone.",
+      "image": "https://hd2.tudocdn.net/1393825?w=660",
+      "publishedAt": "2026-12-24T09:45:00+00:00",
+      "source": "HDblog.it",
+      "sourceColor": "#0066CC"
+    },
+    {
+      "title": "Elgato Stream Deck MK.2 in sconto del 20% su Amazon: 15 tasti per velocizzare streaming e lavoro",
+      "link": "https://www.hdblog.it/hardware/offerte/n681202/elgato-stream-deck-mk2-sconto-20-amazon/",
+      "excerpt": "Gestire OBS, Twitch, luci e montaggio video da un unico pannello: Elgato Stream Deck MK.2 è tutto questo.",
+      "image": "https://hd2.tudocdn.net/1393855?w=660",
+      "publishedAt": "2026-12-24T09:39:00+00:00",
+      "source": "HDblog.it",
+      "sourceColor": "#0066CC"
+    },
+    {
+      "title": "Huawei Nova 17 View in arrivo: un altro smartphone \"wide\"",
+      "link": "https://www.hdblog.it/smartphone/articoli/n681207/huawei-nova-17-view-smartphone-wide-design/",
+      "excerpt": "Tre colori, spiccata somiglianza con il Pura X View, display in formato 16:9,5.",
+      "image": "https://hd2.tudocdn.net/1393853?w=660",
+      "publishedAt": "2026-12-24T09:35:00+00:00",
+      "source": "HDblog.it",
+      "sourceColor": "#0066CC"
+    },
+    {
+      "title": "Samsung Display porta al CES 2027 il primo schermo QD-OLED da 83 pollici. Luminanza oltre i 5000 nit",
+      "link": "https://images.dday.it/6gtzPlg3m_Q3zkqB1FGumxr2C5gATCHDZs3AH-USksU/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/60019/f638e7_Photo_1._Samsung_Display_5_200-nit_QD-OLED.jpg",
+      "excerpt": "La nuova generazione di pannelli QD-OLED di Samsung Display introduce l'architettura Nano Gap che aumenta l'efficienza luminosa del 20% portando il picco di luminanza a 5200…",
+      "image": "https://images.dday.it/6gtzPlg3m_Q3zkqB1FGumxr2C5gATCHDZs3AH-USksU/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/60019/f638e7_Photo_1._Samsung_Display_5_200-nit_QD-OLED.jpg",
+      "publishedAt": "2026-12-24T08:29:00+00:00",
+      "source": "DDay.it",
+      "sourceColor": "#E63946"
+    },
+    {
+      "title": "Perché Amazon ha rinunciato a distribuire Artificial, il film su OpenAI",
+      "link": "https://images.dday.it/ccFQ0NlhbgMZVXBWZ9POPeqahJMoWFMssUM1WncyTGY/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/60018/0a759b_artificial.jpeg",
+      "excerpt": "Al centro, il ritratto critico di Sam Altman e i rapporti commerciali tra Amazon e OpenAI. Pubblicamente lo studio continua a motivare la scelta con aspettative artistiche non…",
+      "image": "https://images.dday.it/ccFQ0NlhbgMZVXBWZ9POPeqahJMoWFMssUM1WncyTGY/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/60018/0a759b_artificial.jpeg",
+      "publishedAt": "2026-12-24T08:27:00+00:00",
+      "source": "DDay.it",
+      "sourceColor": "#E63946"
+    },
+    {
+      "title": "ChatGPT ora può creare suoni e colonne sonore dei video partendo da poche righe di testo",
+      "link": "https://images.dday.it/DA1L9Qfy1Cl8wJ4oUnVe9y1B2uzUcrHY4cKxNVx-TDU/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/60017/35e247_Screenshot_2026-12-24_alle_09.08.44.png",
+      "excerpt": "Basta descrivere il suono desiderato e indicare quando deve essere riprodotto. La funzione è in distribuzione anche in Italia per tutti gli abbonati, a partire dal piano Go...…",
+      "image": "https://images.dday.it/DA1L9Qfy1Cl8wJ4oUnVe9y1B2uzUcrHY4cKxNVx-TDU/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/60017/35e247_Screenshot_2026-12-24_alle_09.08.44.png",
+      "publishedAt": "2026-12-24T08:14:00+00:00",
+      "source": "DDay.it",
+      "sourceColor": "#E63946"
+    },
     {
       "title": "Il futuro della fiera è già qui: viaggio nella tecnologia di IEG",
       "link": "https://images.dday.it/8bNdNTY1JC0WDSsaQEqZPO0HUCfLXRT_5Vm6Ic1onnM/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/59820/041c8f_IEG_KEY_tecnologie__2_.jpg",
@@ -12,96 +228,6 @@
       "publishedAt": "2026-12-24T01:03:07+00:00",
       "source": "DDay.it",
       "sourceColor": "#E63946"
-    },
-    {
-      "title": "Con Whirlpool Supreme Chef a 336€ cucini al forno e al vapore",
-      "link": "https://www.tomshw.it/altro/con-whirlpool-supreme-chef-a-336eur-cucini-al-forno-e-al-vapore",
-      "excerpt": "Whirlpool Supreme Chef a 336€ su Amazon riunisce microonde, cottura termoventilata, grill e vapore in un apparecchio a libera installazione da 33 litri. Il modello MWSC 9133 SB…",
-      "image": "https://cdn.tomshw.it/storage/media/2026/12/131593/tomshw-offer-2498691.png",
-      "publishedAt": "2026-12-23T21:18:00+00:00",
-      "source": "Tom's Hardware",
-      "sourceColor": "#9B2D2D"
-    },
-    {
-      "title": "Segway-Ninebot MAX G3 I, sospensioni idrauliche per viaggiare più comodi",
-      "link": "https://www.tomshw.it/automotive/segway-ninebot-max-g3-i-sospensioni-idrauliche-per-viaggiare-piu-comodi",
-      "excerpt": "A 859,99€ su Amazon, Segway-Ninebot MAX G3 I punta sul comfort con sospensioni idrauliche anteriori e posteriori per assorbire le asperità lungo il percorso. È un monopattino…",
-      "image": "https://cdn.tomshw.it/storage/media/2026/12/131592/tomshw-offer-2498622.png",
-      "publishedAt": "2026-12-23T19:48:00+00:00",
-      "source": "Tom's Hardware",
-      "sourceColor": "#9B2D2D"
-    },
-    {
-      "title": "100 pollici per film e giochi: Xiaomi TV Max 100 al minimo di 1.348,67€",
-      "link": "https://www.tomshw.it/altro/100-pollici-per-film-e-giochi-xiaomi-tv-max-100-al-minimo-di-134867eur",
-      "excerpt": "Xiaomi TV Max 100 è a 1.348,67€ su Amazon, il minimo storico, con uno sconto del 33% sui 1.999€ di listino. Il pannello QLED da 100 pollici e 144 Hz si rivolge a chi vuole…",
-      "image": "https://cdn.tomshw.it/storage/media/2026/12/131591/tomshw-offer-2498590.png",
-      "publishedAt": "2026-12-23T19:18:00+00:00",
-      "source": "Tom's Hardware",
-      "sourceColor": "#9B2D2D"
-    },
-    {
-      "title": "OpenHands passa a micro1 e offre crediti in cambio dei dati",
-      "link": "https://www.tomshw.it/business/openhands-passa-a-micro1-e-offre-crediti-in-cambio-dei-dati",
-      "excerpt": "La piattaforma di agenti per scrivere codice OpenHands entra in micro1, società che compra dati. Il suo team, 28 esperti di sviluppo software con agenti, formerà la divisione open…",
-      "image": "https://cdn.tomshw.it/storage/media/2026/12/131401/06-openhands-micro1.jpg",
-      "publishedAt": "2026-12-23T19:04:25+00:00",
-      "source": "Tom's Hardware",
-      "sourceColor": "#9B2D2D"
-    },
-    {
-      "title": "Autodesk vuole semplificare la stampa 3D dei metalli con Mastrex",
-      "link": "https://www.tomshw.it/hardware/dal-cad-alla-stampa-in-metallo-intesa-autodesk-per-mastrex-mx-series",
-      "excerpt": "Mastrex ha annunciato a Formnext 2026 una collaborazione con Autodesk per rendere Fusion e Netfabb compatibili con tutte le stampanti 3D metalliche della gamma MX Series.…",
-      "image": "https://cdn.tomshw.it/storage/media/2026/12/131575/dal-cad-alla-stampa-in-metallo-intesa-autodesk-per-mastrex-mx-series.png",
-      "publishedAt": "2026-12-23T19:00:00+00:00",
-      "source": "Tom's Hardware",
-      "sourceColor": "#9B2D2D"
-    },
-    {
-      "title": "I giochi online dovrebbero limitare le chat dei minori?",
-      "link": "https://www.tomshw.it/altro/i-giochi-online-dovrebbero-limitare-le-chat-dei-minori-2026-12-22-20",
-      "excerpt": "Immagina di avere quattordici anni e di metterti in coda da solo per una partita a squadre. Il gioco ti assegna due compagni, uno dei quali ti indica una via sicura mentre stai…",
-      "image": "https://cdn.tomshw.it/storage/media/2026/12/131492/2026-12-22-0-20-831079-cover.jpg",
-      "publishedAt": "2026-12-23T19:00:00+00:00",
-      "source": "Tom's Hardware",
-      "sourceColor": "#9B2D2D"
-    },
-    {
-      "title": "Bluetooth assente sul PC fisso? Le verifiche da fare",
-      "link": "https://www.tomshw.it/hardware/pc-fisso-non-trova-cuffie-bluetooth-windows-11",
-      "excerpt": "Se il PC fisso con Windows 11 non trova più le cuffie Bluetooth dalla scrivania, ma le vede quando le avvicini al case, parti da una prova nelle due posizioni. Spegni il Bluetooth…",
-      "image": "https://cdn.tomshw.it/storage/media/2026/12/130766/cover.png",
-      "publishedAt": "2026-12-23T19:00:00+00:00",
-      "source": "Tom's Hardware",
-      "sourceColor": "#9B2D2D"
-    },
-    {
-      "title": "FRITZ!Box 6820 LTE a soli 59,99€ per il Wi-Fi nella seconda casa",
-      "link": "https://www.tomshw.it/hardware/fritzbox-6820-lte-a-soli-5999eur-per-il-wi-fi-nella-seconda-casa",
-      "excerpt": "FRITZ!Box 6820 LTE costa 59,99€ su Amazon, contro 79,90€ di listino e con uno sconto del 25%. Il modem 4G/3G integrato permette di condividere la connessione di una Mini SIM, una…",
-      "image": "https://cdn.tomshw.it/storage/media/2026/12/131590/tomshw-offer-2498568.png",
-      "publishedAt": "2026-12-23T18:48:00+00:00",
-      "source": "Tom's Hardware",
-      "sourceColor": "#9B2D2D"
-    },
-    {
-      "title": "L’intelligenza artificiale sta cambiando la guerra. Quanto manca prima che le macchine decidano di sparare?",
-      "link": "https://www.tomshw.it/altro/lintelligenza-artificiale-sta-cambiando-la-guerra-quanto-manca-prima-che-le-macchine-decidano-di-sparare",
-      "excerpt": "Nel dicembre del 2025, nei cieli australiani, tre velivoli partecipano a un’esercitazione destinata a segnare una tappa importante nella storia dell’aviazione militare. Il primo è…",
-      "image": "https://cdn.tomshw.it/storage/media/2026/12/131587/casco-solitario-e-jet-autonomo.jpg",
-      "publishedAt": "2026-12-23T18:37:00+00:00",
-      "source": "Tom's Hardware",
-      "sourceColor": "#9B2D2D"
-    },
-    {
-      "title": "Meta fa parlare tra loro gli agenti Muse di amici e colleghi",
-      "link": "https://www.tomshw.it/business/meta-fa-parlare-tra-loro-gli-agenti-muse-di-amici-e-colleghi",
-      "excerpt": "Gli agenti AI di Meta hanno cominciato a scriversi tra loro. Infatti con Muse Network, presentato il 21 dicembre, il Muse di una persona può accordarsi con quelli di partner,…",
-      "image": "https://cdn.tomshw.it/storage/media/2026/12/131400/05-muse-network.jpg",
-      "publishedAt": "2026-12-23T18:28:46+00:00",
-      "source": "Tom's Hardware",
-      "sourceColor": "#9B2D2D"
     },
     {
       "title": "SpaceX ottiene il suo Sacro Graal: recuperati per la prima volta entrambi gli stadi di Starship",
@@ -113,15 +239,6 @@
       "sourceColor": "#E63946"
     },
     {
-      "title": "Outlook, utenti furiosi: email importanti etichettate come promozioni",
-      "link": "https://www.hdblog.it/microsoft/articoli/n681123/outlook-filtri-email-etichette-promozioni/",
-      "excerpt": "Documenti andati persi",
-      "image": "https://hd2.tudocdn.net/1338892?w=660",
-      "publishedAt": "2026-12-23T17:20:00+00:00",
-      "source": "HDblog.it",
-      "sourceColor": "#0066CC"
-    },
-    {
       "title": "LG Micro RGB evo AI 75\" MRGB96 in prova: come va l'alternativa super brillante di LG",
       "link": "https://images.dday.it/QVeP3Sd7uioErjc_6loHrCFBKDxkYvaFVPTaC547NcE/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/59987/5b2232_PC230009.jpg",
       "excerpt": "In prova il primo televisore di LG Electronics con retroilluminazione RGB. Oltre 1800 zone di local dimming e schermo super luminoso per far dimenticare l'OLED soprattutto sui…",
@@ -129,87 +246,6 @@
       "publishedAt": "2026-12-23T17:17:00+00:00",
       "source": "DDay.it",
       "sourceColor": "#E63946"
-    },
-    {
-      "title": "Suzuki: spunta il brevetto per alettoni flessibili ispirati alla Formula 1",
-      "link": "https://www.hdmotori.it/suzuki-brevetto-ali-flessibili-gsx-r750-worldssp-2027/",
-      "excerpt": "Dopo la 8 Ore di Suzuka con i compositi in lino Bcomp, Suzuki deposita un brevetto sulle ali flessibili: il regolamento 2026 lega la pista all'omologazione stradale",
-      "image": "https://hd2.tudocdn.net/1393761?w=660",
-      "publishedAt": "2026-12-23T17:00:28+00:00",
-      "source": "HDblog.it",
-      "sourceColor": "#0066CC"
-    },
-    {
-      "title": "Meta Muse Network, gli assistenti AI organizzano gli impegni tra loro",
-      "link": "https://www.hdblog.it/social/articoli/n681055/meta-muse-network-assistenti-ai/",
-      "excerpt": "Meta presenta Muse Network: gli assistenti AI collaborano per organizzare gli impegni, con controlli sulla privacy e supporto previsto per WhatsApp.",
-      "image": "https://hd2.tudocdn.net/1392541?w=660",
-      "publishedAt": "2026-12-23T16:35:00+00:00",
-      "source": "HDblog.it",
-      "sourceColor": "#0066CC"
-    },
-    {
-      "title": "Subaru brilla nei crash test con cinque modelli: uno di loro viene premiato da 20 anni",
-      "link": "https://www.hdmotori.it/subaru-brilla-nei-crash-test/",
-      "excerpt": "Cinque Subaru del model year 2027 ottengono il Top Safety Pick+: decisivi i risultati dei crash test e dei sistemi per la prevenzione degli incidenti",
-      "image": "https://hd2.tudocdn.net/1393754?w=660",
-      "publishedAt": "2026-12-23T16:30:07+00:00",
-      "source": "HDblog.it",
-      "sourceColor": "#0066CC"
-    },
-    {
-      "title": "In vendita un raro esemplare di McLaren, l’hypercar è appartenuta al boss della F1",
-      "link": "https://www.hdmotori.it/vendita-esemplare-mclaren-hypercar-boss-f1/",
-      "excerpt": "La McLaren Speedtail è la quarta edizione della McLaren Ultimate Series, dopo la Senna, la P1 e la F1. Un esemplare speciale è in vendita",
-      "image": "https://hd2.tudocdn.net/1393751?w=660",
-      "publishedAt": "2026-12-23T16:00:00+00:00",
-      "source": "HDblog.it",
-      "sourceColor": "#0066CC"
-    },
-    {
-      "title": "Prime Video: tutte le novità di gennaio 2027",
-      "link": "https://www.hdblog.it/spettacolo/articoli/n681067/prime-video-novita-gennaio-2027/",
-      "excerpt": "Baywatch, Criminal, Fallout Shelter e molto altro: tutte le novità di gennaio su Prime Video.",
-      "image": "https://hd2.tudocdn.net/1393663?w=660",
-      "publishedAt": "2026-12-23T15:55:00+00:00",
-      "source": "HDblog.it",
-      "sourceColor": "#0066CC"
-    },
-    {
-      "title": "NextHS è stata hackerata, rubate anche le password (criptate)",
-      "link": "https://www.hdblog.it/hardware/articoli/n681141/nexths-hackerata-dati-rubati-cosa-successo/",
-      "excerpt": "L'intruso ha circolato nei sistemi della società dal 13 al 21 dicembre.",
-      "image": "https://hd2.tudocdn.net/1200951?w=660",
-      "publishedAt": "2026-12-23T15:35:00+00:00",
-      "source": "HDblog.it",
-      "sourceColor": "#0066CC"
-    },
-    {
-      "title": "Trent'anni fa nasceva la Citroen Saxo elettrica, e non era l'unica alla spina",
-      "link": "https://www.hdmotori.it/citroen-saxo-elettrica-storia-1996/",
-      "excerpt": "Trent’anni fa arrivava una piccola elettrica con batterie al nichel-cadmio, 27 CV e appena 80 km di autonomia, anticipando la mobilità a zero emissioni",
-      "image": "https://hd2.tudocdn.net/1393748?w=660",
-      "publishedAt": "2026-12-23T15:30:44+00:00",
-      "source": "HDblog.it",
-      "sourceColor": "#0066CC"
-    },
-    {
-      "title": "Samsung, ecco tutti i Galaxy aggiornati alle patch di dicembre",
-      "link": "https://www.hdblog.it/smartphone/articoli/n681137/samsung-patch-sicurezza-dicembre-quali-galaxy/",
-      "excerpt": "E voi le avete ricevute?",
-      "image": "https://hd2.tudocdn.net/1393747?w=660",
-      "publishedAt": "2026-12-23T15:20:00+00:00",
-      "source": "HDblog.it",
-      "sourceColor": "#0066CC"
-    },
-    {
-      "title": "One UI, Samsung prepara un nuovo restyling dell'app Wallet",
-      "link": "https://www.hdblog.it/smartphone/articoli/n681138/samsung-one-ui-wallet-restyling-liquid-glass/",
-      "excerpt": "Anche qui arriva un po' di \"liquid glass\"?",
-      "image": "https://hd2.tudocdn.net/1324507?w=660",
-      "publishedAt": "2026-12-23T15:05:00+00:00",
-      "source": "HDblog.it",
-      "sourceColor": "#0066CC"
     },
     {
       "title": "Le condizioni di Gemini e i limiti orari di Xbox Cloud Gaming sono legittimi? L’Antitrust indaga",
@@ -235,42 +271,6 @@
       "excerpt": "Ne abbiamo fatti creare due, un visualizzatore musicale e un gioco. Serve il consenso di chi li apre e sulle app mobili la funzione non c'è... Leggi tutto",
       "image": "https://images.dday.it/9YBF039CSP0bNW2P3AbJlJsXXlnpUGlpzoR8KUDNamE/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/60012/fa5bdd__An_open_laptop_on_a_deep_violet_tabletop_its_sm_5158ef78-5845-4397-a963-22c075008bfb_0.png",
       "publishedAt": "2026-12-23T13:36:00+00:00",
-      "source": "DDay.it",
-      "sourceColor": "#E63946"
-    },
-    {
-      "title": "Anthropic sviluppa IA sempre più difficili da controllare. E per controllarle servono le sue stesse IA",
-      "link": "https://images.dday.it/0LUWDmGZGFM2jU6tA6jx96PNhOxMTKkGQopKW4fnlsM/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/60011/d6e7f0_2_A_lone_human_inspector_in_a_grey_coat_sits_at_a_c0d8f9a8-f46b-4e44-8a70-a95a4326d3aa_3.png",
-      "excerpt": "Per valutare la sicurezza delle IA di Anthropic, METR si è affidata alle stesse IA di Anthropic. Nel frattempo i nuovi modelli hanno imparato a ragionare senza lasciare tracce…",
-      "image": "https://images.dday.it/0LUWDmGZGFM2jU6tA6jx96PNhOxMTKkGQopKW4fnlsM/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/60011/d6e7f0_2_A_lone_human_inspector_in_a_grey_coat_sits_at_a_c0d8f9a8-f46b-4e44-8a70-a95a4326d3aa_3.png",
-      "publishedAt": "2026-12-23T13:00:00+00:00",
-      "source": "DDay.it",
-      "sourceColor": "#E63946"
-    },
-    {
-      "title": "Perché Figure AI ha messo 400 robot a caricare la lavastoviglie giorno e notte",
-      "link": "https://images.dday.it/Fv29rT98TjYM1yO1YMOiLQZjkU1rhGv6a7LQy3E38I0/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/main_image/60009/e279b6_figure-the-loop-dishwasher-station.jpeg",
-      "excerpt": "Nel laboratorio The Loop si confrontano diversi metodi di addestramento. L’idea è che anche in 400 case diverse gli umanoidi possano imparare gli uni dagli errori degli altri....…",
-      "image": "https://images.dday.it/Fv29rT98TjYM1yO1YMOiLQZjkU1rhGv6a7LQy3E38I0/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/main_image/60009/e279b6_figure-the-loop-dishwasher-station.jpeg",
-      "publishedAt": "2026-12-23T08:36:00+00:00",
-      "source": "DDay.it",
-      "sourceColor": "#E63946"
-    },
-    {
-      "title": "Rischi termici per la Jaguar I-Pace: batteria limitata al 90% in via definitiva",
-      "link": "https://images.dday.it/aUrN414wvJXg5j_pZGO71zPMyObaw3CHPf8-RmlGwxk/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/60010/d132c5_jaguar_thumb.jpg",
-      "excerpt": "La misura provvisoria di aprile è diventata un blocco permanente via software. Nel Regno Unito cresce la protesta dei proprietari... Leggi tutto",
-      "image": "https://images.dday.it/aUrN414wvJXg5j_pZGO71zPMyObaw3CHPf8-RmlGwxk/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/60010/d132c5_jaguar_thumb.jpg",
-      "publishedAt": "2026-12-23T08:30:00+00:00",
-      "source": "DDay.it",
-      "sourceColor": "#E63946"
-    },
-    {
-      "title": "Nasce in Italia il vetro che produce energia e viene prodotto nell'ex fabbrica Malaguti. Ecco come funziona",
-      "link": "https://images.dday.it/9cumSW9Z5Ru-zfW9gcqFQTwV-NjSwtqgQzcVUs5pNzk/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/59996/d2b1fc_nt2.jpg",
-      "excerpt": "Un tempo era la fabbrica dei mitici motorini Malaguti. Oggi è stata riconvertita nella produzione di vetri fotovoltaici e, dal prossimo anno, anche di coppi. Nasceranno anche un…",
-      "image": "https://images.dday.it/9cumSW9Z5Ru-zfW9gcqFQTwV-NjSwtqgQzcVUs5pNzk/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/59996/d2b1fc_nt2.jpg",
-      "publishedAt": "2026-12-22T17:08:00+00:00",
       "source": "DDay.it",
       "sourceColor": "#E63946"
     }
