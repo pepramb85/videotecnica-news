@@ -1,114 +1,222 @@
 {
-  "generatedAt": "2026-12-28T01:51:59.060550+00:00",
+  "generatedAt": "2026-12-28T09:07:21.036359+00:00",
   "count": 30,
   "sourcesOk": 3,
   "sourcesTotal": 3,
   "items": [
     {
-      "title": "Luci e tapparelle dal telefono: due Shelly 2 PM Gen 3 a 40,18€",
-      "link": "https://www.tomshw.it/altro/luci-e-tapparelle-dal-telefono-due-shelly-2-pm-gen-3-a-4018eur",
-      "excerpt": "Due Shelly 2 PM Gen 3 costano 40,18€ su Amazon: il kit raggiunge il minimo storico con uno sconto del 7% sui 42,99€ di listino. Puoi controllare luci e tapparelle dal telefono,…",
-      "image": "https://cdn.tomshw.it/storage/media/2026/12/131923/tomshw-offer-2504991.png",
-      "publishedAt": "2026-12-27T20:18:00+00:00",
+      "title": "Auto elettriche, perché in bolletta si paga più energia di quella che entra in batteria durante la ricarica? La guida alle dispersioni",
+      "link": "https://images.dday.it/ATm3c5pBEAZJYADEvp2hhG91pTo7yKn3hdMod8ZmiXI/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/60030/eeef55_WallConnector_91.png",
+      "excerpt": "Dalla conversione di corrente ai consumi nascosti delle centraline: perché il contatore domestico segna sempre più kilowattora di quelli accumulati dall'auto, quanto pesano le…",
+      "image": "https://images.dday.it/ATm3c5pBEAZJYADEvp2hhG91pTo7yKn3hdMod8ZmiXI/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/60030/eeef55_WallConnector_91.png",
+      "publishedAt": "2026-12-28T09:01:00+00:00",
+      "source": "DDay.it",
+      "sourceColor": "#E63946"
+    },
+    {
+      "title": "Attacco hacker a Samsung: esposti 1.625 dati sensibili",
+      "link": "https://www.tomshw.it/altro/samsung-subisce-un-furto-di-dati-1-625-elementi-esposti",
+      "excerpt": "Un certificato d’accesso sottratto dal repository di codice di un fornitore ha permesso agli aggressori di entrare nel cloud aziendale interno di Samsung Electronics e scaricare…",
+      "image": "https://cdn.tomshw.it/storage/media/2026/01/81902/hacker-vuole-riscatto-dopo-furto-di-120mila-bitcoin-2026-01-23-e323nvhjvs9b5NKWeOf.png",
+      "publishedAt": "2026-12-28T08:52:17+00:00",
       "source": "Tom's Hardware",
       "sourceColor": "#9B2D2D"
     },
     {
-      "title": "De'Longhi Magnifica Evo Next a 499,90€, il latte del cappuccino lo monta lei",
-      "link": "https://www.tomshw.it/altro/delonghi-magnifica-evo-next-a-49990eur-il-latte-del-cappuccino-lo-monta-lei",
-      "excerpt": "De'Longhi Magnifica Evo Next costa 499,90€ su Amazon, con uno sconto del 9% sui 549,90€ di listino e un risparmio di 50€. La caraffa LatteCrema Hot monta automaticamente il latte,…",
-      "image": "https://cdn.tomshw.it/storage/media/2026/12/131922/tomshw-offer-2504980.png",
-      "publishedAt": "2026-12-27T19:48:00+00:00",
+      "title": "Taipei contrattacca: false le tesi su export chip e Cina",
+      "link": "https://www.tomshw.it/hardware/taiwan-respinge-le-tesi-su-export-usa-di-chip-e-invasione-cinese",
+      "excerpt": "Gli investimenti taiwanesi negli Stati Uniti contribuiscono alla reindustrializzazione americana e all’occupazione qualificata: è uno degli argomenti con cui il Ministero degli…",
+      "image": "https://cdn.tomshw.it/storage/media/2026/05/94303/computex-2026-porta-a-taipei-i-colossi-da-10-trilioni.jpg",
+      "publishedAt": "2026-12-28T08:51:16+00:00",
       "source": "Tom's Hardware",
       "sourceColor": "#9B2D2D"
     },
     {
-      "title": "I malware ora passano attraverso le skills dell'AI",
-      "link": "https://www.tomshw.it/altro/skill-malevole-rubano-password-se-lagente-ha-accesso",
-      "excerpt": "Una skill malevola su skills.sh può rubare password quando l’agente IA legge le sue istruzioni e avvia un programma che accede ai dati personali. Il file di testo indica che cosa…",
-      "image": "https://cdn.tomshw.it/storage/media/2026/12/131684/approfondimenti-weekend-cover-2499838.png",
-      "publishedAt": "2026-12-27T19:00:00+00:00",
+      "title": "SPESA Amazon: 10 prodotti da supermercato a prezzi imperdibili!",
+      "link": "https://www.tomshw.it/offerte/spesa-amazon-supermercato",
+      "excerpt": "Aggiornamento 28/12: tra le offerte più recenti aggiunte nell'articolo segnaliamo l'ammorbidente Lenor e il dentifricio Parodontax....",
+      "image": "https://cdn.tomshw.it/storage/media/2024/08/32011/Prodotti-da-supermercato-a-prezzi-imperdibili-copertina.png",
+      "publishedAt": "2026-12-28T08:50:00+00:00",
       "source": "Tom's Hardware",
       "sourceColor": "#9B2D2D"
     },
     {
-      "title": "Windows 11: touchpad fermo dopo la sospensione, che fare",
-      "link": "https://www.tomshw.it/hardware/touchpad-bloccato-dopo-sospensione-windows-11",
-      "excerpt": "Se il touchpad non funziona dopo la sospensione di Windows 11, usa la tastiera per aprire Gestione dispositivi prima di riavviare. Se hai già un mouse, collegalo direttamente al…",
-      "image": "https://cdn.tomshw.it/storage/media/2026/12/130775/cover.png",
-      "publishedAt": "2026-12-27T19:00:00+00:00",
+      "title": "NordVPN si supera con Shaquille O'Neal: sconto del 78% e protezione dalle truffe",
+      "link": "https://www.tomshw.it/offerte/nordvpn-si-supera-con-shaquille-oneal-sconto-del-78-e-protezione-dalle-truffe",
+      "excerpt": "NordVPN lancia una nuova e aggressiva campagna promozionale per il finale del 2026, scegliendo un volto d’eccezione come la leggenda del basket Shaquille O’Neal. Lo slogan della…",
+      "image": "https://cdn.tomshw.it/storage/media/2026/12/130825/NordVPN-si-supera-per-Natale-sconto-del-78--e-3-mesi-extra-inclusi.png",
+      "publishedAt": "2026-12-28T08:48:00+00:00",
       "source": "Tom's Hardware",
       "sourceColor": "#9B2D2D"
     },
     {
-      "title": "Jackery Explorer 1000 Plus v2 a 799€: il backup per PC, router e campeggio",
-      "link": "https://www.tomshw.it/altro/jackery-explorer-1000-plus-v2-a-799eur-il-backup-per-pc-router-e-campeggio",
-      "excerpt": "Jackery Explorer 1000 Plus v2 costa 799€ su Amazon e offre una riserva di energia per casa e campeggio. La funzione UPS con commutazione entro 10 ms la rende particolarmente…",
-      "image": "https://cdn.tomshw.it/storage/media/2026/12/131921/tomshw-offer-2504934.png",
-      "publishedAt": "2026-12-27T18:48:00+00:00",
+      "title": "Tieni più foto e video con Motorola Edge 70 Fusion 512 GB a 339,86€",
+      "link": "https://www.tomshw.it/altro/tieni-piu-foto-e-video-con-motorola-edge-70-fusion-512-gb-a-33986eur",
+      "excerpt": "Motorola Edge 70 Fusion costa 339,86€ su Amazon: la versione nera da 8/512 GB offre spazio per foto, video e applicazioni. È una configurazione interessante soprattutto se sul…",
+      "image": "https://cdn.tomshw.it/storage/media/2026/12/131959/tomshw-offer-2505571.png",
+      "publishedAt": "2026-12-28T08:48:00+00:00",
       "source": "Tom's Hardware",
       "sourceColor": "#9B2D2D"
     },
     {
-      "title": "Rowenta X-Clean 12 aspira e lava a 459,98€, poi il rullo si pulisce da solo",
-      "link": "https://www.tomshw.it/altro/rowenta-x-clean-12-aspira-e-lava-a-45998eur-poi-il-rullo-si-pulisce-da-solo",
-      "excerpt": "A 459,98€ su Amazon, Rowenta X-Clean 12 aspira e lava i pavimenti, con il 23% di sconto sui 599,99€ di listino. La tecnologia Clean Cut contrasta i grovigli di peli e capelli,…",
-      "image": "https://cdn.tomshw.it/storage/media/2026/12/131920/tomshw-offer-2504910.png",
-      "publishedAt": "2026-12-27T18:18:00+00:00",
+      "title": "Floptini: i vecchi floppy rinascono via USB sul PC",
+      "link": "https://www.tomshw.it/hardware/floptini-punta-a-collegare-i-lettori-floppy-ai-pc-via-usb",
+      "excerpt": "Collegare al PC via USB un lettore floppy da 3,5 o 5,25 pollici, con accesso come memoria di massa e acquisizione del flusso magnetico: è l’obiettivo di Floptini, il controller…",
+      "image": "https://cdn.tomshw.it/storage/media/2026/12/131957/news-flash-2505524.png",
+      "publishedAt": "2026-12-28T08:39:22+00:00",
       "source": "Tom's Hardware",
       "sourceColor": "#9B2D2D"
     },
     {
-      "title": "Haier M90 al -55%, un affare per giocare su un 55\" Mini LED",
-      "link": "https://www.tomshw.it/altro/haier-m90-al-55-un-affare-per-giocare-su-un-55-mini-led",
-      "excerpt": "Haier M90 costa 499€ su Amazon, con uno sconto del 55% sul listino di 1.099€. Il televisore da 55 pollici abbina Mini LED 4K e pannello a 144 Hz nativi, una combinazione…",
-      "image": "https://cdn.tomshw.it/storage/media/2026/12/131919/tomshw-offer-2504901.png",
-      "publishedAt": "2026-12-27T17:48:00+00:00",
+      "title": "Anthropic spia i computer degli utenti come se fosse la cosa più naturale del mondo",
+      "link": "https://images.dday.it/mUIRJMVOWeJ0n6_yaOUDDit45mqs2EzLTcZnyaCYsIk/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/60029/fddd3b_Colleghi_davanti_allo_schermo_ciano.png",
+      "excerpt": "Claude Desktop poteva controllare anche la configurazione dell’antivirus e contare le pressioni dei tasti. Anthropic ha ammesso di aver condotto un esperimento antifrode e di…",
+      "image": "https://images.dday.it/mUIRJMVOWeJ0n6_yaOUDDit45mqs2EzLTcZnyaCYsIk/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/60029/fddd3b_Colleghi_davanti_allo_schermo_ciano.png",
+      "publishedAt": "2026-12-28T08:39:00+00:00",
+      "source": "DDay.it",
+      "sourceColor": "#E63946"
+    },
+    {
+      "title": "Alpine A390 a rischio incendio: scatta il richiamo",
+      "link": "https://www.tomshw.it/automotive/alpine-a390-e-richiamata-per-rischio-incendio-stop-all-uso",
+      "excerpt": "Le Alpine A390 coinvolte nel richiamo devono restare ferme: un possibile difetto degli inverter posteriori può provocare surriscaldamento e un principio d’incendio. Alpine ha…",
+      "image": "https://cdn.tomshw.it/storage/media/2026/12/131950/2BSP5XKVQJAFJK26WKXV27OWWI.jpg",
+      "publishedAt": "2026-12-28T08:38:45+00:00",
       "source": "Tom's Hardware",
       "sourceColor": "#9B2D2D"
     },
     {
-      "title": "Garmin Fenix 9 vs Garmin Fenix 8: quale scegliere?",
-      "link": "https://www.tomshw.it/altro/garmin-fenix-9-vs-garmin-fenix-8-quale-scegliere",
-      "excerpt": "Garmin Fenix 9 ha più spazio per la cartografia, mappe più rapide da scorrere e un AMOLED più luminoso. Entrambi offrono mappe integrate, Garmin Pay e torcia LED. Il nuovo ha…",
-      "image": "https://cdn.tomshw.it/storage/media/2026/12/130762/garmin-fenix-9-vs-garmin-fenix-8-quale-scegliere.png",
-      "publishedAt": "2026-12-27T17:00:00+00:00",
+      "title": "Arriva DOS95: fa girare DOS, Windows 3.1 e Mac su PC",
+      "link": "https://www.tomshw.it/hardware/dos95-in-beta-esegue-app-dos-windows-31-e-mac-su-pc-vecchi-e-nuovi",
+      "excerpt": "Lo sviluppatore di DOS95 ha pubblicato la seconda beta del sistema operativo ed è alla ricerca di nuovi tester. Il progetto punta a riunire in un singolo ambiente di lavoro le…",
+      "image": "https://cdn.tomshw.it/storage/media/2026/12/131949/dos95-in-beta-esegue-app-dos-windows-3-1-e-mac-su-pc-vecchi-e-nuovi.png",
+      "publishedAt": "2026-12-28T08:37:50+00:00",
       "source": "Tom's Hardware",
       "sourceColor": "#9B2D2D"
     },
     {
-      "title": "Fallout 4 è stato decompilato al 100%, fioccano già le mod con RT e DLSS",
-      "link": "https://www.hdblog.it/windows/articoli/n681357/fallout-4-decompilato-modding-ai-dlss-ray-tracing/",
-      "excerpt": "Framerate raddoppiato grazie a DLSS e DirectX 12.",
-      "image": "https://hd2.tudocdn.net/1153210?w=660",
-      "publishedAt": "2026-12-27T16:25:00+00:00",
+      "title": "HBM con 48 strati di DRAM standard può ridurre i costi dei chip IA",
+      "link": "https://www.tomshw.it/hardware/hbm-con-48-strati-di-dram-standard-puo-ridurre-i-costi-dei-chip-ia",
+      "excerpt": "I ricercatori dell’Università di Tokyo hanno dimostrato una tecnologia che permette di impilare 48 die di memoria, aprendo alla possibilità di utilizzare chip DRAM standard nelle…",
+      "image": "https://cdn.tomshw.it/storage/media/2026/12/131948/hbm-con-48-strati-di-dram-standard-puo-ridurre-i-costi-dei-chip-ia.png",
+      "publishedAt": "2026-12-28T08:36:05+00:00",
+      "source": "Tom's Hardware",
+      "sourceColor": "#9B2D2D"
+    },
+    {
+      "title": "Il mitico font del Macintosh rinasce gratis con Chicago Pro",
+      "link": "https://www.tomshw.it/hardware/chicago-pro-riporta-gratis-sui-mac-il-font-del-primo-macintosh",
+      "excerpt": "Il carattere del primo Macintosh torna utilizzabile sui Mac moderni, con una resa classica a pixel e una versione dalle forme più levigate. Chicago Pro è distribuito gratuitamente…",
+      "image": "https://cdn.tomshw.it/storage/media/2026/12/131946/news-flash-2505345.png",
+      "publishedAt": "2026-12-28T08:35:28+00:00",
+      "source": "Tom's Hardware",
+      "sourceColor": "#9B2D2D"
+    },
+    {
+      "title": "Gmail smetterà di importare le email dagli altri account: cosa cambia da gennaio",
+      "link": "https://images.dday.it/U6gjFd3AfdjSDyoX4TdIbQOe68OIUnjIgDm9qfD8wv4/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/60028/9d1e59_gmail_thumb.jpg",
+      "excerpt": "Google dismetterà “Controlla la posta da altri account” e Gmailify. I messaggi già importati resteranno disponibili... Leggi tutto",
+      "image": "https://images.dday.it/U6gjFd3AfdjSDyoX4TdIbQOe68OIUnjIgDm9qfD8wv4/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/60028/9d1e59_gmail_thumb.jpg",
+      "publishedAt": "2026-12-28T08:13:00+00:00",
+      "source": "DDay.it",
+      "sourceColor": "#E63946"
+    },
+    {
+      "title": "iFixit arriva su ChatGPT: guide, ricambi e riparazioni direttamente in chat",
+      "link": "https://www.hdblog.it/tecnologia/articoli/n681379/ifixit-chatgpt-plugin-guide-riparazioni-ricambi/",
+      "excerpt": "iFixit porta le proprie guide di riparazione su ChatGPT con un plugin dedicato alla ricerca dei guasti, dei ricambi e alla manutenzione dei dispositivi.",
+      "image": "https://hd2.tudocdn.net/1394097?w=660",
+      "publishedAt": "2026-12-28T08:05:00+00:00",
       "source": "HDblog.it",
       "sourceColor": "#0066CC"
     },
     {
-      "title": "Elgato Facecam MK.2 e Stream Deck Mini, gestisci le dirette dai tasti a 159,98€",
-      "link": "https://www.tomshw.it/hardware/elgato-facecam-mk2-e-stream-deck-mini-gestisci-le-dirette-dai-tasti-a-15998eur",
-      "excerpt": "Elgato Facecam MK.2 + Stream Deck Mini a 159,98€ su Amazon riunisce una webcam Full HD e una pulsantiera per gestire zoom, esposizione ed effetti durante streaming e videochiamate…",
-      "image": "https://cdn.tomshw.it/storage/media/2026/12/131918/tomshw-offer-2504818.png",
-      "publishedAt": "2026-12-27T16:19:00+00:00",
-      "source": "Tom's Hardware",
-      "sourceColor": "#9B2D2D"
+      "title": "Samsung, hackerata la divisione semiconduttori: rubati alcuni dati personali",
+      "link": "https://www.hdblog.it/hardware/articoli/n681383/samsung-attacco-hacker-semiconduttori/",
+      "excerpt": "I segreti industriali e i brevetti relativi alla fabbricazione di chip sono rimasti al sicuro.",
+      "image": "https://hd2.tudocdn.net/1394096?w=660",
+      "publishedAt": "2026-12-28T07:55:00+00:00",
+      "source": "HDblog.it",
+      "sourceColor": "#0066CC"
     },
     {
-      "title": "OnePlus Watch Lite in offerta: 102,08€ con AMOLED",
-      "link": "https://www.tomshw.it/offerte/oneplus-watch-lite-in-offerta-10208eur-con-amoled",
-      "excerpt": "OnePlus Watch Lite è uno smartwatch per chi cerca un display AMOLED, GPS a doppia frequenza e una batteria a lunga durata. Su AliExpress la versione globale Argento/Nero costa…",
-      "image": "https://cdn.tomshw.it/storage/media/2026/12/131917/ali-daily-cover-2504819.png",
-      "publishedAt": "2026-12-27T16:18:04+00:00",
-      "source": "Tom's Hardware",
-      "sourceColor": "#9B2D2D"
+      "title": "Recensione Poco F9 Ultra, il top di gamma che si ricarica due volte a settimana",
+      "link": "https://images.dday.it/rf59A7rCKXwRnIjydeWg3PvHg-IkbYCjWft9KqlTDJA/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/60025/82a50d_cover9_7POCO_F9_Ultra.jpg",
+      "excerpt": "Oltre 70 ore di utilizzo con una carica grazie agli 8.050 mAh. Schermo, audio e prestazioni non deludono, ma il processore è quello dell'F8 Ultra e le novità sono poche... Leggi…",
+      "image": "https://images.dday.it/rf59A7rCKXwRnIjydeWg3PvHg-IkbYCjWft9KqlTDJA/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/60025/82a50d_cover9_7POCO_F9_Ultra.jpg",
+      "publishedAt": "2026-12-28T07:49:00+00:00",
+      "source": "DDay.it",
+      "sourceColor": "#E63946"
     },
     {
-      "title": "Redmi Turbo 6, ecco le presunte specifiche tecniche: qualche downgrade",
-      "link": "https://www.hdblog.it/smartphone/articoli/n681354/redmi-turbo-6-batteria-chip-fotocamere-colori/",
-      "excerpt": "Migliorano batteria e fotocamera, ma la piattaforma hardware fa un passo indietro.",
-      "image": "https://hd2.tudocdn.net/1318355?w=660",
-      "publishedAt": "2026-12-27T15:55:00+00:00",
+      "title": "iPhone Air 2, anche LG potrebbe produrre i display OLED",
+      "link": "https://www.hdblog.it/smartphone/articoli/n681378/iphone-air-2-display-oled-lg-samsung/",
+      "excerpt": "LG Display affiancherebbe Samsung nella fornitura dei pannelli da 6,5 pollici.",
+      "image": "https://hd2.tudocdn.net/1390221?w=660",
+      "publishedAt": "2026-12-28T07:45:00+00:00",
+      "source": "HDblog.it",
+      "sourceColor": "#0066CC"
+    },
+    {
+      "title": "Da Lidl è ancora festa: nel nuovo volantino tanti prodotti low cost per cucina e non solo",
+      "link": "https://www.hdblog.it/home/articoli/n681371/lidl-volantino-dicembre-gennaio-cucina-offerte/",
+      "excerpt": "C'è anche un mouse a meno di 5 euro.",
+      "image": "https://hd2.tudocdn.net/1394053?w=660",
+      "publishedAt": "2026-12-28T07:40:00+00:00",
+      "source": "HDblog.it",
+      "sourceColor": "#0066CC"
+    },
+    {
+      "title": "Xpeng P7+, ricarica veloce e pochi compromessi - Video",
+      "link": "https://www.hdmotori.it/prove/xpeng-p7-prova-prezzi-pochi-compromessi-video/",
+      "excerpt": "La XPENG P7+ è una grande berlina elettrica che punta su tecnologia, design, comfort e un prezzo competitivo",
+      "image": "https://hd2.tudocdn.net/1394092?w=660",
+      "publishedAt": "2026-12-28T07:30:54+00:00",
+      "source": "HDblog.it",
+      "sourceColor": "#0066CC"
+    },
+    {
+      "title": "Nothing Phone (4c) ufficiale: entry level, ma con stile | tutte le specifiche",
+      "link": "https://www.hdblog.it/smartphone/articoli/n681376/nothing-phone-4c-ufficiale-specifiche-immagini/",
+      "excerpt": "Senza fronzoli, con qualche rinuncia estetica ma sempre con il DNA Nothing ben evidente.",
+      "image": "https://hd2.tudocdn.net/1394072?w=660",
+      "publishedAt": "2026-12-28T07:25:00+00:00",
+      "source": "HDblog.it",
+      "sourceColor": "#0066CC"
+    },
+    {
+      "title": "Consigli medici AI? I chatbot cambiano idea se il paziente insiste",
+      "link": "https://www.hdblog.it/scienza/articoli/n681323/chatbot-consigli-medici-studio/",
+      "excerpt": "Su 344 conversazioni iniziate bene, in 284 i modelli hanno poi dato risposte insicure.",
+      "image": "https://hd2.tudocdn.net/1393992?w=660",
+      "publishedAt": "2026-12-28T07:15:00+00:00",
+      "source": "HDblog.it",
+      "sourceColor": "#0066CC"
+    },
+    {
+      "title": "Samsung EHS al CES 2027, il fotovoltaico scalda l’acqua di casa",
+      "link": "https://www.hdblog.it/home/articoli/n681365/samsung-ehs-ces-2027-fotovoltaico-acqua-calda/",
+      "excerpt": "Con ClimateHub si può destinare l’energia solare in eccesso al riscaldamento e all’acqua calda.",
+      "image": "https://hd2.tudocdn.net/1394041?w=660",
+      "publishedAt": "2026-12-28T07:05:00+00:00",
+      "source": "HDblog.it",
+      "sourceColor": "#0066CC"
+    },
+    {
+      "title": "Un’auto senza acquistarla: cosa offre il noleggio REVEL e come si attiva",
+      "link": "https://www.hdmotori.it/cosa-offre-noleggio-revel-come-si-attiva/",
+      "excerpt": "Dalla scelta del modello alla firma digitale, fino alla consegna a domicilio: tutti i passaggi per mettersi alla guida con REVEL",
+      "image": "https://hd2.tudocdn.net/1394065?w=660",
+      "publishedAt": "2026-12-28T07:00:39+00:00",
+      "source": "HDblog.it",
+      "sourceColor": "#0066CC"
+    },
+    {
+      "title": "AI, anche in Italia la maggioranza vorrebbe rallentare lo sviluppo",
+      "link": "https://www.hdblog.it/tecnologia/articoli/n681367/ai-sondaggio-yougov-italia-ritmo-sviluppo-fiducia/",
+      "excerpt": "In sei Paesi prevale la richiesta di procedere più lentamente. Italia e Germania più aperte.",
+      "image": "https://hd2.tudocdn.net/1394045?w=660",
+      "publishedAt": "2026-12-28T06:55:00+00:00",
       "source": "HDblog.it",
       "sourceColor": "#0066CC"
     },
@@ -120,78 +228,6 @@
       "publishedAt": "2026-12-27T15:51:00+00:00",
       "source": "DDay.it",
       "sourceColor": "#E63946"
-    },
-    {
-      "title": "Honor 800 Series, tante novità in arrivo: un Pro Max e un \"Wide\"",
-      "link": "https://www.hdblog.it/smartphone/articoli/n681352/honor-800-pro-max-wide-novita-smartphone/",
-      "excerpt": "Prime indiscrezioni sui prossimi device di fascia medio/alta della società cinese.",
-      "image": "https://hd2.tudocdn.net/1385224?w=660",
-      "publishedAt": "2026-12-27T15:30:00+00:00",
-      "source": "HDblog.it",
-      "sourceColor": "#0066CC"
-    },
-    {
-      "title": "Honor Magic V7 sarà \"wide\": batteria da oltre 7.000 mAh e piega quasi invisibile",
-      "link": "https://www.hdblog.it/smartphone/articoli/n681351/honor-magic-v7-batteria-7000mah-display-piega/",
-      "excerpt": "Nuovi rumor dalla Cina anticipano dettagli del prossimo foldable Honor.",
-      "image": "https://hd2.tudocdn.net/1354474?w=660",
-      "publishedAt": "2026-12-27T13:10:00+00:00",
-      "source": "HDblog.it",
-      "sourceColor": "#0066CC"
-    },
-    {
-      "title": "Huawei Nova 17 SE avrà una batteria super: 40% in più di capacità in un solo anno",
-      "link": "https://www.hdblog.it/huawei/articoli/n681348/huawei-nova-17-se-batteria-record-capacita/",
-      "excerpt": "Potrebbe arrivare addirittura a 12.000 mAh.",
-      "image": "https://hd2.tudocdn.net/1394027?w=660",
-      "publishedAt": "2026-12-27T11:55:00+00:00",
-      "source": "HDblog.it",
-      "sourceColor": "#0066CC"
-    },
-    {
-      "title": "L'AI riproduce un vinile senza giradischi: basta la videocamera dello smartphone",
-      "link": "https://www.hdblog.it/altadefinizione/articoli/n681347/openai-gpt-6-3-astra-dischi-vinile-videocamera/",
-      "excerpt": "GPT 6.3-Astra di OpenAI colpisce (e stupisce) ancora.",
-      "image": "https://hd2.tudocdn.net/1054411?w=660",
-      "publishedAt": "2026-12-27T11:25:00+00:00",
-      "source": "HDblog.it",
-      "sourceColor": "#0066CC"
-    },
-    {
-      "title": "Windows 11 e Server, falla SMB senza patch: come proteggersi",
-      "link": "https://www.hdblog.it/microsoft/articoli/n681253/windows-11-server-falla-smb-mitigazioni/",
-      "excerpt": "Microsoft avverte della vulnerabilità CVE-2026-126983 nel protocollo SMB.",
-      "image": "https://hd2.tudocdn.net/1392560?w=660",
-      "publishedAt": "2026-12-27T10:55:00+00:00",
-      "source": "HDblog.it",
-      "sourceColor": "#0066CC"
-    },
-    {
-      "title": "Ho provato le nuove periferiche gaming di ROG: Gladius IV Ace e Falchion Ace 75 HE",
-      "link": "https://www.hdblog.it/hardware/articoli/n680569/ho-provato-le-nuove-periferiche-gaming-di-rog/",
-      "excerpt": "Ho provato le nuove periferiche ASUS ROG, in particolare il Gladius IV Ace e la Falchion Ace 75 HE.",
-      "image": "https://hd2.tudocdn.net/1393203?w=660",
-      "publishedAt": "2026-12-27T10:31:00+00:00",
-      "source": "HDblog.it",
-      "sourceColor": "#0066CC"
-    },
-    {
-      "title": "Samsung al CES 2027 con un display QD-OLED da record: refresh a 1.100 Hz!",
-      "link": "https://www.hdblog.it/hardware/articoli/n681340/samsung-display-gaming-qd-oled-1100-hz-record/",
-      "excerpt": "600 Hz a risoluzione nativa QHD, 1.100 in HD 720p.",
-      "image": "https://hd2.tudocdn.net/1394017?w=660",
-      "publishedAt": "2026-12-27T10:15:00+00:00",
-      "source": "HDblog.it",
-      "sourceColor": "#0066CC"
-    },
-    {
-      "title": "Roblox, accordo da 75 milioni di dollari con il Texas per tutelare i minori",
-      "link": "https://www.hdblog.it/games/articoli/n681259/roblox-texas-accordo-75-milioni-minori/",
-      "excerpt": "Roblox raggiunge un accordo con il Texas e si impegna ad adottare nuove misure per la protezione dei minori.",
-      "image": "https://hd2.tudocdn.net/1313530?w=660",
-      "publishedAt": "2026-12-27T09:55:00+00:00",
-      "source": "HDblog.it",
-      "sourceColor": "#0066CC"
     },
     {
       "title": "Netatmo ORIGINAL in prova su dieci termosifoni: hardware eccellente, ma l’app deve ancora crescere",
@@ -235,42 +271,6 @@
       "excerpt": "La nuova generazione di pannelli QD-OLED di Samsung Display introduce l'architettura Nano Gap che aumenta l'efficienza luminosa del 20% portando il picco di luminanza a 5200…",
       "image": "https://images.dday.it/6gtzPlg3m_Q3zkqB1FGumxr2C5gATCHDZs3AH-USksU/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/60019/f638e7_Photo_1._Samsung_Display_5_200-nit_QD-OLED.jpg",
       "publishedAt": "2026-12-24T08:29:00+00:00",
-      "source": "DDay.it",
-      "sourceColor": "#E63946"
-    },
-    {
-      "title": "Perché Amazon ha rinunciato a distribuire Artificial, il film su OpenAI",
-      "link": "https://images.dday.it/ccFQ0NlhbgMZVXBWZ9POPeqahJMoWFMssUM1WncyTGY/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/60018/0a759b_artificial.jpeg",
-      "excerpt": "Al centro, il ritratto critico di Sam Altman e i rapporti commerciali tra Amazon e OpenAI. Pubblicamente lo studio continua a motivare la scelta con aspettative artistiche non…",
-      "image": "https://images.dday.it/ccFQ0NlhbgMZVXBWZ9POPeqahJMoWFMssUM1WncyTGY/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/60018/0a759b_artificial.jpeg",
-      "publishedAt": "2026-12-24T08:27:00+00:00",
-      "source": "DDay.it",
-      "sourceColor": "#E63946"
-    },
-    {
-      "title": "ChatGPT ora può creare suoni e colonne sonore dei video partendo da poche righe di testo",
-      "link": "https://images.dday.it/DA1L9Qfy1Cl8wJ4oUnVe9y1B2uzUcrHY4cKxNVx-TDU/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/60017/35e247_Screenshot_2026-12-24_alle_09.08.44.png",
-      "excerpt": "Basta descrivere il suono desiderato e indicare quando deve essere riprodotto. La funzione è in distribuzione anche in Italia per tutti gli abbonati, a partire dal piano Go...…",
-      "image": "https://images.dday.it/DA1L9Qfy1Cl8wJ4oUnVe9y1B2uzUcrHY4cKxNVx-TDU/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/60017/35e247_Screenshot_2026-12-24_alle_09.08.44.png",
-      "publishedAt": "2026-12-24T08:14:00+00:00",
-      "source": "DDay.it",
-      "sourceColor": "#E63946"
-    },
-    {
-      "title": "Il futuro della fiera è già qui: viaggio nella tecnologia di IEG",
-      "link": "https://images.dday.it/8bNdNTY1JC0WDSsaQEqZPO0HUCfLXRT_5Vm6Ic1onnM/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/59820/041c8f_IEG_KEY_tecnologie__2_.jpg",
-      "excerpt": "Algoritmi che aiutano a organizzare gli incontri, centinaia di sensori per monitorare i consumi energetici e sistemi di climatizzazione che accumulano energia attraverso il…",
-      "image": "https://images.dday.it/8bNdNTY1JC0WDSsaQEqZPO0HUCfLXRT_5Vm6Ic1onnM/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/59820/041c8f_IEG_KEY_tecnologie__2_.jpg",
-      "publishedAt": "2026-12-24T01:03:07+00:00",
-      "source": "DDay.it",
-      "sourceColor": "#E63946"
-    },
-    {
-      "title": "SpaceX ottiene il suo Sacro Graal: recuperati per la prima volta entrambi gli stadi di Starship",
-      "link": "https://images.dday.it/ukWXKHas6ZLBJtJZW8fodsGWHUUak5ye4ShsLHUwOXQ/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/60016/edd74d_HaPRPzYXcAAN6BL.jpeg",
-      "excerpt": "Per la prima volta nella storia un velivolo di classe orbitale è stato recuperato nella sua interezza. E Musk conferma: i due stadi recuperati torneranno a volare... Leggi tutto",
-      "image": "https://images.dday.it/ukWXKHas6ZLBJtJZW8fodsGWHUUak5ye4ShsLHUwOXQ/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/60016/edd74d_HaPRPzYXcAAN6BL.jpeg",
-      "publishedAt": "2026-12-23T18:13:00+00:00",
       "source": "DDay.it",
       "sourceColor": "#E63946"
     }
