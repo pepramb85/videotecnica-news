@@ -1,26 +1,242 @@
 {
-  "generatedAt": "2026-12-30T11:28:12.365385+00:00",
+  "generatedAt": "2026-12-30T18:54:43.613470+00:00",
   "count": 30,
   "sourcesOk": 3,
   "sourcesTotal": 3,
   "items": [
     {
-      "title": "Offerta Babbel 2027: accesso a vita a tutte le lingue con il 33% di sconto",
-      "link": "https://www.tomshw.it/offerte/offerta-babbel-2027-accesso-a-vita-a-tutte-le-lingue-con-il-33-di-sconto",
-      "excerpt": "È ufficialmente partita la Promo del 2027 firmata Babbel, pensata per chi vuole inaugurare il nuovo anno puntando su un obiettivo concreto come l'apprendimento delle lingue. La…",
-      "image": "https://cdn.tomshw.it/storage/media/2026/12/132351/Offerta-Babbel-2027.png",
-      "publishedAt": "2026-12-30T11:18:00+00:00",
+      "title": "Elgato Stream Deck + mette audio e comandi sotto le dita a 159,99€",
+      "link": "https://www.tomshw.it/videogioco/elgato-stream-deck-mette-audio-e-comandi-sotto-le-dita-a-15999eur",
+      "excerpt": "Elgato Stream Deck + costa 159,99€ su Amazon, con uno sconto del 20% rispetto ai 199,99€ di listino. Tasti LCD, manopole e striscia tattile portano sulla scrivania i comandi che…",
+      "image": "https://cdn.tomshw.it/storage/media/2026/12/132431/tomshw-offer-2526123.png",
+      "publishedAt": "2026-12-30T18:48:00+00:00",
       "source": "Tom's Hardware",
       "sourceColor": "#9B2D2D"
     },
     {
-      "title": "HP DeskJet 2920 a soli 47,99€, stampi dal telefono e fai anche copie",
-      "link": "https://www.tomshw.it/hardware/hp-deskjet-2920-a-soli-4799eur-stampi-dal-telefono-e-fai-anche-copie",
-      "excerpt": "HP DeskJet 2920 costa 47,99€ su Amazon, con uno sconto del 31% sul listino di 69,9€ per riunire stampa, copia e scansione. È una multifunzione per i documenti di casa,…",
-      "image": "https://cdn.tomshw.it/storage/media/2026/12/132348/tomshw-offer-2525212.png",
-      "publishedAt": "2026-12-30T11:18:00+00:00",
+      "title": "Tapo C51A vede a colori anche di notte, ora a 34,99€",
+      "link": "https://www.tomshw.it/altro/tapo-c51a-vede-a-colori-anche-di-notte-ora-a-3499eur",
+      "excerpt": "Tapo C51A costa 34,99€ su Amazon e controlla ingresso e giardino in 2K. La visione notturna a colori fino a 30 metri permette di tenere d’occhio gli spazi esterni anche dopo il…",
+      "image": "https://cdn.tomshw.it/storage/media/2026/12/132430/tomshw-offer-2526100.png",
+      "publishedAt": "2026-12-30T18:18:00+00:00",
       "source": "Tom's Hardware",
       "sourceColor": "#9B2D2D"
+    },
+    {
+      "title": "Intel Nova Lake, ha senso preparare il PC sulla base dei leak?",
+      "link": "https://www.tomshw.it/hardware/intel-nova-lake-ha-senso-preparare-il-pc-sulla-base-dei-leak-2026-12-30-19",
+      "excerpt": "Il dissipatore del tuo PC è al massimo dei giri ogni volta che esporti un video. In vista di un aggiornamento a Nova Lake potresti approfittare di un'offerta per sostituirlo con…",
+      "image": "https://cdn.tomshw.it/storage/media/2026/12/132410/2026-12-30-0-19-832044-cover.jpg",
+      "publishedAt": "2026-12-30T18:00:00+00:00",
+      "source": "Tom's Hardware",
+      "sourceColor": "#9B2D2D"
+    },
+    {
+      "title": "Samsung Odyssey al CES 2027: nuovi monitor gaming OLED fino a 720 Hz",
+      "link": "https://www.tomshw.it/hardware/samsung-odyssey-al-ces-2027-nuovi-monitor-gaming-oled-fino-a-720-hz",
+      "excerpt": "Samsung ha annunciato la nuova generazione di monitor gaming Odyssey 2027, che presenterà al CES di Las Vegas. Sono sei i modelli al centro dell'annuncio, con diagonali comprese…",
+      "image": "https://cdn.tomshw.it/storage/media/2026/12/132422/Samsung-Odyssey-Neo-G9.jpg",
+      "publishedAt": "2026-12-30T17:42:00+00:00",
+      "source": "Tom's Hardware",
+      "sourceColor": "#9B2D2D"
+    },
+    {
+      "title": "HP Travel al -48%, un piccolo affare per portare il PC ogni giorno",
+      "link": "https://www.tomshw.it/smartphone/hp-travel-al-48-un-piccolo-affare-per-portare-il-pc-ogni-giorno",
+      "excerpt": "HP Travel costa 20,96€ su Amazon, con uno sconto del 48% sui 39,99€ di listino. È uno zaino per notebook che passa da 18 a 21 litri, utile quando alla giornata in ufficio si…",
+      "image": "https://cdn.tomshw.it/storage/media/2026/12/132419/tomshw-offer-2526022.png",
+      "publishedAt": "2026-12-30T17:17:00+00:00",
+      "source": "Tom's Hardware",
+      "sourceColor": "#9B2D2D"
+    },
+    {
+      "title": "TV Samsung, una modalità AI attenua i suoni per chi è ipersensibile",
+      "link": "https://www.hdblog.it/tv/articoli/n681459/samsung-tv-sensory-friendly-mode-autismo-ai/",
+      "excerpt": "Samsung ha sviluppato Sensory-Friendly Mode, una funzione AI che riconosce e attenua selettivamente i suoni potenzialmente fastidiosi.",
+      "image": "https://hd2.tudocdn.net/1336475?w=660",
+      "publishedAt": "2026-12-30T17:15:00+00:00",
+      "source": "HDblog.it",
+      "sourceColor": "#0066CC"
+    },
+    {
+      "title": "Stellantis rivoluziona l'abitacolo: il cruscotto lo personalizzi tu",
+      "link": "https://www.hdmotori.it/stellantis-brevetto-binario-elettrico-cruscotto/",
+      "excerpt": "Un brevetto USA svela l'idea di Stellantis: un binario alimentato lungo la plancia per agganciare e spostare smartphone, comandi, bocchette e portaoggetti senza cavi",
+      "image": "https://hd2.tudocdn.net/1394556?w=660",
+      "publishedAt": "2026-12-30T17:00:10+00:00",
+      "source": "HDblog.it",
+      "sourceColor": "#0066CC"
+    },
+    {
+      "title": "Rinnovi e disdette dei contratti fornitori: l'agente n8n che ti avvisa in tempo",
+      "link": "https://www.tomshw.it/aioperator/rinnovi-e-disdette-dei-contratti-fornitori-lagente-n8n-che-ti-avvisa-in-tempo",
+      "excerpt": "Un contratto con rinnovo tacito si prolunga quando la disdetta arriva oltre il termine di preavviso, anche se il servizio non ti serve più. La data da presidiare è quindi l'ultimo…",
+      "image": "https://cdn.tomshw.it/storage/media/2026/12/131340/04-acq23-cover.jpg",
+      "publishedAt": "2026-12-30T17:00:00+00:00",
+      "source": "Tom's Hardware",
+      "sourceColor": "#9B2D2D"
+    },
+    {
+      "title": "Samsung Galaxy Watch Ultra2 vs Galaxy Watch Ultra: quale scegliere?",
+      "link": "https://www.tomshw.it/altro/samsung-galaxy-watch-ultra2-vs-galaxy-watch-ultra-quale-scegliere",
+      "excerpt": "Il Samsung Galaxy Watch Ultra2 ha una batteria più capiente e uno schermo più leggibile sotto il sole. Il salto ha senso per chi passa molte ore all’aperto e deve ricaricare…",
+      "image": "https://cdn.tomshw.it/storage/media/2026/12/131358/samsung-galaxy-watch-ultra2-vs-galaxy-watch-ultra-quale-scegliere.png",
+      "publishedAt": "2026-12-30T17:00:00+00:00",
+      "source": "Tom's Hardware",
+      "sourceColor": "#9B2D2D"
+    },
+    {
+      "title": "Meta getta la spugna sulla maxi multa privacy da 25 milioni",
+      "link": "https://www.tomshw.it/altro/meta-abbandona-il-contenzioso-sulla-multa-privacy-da-25-milioni",
+      "excerpt": "La sanzione da 25 milioni di euro per i dati raccolti attraverso le funzioni elettorali di Facebook e Instagram diventa esecutiva. Meta ha rinunciato al contenzioso sul…",
+      "image": "https://cdn.tomshw.it/storage/media/2026/12/132418/Meta.jpg",
+      "publishedAt": "2026-12-30T16:56:56+00:00",
+      "source": "Tom's Hardware",
+      "sourceColor": "#9B2D2D"
+    },
+    {
+      "title": "Gemini, in arrivo l’invio di file ai dispositivi vicini con Quick Share",
+      "link": "https://www.hdblog.it/google/articoli/n681584/gemini-quick-share-invio-file/",
+      "excerpt": "Gemini potrebbe trovare i documenti e inviarli ai dispositivi vicini via Quick Share.",
+      "image": "https://hd2.tudocdn.net/1392935?w=660",
+      "publishedAt": "2026-12-30T16:55:00+00:00",
+      "source": "HDblog.it",
+      "sourceColor": "#0066CC"
+    },
+    {
+      "title": "Bosch Serie 6 cuoce senza preriscaldare, fino a 5 porzioni a 123,54€",
+      "link": "https://www.tomshw.it/altro/bosch-serie-6-cuoce-senza-preriscaldare-fino-a-5-porzioni-a-12354eur",
+      "excerpt": "A 123,54€ su Amazon, Bosch Serie 6 prepara fino a cinque porzioni in un unico cestello da 7,2 litri, così puoi organizzare una cena per più persone. La finestra illuminata…",
+      "image": "https://cdn.tomshw.it/storage/media/2026/12/132411/tomshw-offer-2525975.png",
+      "publishedAt": "2026-12-30T16:47:00+00:00",
+      "source": "Tom's Hardware",
+      "sourceColor": "#9B2D2D"
+    },
+    {
+      "title": "Marlin-4B, l’AI locale da 2,6 GB che genera 115 token al secondo",
+      "link": "https://www.hdblog.it/tecnologia/articoli/n681599/marlin-4b-ai-locale-2-6-gb-115-token-secondo/",
+      "excerpt": "SimeronAI pubblica Marlin-4B, un modello AI compatto basato su Qwen3.5 e ottimizzato per la rapidità.",
+      "image": "https://hd2.tudocdn.net/1371423?w=660",
+      "publishedAt": "2026-12-30T16:35:00+00:00",
+      "source": "HDblog.it",
+      "sourceColor": "#0066CC"
+    },
+    {
+      "title": "Banche sotto attacco hacker: servizi online ridotti",
+      "link": "https://www.tomshw.it/altro/le-banche-limitano-i-servizi-online-nell-ondata-di-cyberattacchi",
+      "excerpt": "Per il secondo giorno consecutivo, alcune banche belghe e olandesi hanno mantenuto restrizioni ai servizi online. Il quadro del 30 dicembre 2026 vede istituti in Europa e Asia…",
+      "image": "https://cdn.tomshw.it/storage/media/2025/10/71804/cyberattacchi-colpiscono-il-91-delle-universita-uk-2025-10-06-1nbtc9u8at6ekeswpOKQ.png",
+      "publishedAt": "2026-12-30T16:33:04+00:00",
+      "source": "Tom's Hardware",
+      "sourceColor": "#9B2D2D"
+    },
+    {
+      "title": "Kawasaki: per il CEO i robot umanoidi non servono nelle catene di montaggio",
+      "link": "https://www.hdblog.it/tecnologia/articoli/n681592/kawasaki-ceo-robot-umanoidi-fabbriche-robot-specializzati/",
+      "excerpt": "Secondo il CEO di Kawasaki, per i compiti ripetitivi delle fabbriche sono più adatti i robot specializzati.",
+      "image": "https://hd2.tudocdn.net/1363999?w=660",
+      "publishedAt": "2026-12-30T16:15:00+00:00",
+      "source": "HDblog.it",
+      "sourceColor": "#0066CC"
+    },
+    {
+      "title": "Ford Fiesta elettrica si farà: anche in versione ST da 215 CV?",
+      "link": "https://www.hdmotori.it/ford-fiesta-elettrica-piattaforma-renault-5-versione-st/",
+      "excerpt": "Ford rilancia in Europa dopo il crollo delle vendite: addio a Explorer e Capri nel 2028, arrivano le nuove elettriche su base Renault 5, il WRC e una possibile ST",
+      "image": "https://hd2.tudocdn.net/1394553?w=660",
+      "publishedAt": "2026-12-30T16:00:58+00:00",
+      "source": "HDblog.it",
+      "sourceColor": "#0066CC"
+    },
+    {
+      "title": "Killzone 3 arriva su PC con un porting non ufficiale: 4K e 120 fps",
+      "link": "https://www.hdblog.it/sony/articoli/n681594/killzone-3-pc-porting-nativo-k3xpc-4k-120fps/",
+      "excerpt": "K3XPC permette di eseguire Killzone 3 nativamente su PC con Vulkan, supporto 4K, 120 fps e HDR.",
+      "image": "https://hd2.tudocdn.net/259211?w=660",
+      "publishedAt": "2026-12-30T15:50:00+00:00",
+      "source": "HDblog.it",
+      "sourceColor": "#0066CC"
+    },
+    {
+      "title": "Samsung, le patch di dicembre arrivano anche sui Galaxy Z Fold4, Flip4 e Tab S8",
+      "link": "https://www.hdblog.it/smartphone/articoli/n681668/samsung-galaxy-aggiornamenti-patch-dicembre-2026/",
+      "excerpt": "Samsung continua ad aggiornare smartphone e tablet Galaxy. Novità anche in Europa per Galaxy Z Fold4, Z Flip4, A33, A53 e Tab S8.",
+      "image": "https://hd2.tudocdn.net/1086887?w=660",
+      "publishedAt": "2026-12-30T15:40:00+00:00",
+      "source": "HDblog.it",
+      "sourceColor": "#0066CC"
+    },
+    {
+      "title": "Ecco Lunarlink: SpaceX chiede alla FCC 605 satelliti per connettere la Luna",
+      "link": "https://images.dday.it/Z8_r5EYCWBQRY5R7ITFybKaZx8nNtQ57KcawV-TaQlU/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/60074/ab3d12_HI34QhhbEAACOl2.jpg",
+      "excerpt": "Si chiamerà Lunarlink la costellazione satellitare di SpaceX per estendere Starlink alla Luna e allo spazio cislunare. Depositata la richiesta formale alla FCC... Leggi tutto",
+      "image": "https://images.dday.it/Z8_r5EYCWBQRY5R7ITFybKaZx8nNtQ57KcawV-TaQlU/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/60074/ab3d12_HI34QhhbEAACOl2.jpg",
+      "publishedAt": "2026-12-30T15:28:00+00:00",
+      "source": "DDay.it",
+      "sourceColor": "#E63946"
+    },
+    {
+      "title": "Incidenti informatici in Italia, è un'epidemia: fra ottobre e dicembre oltre dieci volte quelli del 2025",
+      "link": "https://images.dday.it/ldOP-EHs6yrwbpsoUWLoW6wGRvw2fZ11dsOyWkb1Q18/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/60075/d583cb_cybersecurity_thumb.jpg",
+      "excerpt": "Dal 1° ottobre al 28 dicembre sono stati rilevati 1.422 incidenti con impatto confermato, contro i 137 dello stesso periodo dell’anno precedente: un aumento di circa il 938%...…",
+      "image": "https://images.dday.it/ldOP-EHs6yrwbpsoUWLoW6wGRvw2fZ11dsOyWkb1Q18/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/60075/d583cb_cybersecurity_thumb.jpg",
+      "publishedAt": "2026-12-30T15:22:00+00:00",
+      "source": "DDay.it",
+      "sourceColor": "#E63946"
+    },
+    {
+      "title": "Cybercab, la stretta di Tesla: vietato rivenderlo, rischio penale da 50.000 dollari",
+      "link": "https://www.hdmotori.it/tesla-cybercab-contratto-divieto-rivendita-blocco-remoto-multa/",
+      "excerpt": "Il contratto del Cybercab blocca rivendita e uso libero: penale fino al prezzo sull'usato, disattivazione da remoto, lista nera e vincoli sulle aree attive",
+      "image": "https://hd2.tudocdn.net/1368993?w=660",
+      "publishedAt": "2026-12-30T15:00:47+00:00",
+      "source": "HDblog.it",
+      "sourceColor": "#0066CC"
+    },
+    {
+      "title": "Harry Potter, potete esplorare i set della nuova serie TV su Apple Mappe",
+      "link": "https://www.hdblog.it/altadefinizione/articoli/n681657/harry-potter-serie-hbo-set-apple-mappe/",
+      "excerpt": "I set della nuova serie TV di Harry Potter sono visibili su Apple Mappe, anche in 3D. Ecco dove trovarli e come esplorarli.",
+      "image": "https://hd2.tudocdn.net/1394517?w=660",
+      "publishedAt": "2026-12-30T14:35:00+00:00",
+      "source": "HDblog.it",
+      "sourceColor": "#0066CC"
+    },
+    {
+      "title": "Claude raccoglie anche l’impronta audio del computer. Allora perché le nuove accuse di spyware sono da ridimensionare?",
+      "link": "https://images.dday.it/HL1W1DnfMErs_g9MLI0Ua19bnS9zoz7oQJoZ_7Hs1oQ/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/60073/15f9fa_Laptop_con_logo_arancio_e_impronta_ciano.jpg",
+      "excerpt": "Dopo il caso del sistema antifrode di Anthropic spuntano altri due strumenti di identificazione dei dispositivi. Uno è utilizzato anche da Hertz e Patreon... Leggi tutto",
+      "image": "https://images.dday.it/HL1W1DnfMErs_g9MLI0Ua19bnS9zoz7oQJoZ_7Hs1oQ/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/60073/15f9fa_Laptop_con_logo_arancio_e_impronta_ciano.jpg",
+      "publishedAt": "2026-12-30T13:56:00+00:00",
+      "source": "DDay.it",
+      "sourceColor": "#E63946"
+    },
+    {
+      "title": "Una falla nel driver del touchpad di 239 portatili ASUS. Come verificare il proprio PC e rimuoverla",
+      "link": "https://images.dday.it/kvfDff6jnwo-0dHMV6dw_R49agofPBONH-rKf327TzY/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/60072/379571_female-hands-typing-on-a-Depositphotos_33100339_XL.jpg",
+      "excerpt": "Il driver non riceve più aggiornamenti e ASUS ha pubblicato un programma per eliminare i file vulnerabili. La falla permette di ottenere i privilegi più elevati di Windows...…",
+      "image": "https://images.dday.it/kvfDff6jnwo-0dHMV6dw_R49agofPBONH-rKf327TzY/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/60072/379571_female-hands-typing-on-a-Depositphotos_33100339_XL.jpg",
+      "publishedAt": "2026-12-30T13:23:00+00:00",
+      "source": "DDay.it",
+      "sourceColor": "#E63946"
+    },
+    {
+      "title": "Ewiva passa a Enel dal 1° gennaio: cambiano marchio e assistenza, la ricarica resta uguale",
+      "link": "https://images.dday.it/bbQmYKMcJaDTGoy5gJwstWZ-Vaq6VMYn_yHpQms-IpE/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/60071/5c6f49_Ewiva_3.jpg",
+      "excerpt": "Le attività della rete ultraveloce confluiscono in Enel X Way Italia. Restano operative le oltre 500 stazioni, con le stesse modalità di avvio e pagamento. Il marchio Enel…",
+      "image": "https://images.dday.it/bbQmYKMcJaDTGoy5gJwstWZ-Vaq6VMYn_yHpQms-IpE/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/60071/5c6f49_Ewiva_3.jpg",
+      "publishedAt": "2026-12-30T12:52:00+00:00",
+      "source": "DDay.it",
+      "sourceColor": "#E63946"
+    },
+    {
+      "title": "Smartwatch in offerta, quattro modelli da tenere d'occhio: quale fa al caso tuo?",
+      "link": "https://images.dday.it/zyNNBvhPbcJu1QLRZ3wqIeGVQurHjR6ctEW_gLMebRE/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/60059/c76df7_71WH6swkS4L._AC_SL1500_.jpg",
+      "excerpt": "Dal più compatto a quello pensato per gli sportivi, quattro smartwatch in promozione per trovare quello giusto senza spendere troppo... Leggi tutto",
+      "image": "https://images.dday.it/zyNNBvhPbcJu1QLRZ3wqIeGVQurHjR6ctEW_gLMebRE/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/60059/c76df7_71WH6swkS4L._AC_SL1500_.jpg",
+      "publishedAt": "2026-12-30T12:39:00+00:00",
+      "source": "DDay.it",
+      "sourceColor": "#E63946"
     },
     {
       "title": "Meta rinuncia al ricorso e dovrà pagare 25 milioni di euro per i dati raccolti durante le elezioni italiane",
@@ -32,78 +248,6 @@
       "sourceColor": "#E63946"
     },
     {
-      "title": "AliExpress (offerte fine 2026): la nostra selezione di smartwatch",
-      "link": "https://www.tomshw.it/offerte/aliexpress-offerte-fine-2026-la-nostra-selezione-di-smartwatch",
-      "excerpt": "Gli smartwatch sono diventati ormai compagni sempre più utili nella vita di tutti i giorni, non soltanto per chi pratica sport o desidera monitorare la propria attività fisica, ma…",
-      "image": "https://cdn.tomshw.it/storage/media/2026/12/132346/AliExpress-(offerte-fine-2026)-la-nostra-selezione-di-smartwatch.jpg",
-      "publishedAt": "2026-12-30T11:13:00+00:00",
-      "source": "Tom's Hardware",
-      "sourceColor": "#9B2D2D"
-    },
-    {
-      "title": "Registro degli agenti AI in azienda: una pagina (semplice) per ogni automazione",
-      "link": "https://www.tomshw.it/aioperator/registro-degli-agenti-ai-in-azienda-una-pagina-semplice-per-ogni-automazione",
-      "excerpt": "Un agente AI che invia mail, aggiorna il CRM o prepara ordini agisce a nome dell'azienda, spesso mentre nessuno guarda lo schermo. Se domani sbaglia, devi sapere in pochi minuti…",
-      "image": "https://cdn.tomshw.it/storage/media/2026/12/131334/02-ai23-cover.jpg",
-      "publishedAt": "2026-12-30T11:00:00+00:00",
-      "source": "Tom's Hardware",
-      "sourceColor": "#9B2D2D"
-    },
-    {
-      "title": "Recensione Reolink OMVI X16 PoE, tre obiettivi, zoom ottico 16× e sorveglianza intelligente a 360°",
-      "link": "https://www.tomshw.it/altro/recensione-reolink-omvi-x16-poe-tre-obiettivi-zoom-ottico-16-e-sorveglianza-intelligente-a-360",
-      "excerpt": "Le telecamere di videosorveglianza motorizzate offrono una maggiore flessibilità rispetto ai modelli con inquadratura fissa, ma presentano un limite strutturale: quando vengono…",
-      "image": "https://cdn.tomshw.it/storage/media/2026/12/130188/reolink-omvi-x16-10.jpg",
-      "publishedAt": "2026-12-30T11:00:00+00:00",
-      "source": "Tom's Hardware",
-      "sourceColor": "#9B2D2D"
-    },
-    {
-      "title": "Film in 4K fino a 200 pollici con Hisense M2 PRO, ora a 838€",
-      "link": "https://www.tomshw.it/altro/film-in-4k-fino-a-200-pollici-con-hisense-m2-pro-ora-a-838eur",
-      "excerpt": "Hisense M2 PRO a 838€ su Amazon proietta film in 4K fino a 200 pollici. Il triplo laser e lo zoom ottico interessano soprattutto chi vuole dedicare una parete alle serate di…",
-      "image": "https://cdn.tomshw.it/storage/media/2026/12/132345/tomshw-offer-2525156.png",
-      "publishedAt": "2026-12-30T10:48:00+00:00",
-      "source": "Tom's Hardware",
-      "sourceColor": "#9B2D2D"
-    },
-    {
-      "title": "AliExpress (offerte fine 2026): la nostra selezione di smartphone",
-      "link": "https://www.tomshw.it/offerte/aliexpress-offerte-fine-2026-la-nostra-selezione-di-smartphone",
-      "excerpt": "Cambiare smartphone non significa dover spendere cifre elevate, soprattutto quando si ha la possibilità di approfittare di promozioni e sconti dedicati. Le offerte di fine 2026 su…",
-      "image": "https://cdn.tomshw.it/storage/media/2026/12/132318/AliExpress-(offerte-fine-2026)-la-nostra-selezione-di-smartphone.jpg",
-      "publishedAt": "2026-12-30T10:43:00+00:00",
-      "source": "Tom's Hardware",
-      "sourceColor": "#9B2D2D"
-    },
-    {
-      "title": "realme 16 Pro 5G in offerta: 323,44€ con 200 MP",
-      "link": "https://www.tomshw.it/offerte/realme-16-pro-5g-in-offerta-32344eur-con-200-mp",
-      "excerpt": "Il realme 16 Pro 5G è uno smartphone in versione europea che ha senso per chi cerca una fotocamera ad alta risoluzione e un display AMOLED. Su AliExpress costa 323,44€, rispetto…",
-      "image": "https://cdn.tomshw.it/storage/media/2026/12/132342/ali-daily-cover-2525105.png",
-      "publishedAt": "2026-12-30T10:33:45+00:00",
-      "source": "Tom's Hardware",
-      "sourceColor": "#9B2D2D"
-    },
-    {
-      "title": "Bug su ChatGPT: sparisce il tasto modifica nelle chat",
-      "link": "https://www.tomshw.it/hardware/chatgpt-perde-il-tasto-modifica-in-alcune-chat-openai-indaga",
-      "excerpt": "La matita per modificare un messaggio già inviato può scomparire nelle nuove conversazioni di ChatGPT, mentre resta disponibile in alcune chat precedenti. È il comportamento…",
-      "image": "https://cdn.tomshw.it/storage/media/2026/12/128022/OpenAI-in-tribunale-ChatGPT-costa-155-milioni-di-euro.jpg",
-      "publishedAt": "2026-12-30T10:29:32+00:00",
-      "source": "Tom's Hardware",
-      "sourceColor": "#9B2D2D"
-    },
-    {
-      "title": "I cinque trend dell'AI nel B2B da osservare nel 2027",
-      "link": "https://www.tomshw.it/business/i-cinque-trend-dellai-nel-b2b-da-osservare-nel-2027",
-      "excerpt": "Negli ultimi sei anni, l’intelligenza artificiale (AI) nel commercio si è evoluta da ‘esperimento’ a ‘componente del lavoro quotidiano’, mentre l’AI generativa è diventata parte…",
-      "image": "https://cdn.tomshw.it/storage/media/2026/12/132262/01-sostmann-trend-ai-b2b-2027.jpg",
-      "publishedAt": "2026-12-30T10:26:00+00:00",
-      "source": "Tom's Hardware",
-      "sourceColor": "#9B2D2D"
-    },
-    {
       "title": "Roborock Saros 20 Flow Complete, la prova: lava davvero bene",
       "link": "https://images.dday.it/q1T3PoBdxEVzqmPnrBkxU77eQWsXPwDO_ZVzTGdTOHM/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/60027/f5fd36_DSC05191.jpg",
       "excerpt": "Il primo top di gamma Roborock con il rullo pulisce bene, passa sotto i mobili bassi e chiede poca manutenzione. L’assistente vocale invece è da migliorare, e il prezzo si…",
@@ -111,42 +255,6 @@
       "publishedAt": "2026-12-30T10:24:00+00:00",
       "source": "DDay.it",
       "sourceColor": "#E63946"
-    },
-    {
-      "title": "Samsung Galaxy Watch, valori HRV dimezzati dopo l'aggiornamento a One UI 9",
-      "link": "https://www.hdblog.it/indossabili/articoli/n681635/samsung-galaxy-watch-one-ui-9-problemi-hrv/",
-      "excerpt": "Alcuni possessori di Samsung Galaxy Watch segnalano valori HRV sensibilmente inferiori dopo l'aggiornamento alla One UI 9 Watch.",
-      "image": "https://hd2.tudocdn.net/1394462?w=660",
-      "publishedAt": "2026-12-30T10:20:00+00:00",
-      "source": "HDblog.it",
-      "sourceColor": "#0066CC"
-    },
-    {
-      "title": "RAZR Flex, nuove immagini del pieghevole a passaporto di Motorola",
-      "link": "https://www.hdblog.it/smartphone/articoli/n681630/moto-razr-flex-27-immagini-pieghevole-ces/",
-      "excerpt": "Il debutto è atteso al CES di Las Vegas.",
-      "image": "https://hd2.tudocdn.net/1394478?w=660",
-      "publishedAt": "2026-12-30T10:10:00+00:00",
-      "source": "HDblog.it",
-      "sourceColor": "#0066CC"
-    },
-    {
-      "title": "Fiat Punto: cosa ci aspettiamo per il ritorno della compatta italiana",
-      "link": "https://www.hdmotori.it/fiat-punto-aspettative-ritorno/",
-      "excerpt": "Dopo milioni di esemplari venduti, la storica utilitaria potrebbe tornare con una nuova piattaforma, prezzi accessibili e uno stile tutto da scoprire",
-      "image": "https://hd2.tudocdn.net/1394477?w=660",
-      "publishedAt": "2026-12-30T10:00:22+00:00",
-      "source": "HDblog.it",
-      "sourceColor": "#0066CC"
-    },
-    {
-      "title": "Il mondo su una parete: una mappa mostra dov’è giorno, dove piove o trema la Terra",
-      "link": "https://www.hdblog.it/home/articoli/n681636/mappa-mondo-elettronica-fai-da-te-meteo/",
-      "excerpt": "Uno sviluppatore ha costruito una mappa a LED che visualizza in tempo reale informazioni meteorologiche, terremoti e il movimento del confine tra giorno e notte. Un progetto open…",
-      "image": "https://hd2.tudocdn.net/1394456?w=660",
-      "publishedAt": "2026-12-30T09:55:00+00:00",
-      "source": "HDblog.it",
-      "sourceColor": "#0066CC"
     },
     {
       "title": "Il capo dell’IA di Meta ha definito gli esseri umani “ritardati”. Ma dice di essere stato frainteso",
@@ -163,114 +271,6 @@
       "excerpt": "A parità di canone, i dati a disposizione nell'UE crescono del 10% rispetto al 2026 per le offerte soggette alla formula europea. Scende anche il prezzo del traffico dati una…",
       "image": "https://images.dday.it/uQqOUB7sly7o_OyJx2SWbWkHKOFnlUzCFhUrGql_sGQ/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/60066/546656_roamingue_thumb.jpg",
       "publishedAt": "2026-12-30T09:50:00+00:00",
-      "source": "DDay.it",
-      "sourceColor": "#E63946"
-    },
-    {
-      "title": "Mamma, ho perso l’aereo! La casa di Kevin si può visitare in VR",
-      "link": "https://www.hdblog.it/games/articoli/n681628/lonely-house-xr-casa-kevin-realta-virtuale/",
-      "excerpt": "Lonely House XR è un progetto gratuito che permette di esplorare la casa di Kevin in realtà virtuale, anche insieme agli amici.",
-      "image": "https://hd2.tudocdn.net/1394444?w=660",
-      "publishedAt": "2026-12-30T09:45:00+00:00",
-      "source": "HDblog.it",
-      "sourceColor": "#0066CC"
-    },
-    {
-      "title": "WhatsApp, fino a tre domande prima di entrare in un gruppo: novità in arrivo",
-      "link": "https://www.hdblog.it/android/articoli/n681627/whatsapp-gruppi-domande-approvazione-nuovi-membri/",
-      "excerpt": "WhatsApp lavora a una funzione che permetterà agli amministratori di sottoporre fino a tre domande a chi chiede di entrare in un gruppo.",
-      "image": "https://hd2.tudocdn.net/1394452?w=660",
-      "publishedAt": "2026-12-30T09:35:00+00:00",
-      "source": "HDblog.it",
-      "sourceColor": "#0066CC"
-    },
-    {
-      "title": "Il gotha dell'IA dovrà presentarsi in audizione al Congresso degli Stati Uniti",
-      "link": "https://images.dday.it/gKshgcE4JGeL-nkjxy1j4m_ZF69WcrwTjLCVvI4-2fs/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/60065/98d773_usa-flag-and-capitol-building-Depositphotos_32863353_XL.jpg",
-      "excerpt": "Il 9 febbraio 2027 i vertici di OpenAI, Anthropic, Alphabet, Meta e della galassia Musk dovranno rispondere all'House Energy and Commerce Committee. Sul tavolo regole e paletti…",
-      "image": "https://images.dday.it/gKshgcE4JGeL-nkjxy1j4m_ZF69WcrwTjLCVvI4-2fs/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/60065/98d773_usa-flag-and-capitol-building-Depositphotos_32863353_XL.jpg",
-      "publishedAt": "2026-12-30T09:06:00+00:00",
-      "source": "DDay.it",
-      "sourceColor": "#E63946"
-    },
-    {
-      "title": "Cosa sa Sam Altman che noi non sappiamo?",
-      "link": "https://www.hdblog.it/sicurezza/articoli/n681615/sam-altman-apocalisse-perche-rischi-ai/",
-      "excerpt": "La domanda tra rassicurazioni e strani comportamenti.",
-      "image": "https://hd2.tudocdn.net/1394445?w=660",
-      "publishedAt": "2026-12-30T09:05:00+00:00",
-      "source": "HDblog.it",
-      "sourceColor": "#0066CC"
-    },
-    {
-      "title": "Quasi 700 auto elettriche ferme in un piazzale: il caso da 18 milioni di euro",
-      "link": "https://www.hdmotori.it/cimitero-auto-elettriche-francia-sn-diffusion/",
-      "excerpt": "Seres, DFSK e Leapmotor sono coinvolte nella controversia con l’ex importatore francese: le vetture sono ferme dal 2024 e il loro valore cala ancora",
-      "image": "https://hd2.tudocdn.net/1394450?w=660",
-      "publishedAt": "2026-12-30T09:00:58+00:00",
-      "source": "HDblog.it",
-      "sourceColor": "#0066CC"
-    },
-    {
-      "title": "Motorola Razr Flex 27 non ancora ufficiale, ma qualcuno in Italia lo vende già",
-      "link": "https://www.hdblog.it/smartphone/articoli/n681626/motorola-razr-flex-27-prezzo-italia-ebay/",
-      "excerpt": "Il nuovo pieghevole Motorola è comparso su eBay prima della presentazione. L'inserzione di un venditore parmense indica la versione da 512 GB, garanzia italiana e un prezzo di…",
-      "image": "https://hd2.tudocdn.net/1394442?w=660",
-      "publishedAt": "2026-12-30T08:55:00+00:00",
-      "source": "HDblog.it",
-      "sourceColor": "#0066CC"
-    },
-    {
-      "title": "Samsung Odyssey, al CES 2027 sei nuovi monitor gaming fino a 720 Hz",
-      "link": "https://www.hdblog.it/hardware/articoli/n681623/samsung-odyssey-monitor-gaming-ces-2027/",
-      "excerpt": "Cinque OLED e un Neo G9 da 57 pollici: ecco tutti i modelli Odyssey in arrivo al CES 2027.",
-      "image": "https://hd2.tudocdn.net/1394433?w=660",
-      "publishedAt": "2026-12-30T08:45:00+00:00",
-      "source": "HDblog.it",
-      "sourceColor": "#0066CC"
-    },
-    {
-      "title": "L’iPhone del ventennale potrebbe avere uno schermo OLED con copertura BT.2020",
-      "link": "https://images.dday.it/02EogYAyV3dzismZ9VJ9jA58--ak0k6k8unJy9ThcIk/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/60064/9391b3_apple_thumb.jpg",
-      "excerpt": "Apple avrebbe approvato il nuovo insieme di materiali M17 di Samsung Display. La novità principale riguarda la riproduzione del verde, ma pannelli e modelli devono ancora essere…",
-      "image": "https://images.dday.it/02EogYAyV3dzismZ9VJ9jA58--ak0k6k8unJy9ThcIk/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/60064/9391b3_apple_thumb.jpg",
-      "publishedAt": "2026-12-30T08:41:00+00:00",
-      "source": "DDay.it",
-      "sourceColor": "#E63946"
-    },
-    {
-      "title": "NORA è il robot umanoide che vuole diventare una popstar. E cerca anche un regista",
-      "link": "https://images.dday.it/tjIvLUt2jLHHFGgEpzLRB8RpbVvDDXfJc6oB1IPF_t8/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/60063/845590_small_41411e3d714d4b97ad90323a9faf8507_copia.jpg",
-      "excerpt": "La cinese AgiBot ha presentato quella che definisce la prima “embodied AI idol” al mondo. Ha oltre 40 gruppi di muscoli artificiali nel volto, ricorda le conversazioni con le…",
-      "image": "https://images.dday.it/tjIvLUt2jLHHFGgEpzLRB8RpbVvDDXfJc6oB1IPF_t8/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/60063/845590_small_41411e3d714d4b97ad90323a9faf8507_copia.jpg",
-      "publishedAt": "2026-12-30T08:18:00+00:00",
-      "source": "DDay.it",
-      "sourceColor": "#E63946"
-    },
-    {
-      "title": "Samsung annuncia la nuova gamma di monitor Odyssey: dal mini LED da 57\" all'OLED con Triple Mode",
-      "link": "https://images.dday.it/ctRFBkiSDVx71t9rnx2GVEZI5YOoFt4f66Ro7apHLRo/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/60062/4f4719_Samsung_Desk_2.jpeg",
-      "excerpt": "Samsung Electronics annuncia i nuovi monitor della gamma Odyssey che mostrerà a Las Vegas puntando su Dual e Triple Mode, pannelli QD-OLED Penta Tandem e un 57 pollici ultra wide…",
-      "image": "https://images.dday.it/ctRFBkiSDVx71t9rnx2GVEZI5YOoFt4f66Ro7apHLRo/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/60062/4f4719_Samsung_Desk_2.jpeg",
-      "publishedAt": "2026-12-30T08:11:00+00:00",
-      "source": "DDay.it",
-      "sourceColor": "#E63946"
-    },
-    {
-      "title": "Il codice sorgente di Windows 3.1 è stato pubblicato online. Era nascosto in un vecchio CD di IBM",
-      "link": "https://images.dday.it/GkzeGfSEl_QhDdzeNlfRiFqZ3pNWGBKsu4N-R_8xsdg/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/60061/0eecb2_windows31_thumb.jpg",
-      "excerpt": "Oltre 15.000 file raccontano come era costruito il sistema operativo del 1992. Alcuni appassionati sono già riusciti a ricompilarlo e ad avviarlo, con tanto di Solitario, Campo…",
-      "image": "https://images.dday.it/GkzeGfSEl_QhDdzeNlfRiFqZ3pNWGBKsu4N-R_8xsdg/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/60061/0eecb2_windows31_thumb.jpg",
-      "publishedAt": "2026-12-29T15:46:00+00:00",
-      "source": "DDay.it",
-      "sourceColor": "#E63946"
-    },
-    {
-      "title": "Hanno rubato il codice di Gemini 4 Hydrogen e Carbon. Google non dice se siano stati sottratti anche i pesi",
-      "link": "https://images.dday.it/l440hOf3Glie8vGICloFEIQGUkq80Ro3pTEAMbq1oAc/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/60060/197d72_Logo_colorato_e_mano_guantata_sul_vetro.png",
-      "excerpt": "L’attacco è avvenuto tra la Vigilia e Natale sfruttando una vulnerabilità legata alle credenziali di un dipendente. Al momento Google esclude il coinvolgimento dei dati degli…",
-      "image": "https://images.dday.it/l440hOf3Glie8vGICloFEIQGUkq80Ro3pTEAMbq1oAc/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/60060/197d72_Logo_colorato_e_mano_guantata_sul_vetro.png",
-      "publishedAt": "2026-12-29T15:12:00+00:00",
       "source": "DDay.it",
       "sourceColor": "#E63946"
     }
